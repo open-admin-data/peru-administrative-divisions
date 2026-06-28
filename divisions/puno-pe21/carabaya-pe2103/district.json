@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE210302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ajoyani",
+      "en": "Ajoyani",
+      "slug": "ajoyani-pe210302"
+    },
+    "code": {
+      "id": "PE210302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.184",
+      "lon": "-70.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayapata",
+      "en": "Ayapata",
+      "slug": "ayapata-pe210303"
+    },
+    "code": {
+      "id": "PE210303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.534",
+      "lon": "-70.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coasa",
+      "en": "Coasa",
+      "slug": "coasa-pe210304"
+    },
+    "code": {
+      "id": "PE210304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.661",
+      "lon": "-69.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Corani",
+      "en": "Corani",
+      "slug": "corani-pe210305"
+    },
+    "code": {
+      "id": "PE210305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.908",
+      "lon": "-70.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Crucero",
+      "en": "Crucero",
+      "slug": "crucero-pe210306"
+    },
+    "code": {
+      "id": "PE210306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.351",
+      "lon": "-69.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ituata",
+      "en": "Ituata",
+      "slug": "ituata-pe210307"
+    },
+    "code": {
+      "id": "PE210307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.857",
+      "lon": "-70.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Macusani",
+      "en": "Macusani",
+      "slug": "macusani-pe210301"
+    },
+    "code": {
+      "id": "PE210301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.057",
+      "lon": "-70.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ollachea",
+      "en": "Ollachea",
+      "slug": "ollachea-pe210308"
+    },
+    "code": {
+      "id": "PE210308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.75",
+      "lon": "-70.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Gaban",
+      "en": "San Gaban",
+      "slug": "san-gaban-pe210309"
+    },
+    "code": {
+      "id": "PE210309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.54",
+      "lon": "-70.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Usicayos",
+      "en": "Usicayos",
+      "slug": "usicayos-pe210310"
+    },
+    "code": {
+      "id": "PE210310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2103",
+      "level": 2,
+      "name": {
+        "local": "Carabaya",
+        "en": "Carabaya",
+        "slug": "carabaya-pe2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2103",
+        "level": 2,
+        "name": {
+          "local": "Carabaya",
+          "en": "Carabaya",
+          "slug": "carabaya-pe2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.148",
+      "lon": "-69.967"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

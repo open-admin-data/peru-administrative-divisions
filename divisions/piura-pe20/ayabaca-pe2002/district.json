@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE200201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayabaca",
+      "en": "Ayabaca",
+      "slug": "ayabaca-pe200201"
+    },
+    "code": {
+      "id": "PE200201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.685",
+      "lon": "-79.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Frias",
+      "en": "Frias",
+      "slug": "frias-pe200202"
+    },
+    "code": {
+      "id": "PE200202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.907",
+      "lon": "-79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jilili",
+      "en": "Jilili",
+      "slug": "jilili-pe200203"
+    },
+    "code": {
+      "id": "PE200203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.531",
+      "lon": "-79.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lagunas",
+      "en": "Lagunas",
+      "slug": "lagunas-pe200204"
+    },
+    "code": {
+      "id": "PE200204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.783",
+      "lon": "-79.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Montero",
+      "en": "Montero",
+      "slug": "montero-pe200205"
+    },
+    "code": {
+      "id": "PE200205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.647",
+      "lon": "-79.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacaipampa",
+      "en": "Pacaipampa",
+      "slug": "pacaipampa-pe200206"
+    },
+    "code": {
+      "id": "PE200206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.931",
+      "lon": "-79.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paimas",
+      "en": "Paimas",
+      "slug": "paimas-pe200207"
+    },
+    "code": {
+      "id": "PE200207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.654",
+      "lon": "-80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sapillica",
+      "en": "Sapillica",
+      "slug": "sapillica-pe200208"
+    },
+    "code": {
+      "id": "PE200208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.78",
+      "lon": "-79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sicchez",
+      "en": "Sicchez",
+      "slug": "sicchez-pe200209"
+    },
+    "code": {
+      "id": "PE200209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.569",
+      "lon": "-79.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suyo",
+      "en": "Suyo",
+      "slug": "suyo-pe200210"
+    },
+    "code": {
+      "id": "PE200210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2002",
+      "level": 2,
+      "name": {
+        "local": "Ayabaca",
+        "en": "Ayabaca",
+        "slug": "ayabaca-pe2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2002",
+        "level": 2,
+        "name": {
+          "local": "Ayabaca",
+          "en": "Ayabaca",
+          "slug": "ayabaca-pe2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.448",
+      "lon": "-80.04"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

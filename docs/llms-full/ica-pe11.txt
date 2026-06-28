@@ -1,0 +1,206 @@
+# Ica — Peru Administrative Divisions
+
+> 5 provinces, 43 districts
+> Code: PE11
+> Coordinates: -14.204, -75.633
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Chincha
+
+Code: PE1102, Coordinates: -13.298, -75.959
+Districts: 11
+
+#### Alto Laran
+
+Code: PE110202, Coordinates: -13.368, -75.903
+
+#### Chavin
+
+Code: PE110203, Coordinates: -13.134, -75.976
+
+#### Chincha Alta
+
+Code: PE110201, Coordinates: -13.328, -76.012
+
+#### Chincha Baja
+
+Code: PE110204, Coordinates: -13.495, -76.152
+
+#### El Carmen
+
+Code: PE110205, Coordinates: -13.514, -75.945
+
+#### Grocio Prado
+
+Code: PE110206, Coordinates: -13.291, -76.153
+
+#### Pueblo Nuevo
+
+Code: PE110207, Coordinates: -13.275, -76.088
+
+#### San Juan de Yanac
+
+Code: PE110208, Coordinates: -13.209, -75.799
+
+#### San Pedro de Huacarpana
+
+Code: PE110209, Coordinates: -13.07, -75.748
+
+#### Sunampe
+
+Code: PE110210, Coordinates: -13.43, -76.16
+
+#### Tambo de Mora
+
+Code: PE110211, Coordinates: -13.457, -76.177
+
+### Ica
+
+Code: PE1101, Coordinates: -14.336, -75.612
+Districts: 14
+
+#### Ica
+
+Code: PE110101, Coordinates: -14.263, -75.951
+
+#### La Tinguiña (La Tinguina)
+
+Code: PE110102, Coordinates: -14.011, -75.686
+
+#### Los Aquijes
+
+Code: PE110103, Coordinates: -14.076, -75.649
+
+#### Ocucaje
+
+Code: PE110104, Coordinates: -14.495, -75.776
+
+#### Pachacutec
+
+Code: PE110105, Coordinates: -14.154, -75.655
+
+#### Parcona
+
+Code: PE110106, Coordinates: -14.057, -75.702
+
+#### Pueblo Nuevo
+
+Code: PE110107, Coordinates: -14.127, -75.676
+
+#### Salas
+
+Code: PE110108, Coordinates: -13.921, -75.885
+
+#### San Jose de los Molinos
+
+Code: PE110109, Coordinates: -13.869, -75.619
+
+#### San Juan Bautista
+
+Code: PE110110, Coordinates: -13.987, -75.736
+
+#### Santiago
+
+Code: PE110111, Coordinates: -14.53, -75.45
+
+#### Subtanjalla
+
+Code: PE110112, Coordinates: -14.061, -75.901
+
+#### Tate
+
+Code: PE110113, Coordinates: -14.152, -75.704
+
+#### Yauca del Rosario
+
+Code: PE110114, Coordinates: -14.091, -75.421
+
+### Nasca
+
+Code: PE1103, Coordinates: -14.994, -75.058
+Districts: 5
+
+#### Changuillo
+
+Code: PE110302, Coordinates: -14.793, -75.319
+
+#### El Ingenio
+
+Code: PE110303, Coordinates: -14.674, -74.995
+
+#### Marcona
+
+Code: PE110304, Coordinates: -15.216, -75.083
+
+#### Nasca
+
+Code: PE110301, Coordinates: -14.854, -75.105
+
+#### Vista Alegre
+
+Code: PE110305, Coordinates: -14.92, -74.831
+
+### Palpa
+
+Code: PE1104, Coordinates: -14.356, -75.162
+Districts: 5
+
+#### Llipata
+
+Code: PE110402, Coordinates: -14.603, -75.156
+
+#### Palpa
+
+Code: PE110401, Coordinates: -14.488, -75.134
+
+#### Rio Grande
+
+Code: PE110403, Coordinates: -14.376, -75.149
+
+#### Santa Cruz
+
+Code: PE110404, Coordinates: -14.453, -75.239
+
+#### Tibillo
+
+Code: PE110405, Coordinates: -14.163, -75.155
+
+### Pisco
+
+Code: PE1105, Coordinates: -13.889, -76.222
+Districts: 8
+
+#### Huancano
+
+Code: PE110502, Coordinates: -13.551, -75.629
+
+#### Humay
+
+Code: PE110503, Coordinates: -13.734, -75.755
+
+#### Independencia
+
+Code: PE110504, Coordinates: -13.648, -76.012
+
+#### Paracas
+
+Code: PE110505, Coordinates: -14.09, -76.145
+
+#### Pisco
+
+Code: PE110501, Coordinates: -13.705, -76.185
+
+#### San Andres
+
+Code: PE110506, Coordinates: -13.808, -76.083
+
+#### San Clemente
+
+Code: PE110507, Coordinates: -13.637, -76.148
+
+#### Tupac Amaru Inca
+
+Code: PE110508, Coordinates: -13.73, -76.119
+

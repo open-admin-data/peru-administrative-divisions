@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE090502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anco",
+      "en": "Anco",
+      "slug": "anco-pe090502"
+    },
+    "code": {
+      "id": "PE090502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.642",
+      "lon": "-74.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chinchihuasi",
+      "en": "Chinchihuasi",
+      "slug": "chinchihuasi-pe090503"
+    },
+    "code": {
+      "id": "PE090503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.451",
+      "lon": "-74.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Churcampa",
+      "en": "Churcampa",
+      "slug": "churcampa-pe090501"
+    },
+    "code": {
+      "id": "PE090501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.713",
+      "lon": "-74.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cosme",
+      "en": "Cosme",
+      "slug": "cosme-pe090511"
+    },
+    "code": {
+      "id": "PE090511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.581",
+      "lon": "-74.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-pe090504"
+    },
+    "code": {
+      "id": "PE090504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.701",
+      "lon": "-74.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Merced",
+      "en": "La Merced",
+      "slug": "la-merced-pe090505"
+    },
+    "code": {
+      "id": "PE090505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.787",
+      "lon": "-74.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Locroja",
+      "en": "Locroja",
+      "slug": "locroja-pe090506"
+    },
+    "code": {
+      "id": "PE090506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.711",
+      "lon": "-74.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachamarca",
+      "en": "Pachamarca",
+      "slug": "pachamarca-pe090510"
+    },
+    "code": {
+      "id": "PE090510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.512",
+      "lon": "-74.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucarbamba",
+      "en": "Paucarbamba",
+      "slug": "paucarbamba-pe090507"
+    },
+    "code": {
+      "id": "PE090507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.575",
+      "lon": "-74.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel de Mayocc",
+      "en": "San Miguel de Mayocc",
+      "slug": "san-miguel-de-mayocc-pe090508"
+    },
+    "code": {
+      "id": "PE090508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.785",
+      "lon": "-74.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Coris",
+      "en": "San Pedro de Coris",
+      "slug": "san-pedro-de-coris-pe090509"
+    },
+    "code": {
+      "id": "PE090509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0905",
+      "level": 2,
+      "name": {
+        "local": "Churcampa",
+        "en": "Churcampa",
+        "slug": "churcampa-pe0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0905",
+        "level": 2,
+        "name": {
+          "local": "Churcampa",
+          "en": "Churcampa",
+          "slug": "churcampa-pe0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.598",
+      "lon": "-74.42"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

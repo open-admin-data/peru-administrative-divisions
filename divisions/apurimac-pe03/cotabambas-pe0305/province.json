@@ -1,0 +1,47 @@
+{
+  "id": "PE0305",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Cotabambas",
+    "en": "Cotabambas",
+    "slug": "cotabambas-pe0305"
+  },
+  "code": {
+    "id": "PE0305",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE03",
+    "level": 1,
+    "name": {
+      "local": "Apurimac",
+      "en": "Apurimac",
+      "slug": "apurimac-pe03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.041",
+    "lon": "-72.24"
+  },
+  "metadata": {},
+  "source": {}
+}

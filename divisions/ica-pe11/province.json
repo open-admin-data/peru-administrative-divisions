@@ -1,0 +1,237 @@
+[
+  {
+    "id": "PE1102",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chincha",
+      "en": "Chincha",
+      "slug": "chincha-pe1102"
+    },
+    "code": {
+      "id": "PE1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.298",
+      "lon": "-75.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1101",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ica",
+      "en": "Ica",
+      "slug": "ica-pe1101"
+    },
+    "code": {
+      "id": "PE1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.336",
+      "lon": "-75.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1103",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Nasca",
+      "en": "Nasca",
+      "slug": "nasca-pe1103"
+    },
+    "code": {
+      "id": "PE1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.994",
+      "lon": "-75.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1104",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Palpa",
+      "en": "Palpa",
+      "slug": "palpa-pe1104"
+    },
+    "code": {
+      "id": "PE1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.356",
+      "lon": "-75.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1105",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pisco",
+      "en": "Pisco",
+      "slug": "pisco-pe1105"
+    },
+    "code": {
+      "id": "PE1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.889",
+      "lon": "-76.222"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

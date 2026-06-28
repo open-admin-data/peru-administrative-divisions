@@ -1,0 +1,34 @@
+{
+  "id": "PE19",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Pasco",
+    "en": "Pasco",
+    "slug": "pasco-pe19"
+  },
+  "code": {
+    "id": "PE19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 3,
+    "district": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.301",
+    "lon": "-75.052"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/pasco-pe19/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

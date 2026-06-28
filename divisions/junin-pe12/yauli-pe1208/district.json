@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE120802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chacapalpa",
+      "en": "Chacapalpa",
+      "slug": "chacapalpa-pe120802"
+    },
+    "code": {
+      "id": "PE120802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.717",
+      "lon": "-75.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huay-Huay",
+      "en": "Huay-Huay",
+      "slug": "huay-huay-pe120803"
+    },
+    "code": {
+      "id": "PE120803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.718",
+      "lon": "-75.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Oroya",
+      "en": "La Oroya",
+      "slug": "la-oroya-pe120801"
+    },
+    "code": {
+      "id": "PE120801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.602",
+      "lon": "-75.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcapomacocha",
+      "en": "Marcapomacocha",
+      "slug": "marcapomacocha-pe120804"
+    },
+    "code": {
+      "id": "PE120804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.417",
+      "lon": "-76.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morococha",
+      "en": "Morococha",
+      "slug": "morococha-pe120805"
+    },
+    "code": {
+      "id": "PE120805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.51",
+      "lon": "-76.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paccha",
+      "en": "Paccha",
+      "slug": "paccha-pe120806"
+    },
+    "code": {
+      "id": "PE120806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.439",
+      "lon": "-75.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Barbara de Carhuacayan",
+      "en": "Santa Barbara de Carhuacayan",
+      "slug": "santa-barbara-de-carhuacayan-pe120807"
+    },
+    "code": {
+      "id": "PE120807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.201",
+      "lon": "-76.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa de Sacco",
+      "en": "Santa Rosa de Sacco",
+      "slug": "santa-rosa-de-sacco-pe120808"
+    },
+    "code": {
+      "id": "PE120808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.564",
+      "lon": "-75.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suitucancha",
+      "en": "Suitucancha",
+      "slug": "suitucancha-pe120809"
+    },
+    "code": {
+      "id": "PE120809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.847",
+      "lon": "-75.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120810",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauli",
+      "en": "Yauli",
+      "slug": "yauli-pe120810"
+    },
+    "code": {
+      "id": "PE120810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1208",
+      "level": 2,
+      "name": {
+        "local": "Yauli",
+        "en": "Yauli",
+        "slug": "yauli-pe1208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1208",
+        "level": 2,
+        "name": {
+          "local": "Yauli",
+          "en": "Yauli",
+          "slug": "yauli-pe1208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.74",
+      "lon": "-76.112"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

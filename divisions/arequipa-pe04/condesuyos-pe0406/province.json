@@ -1,0 +1,47 @@
+{
+  "id": "PE0406",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Condesuyos",
+    "en": "Condesuyos",
+    "slug": "condesuyos-pe0406"
+  },
+  "code": {
+    "id": "PE0406",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE04",
+    "level": 1,
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.547",
+    "lon": "-72.867"
+  },
+  "metadata": {},
+  "source": {}
+}

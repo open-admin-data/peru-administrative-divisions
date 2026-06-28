@@ -1,0 +1,47 @@
+{
+  "id": "PE0302",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Andahuaylas",
+    "en": "Andahuaylas",
+    "slug": "andahuaylas-pe0302"
+  },
+  "code": {
+    "id": "PE0302",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE03",
+    "level": 1,
+    "name": {
+      "local": "Apurimac",
+      "en": "Apurimac",
+      "slug": "apurimac-pe03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.978",
+    "lon": "-73.5"
+  },
+  "metadata": {},
+  "source": {}
+}

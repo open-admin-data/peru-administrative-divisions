@@ -1,0 +1,47 @@
+{
+  "id": "PE2003",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huancabamba",
+    "en": "Huancabamba",
+    "slug": "huancabamba-pe2003"
+  },
+  "code": {
+    "id": "PE2003",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE20",
+    "level": 1,
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.401",
+    "lon": "-79.533"
+  },
+  "metadata": {},
+  "source": {}
+}

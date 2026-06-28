@@ -1,0 +1,47 @@
+{
+  "id": "PE2203",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "El Dorado",
+    "en": "El Dorado",
+    "slug": "el-dorado-pe2203"
+  },
+  "code": {
+    "id": "PE2203",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE22",
+    "level": 1,
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.538",
+    "lon": "-76.748"
+  },
+  "metadata": {},
+  "source": {}
+}

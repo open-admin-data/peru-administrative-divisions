@@ -1,0 +1,47 @@
+{
+  "id": "PE1307",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Pacasmayo",
+    "en": "Pacasmayo",
+    "slug": "pacasmayo-pe1307"
+  },
+  "code": {
+    "id": "PE1307",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.429",
+    "lon": "-79.406"
+  },
+  "metadata": {},
+  "source": {}
+}

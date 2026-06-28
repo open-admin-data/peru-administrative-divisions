@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE060902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chirinos",
+      "en": "Chirinos",
+      "slug": "chirinos-pe060902"
+    },
+    "code": {
+      "id": "PE060902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.317",
+      "lon": "-78.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huarango",
+      "en": "Huarango",
+      "slug": "huarango-pe060903"
+    },
+    "code": {
+      "id": "PE060903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.017",
+      "lon": "-78.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Coipa",
+      "en": "La Coipa",
+      "slug": "la-coipa-pe060904"
+    },
+    "code": {
+      "id": "PE060904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.372",
+      "lon": "-78.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Namballe",
+      "en": "Namballe",
+      "slug": "namballe-pe060905"
+    },
+    "code": {
+      "id": "PE060905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.103",
+      "lon": "-79.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Ignacio",
+      "en": "San Ignacio",
+      "slug": "san-ignacio-pe060901"
+    },
+    "code": {
+      "id": "PE060901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.134",
+      "lon": "-79.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose de Lourdes",
+      "en": "San Jose de Lourdes",
+      "slug": "san-jose-de-lourdes-pe060906"
+    },
+    "code": {
+      "id": "PE060906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.947",
+      "lon": "-78.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tabaconas",
+      "en": "Tabaconas",
+      "slug": "tabaconas-pe060907"
+    },
+    "code": {
+      "id": "PE060907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0609",
+      "level": 2,
+      "name": {
+        "local": "San Ignacio",
+        "en": "San Ignacio",
+        "slug": "san-ignacio-pe0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0609",
+        "level": 2,
+        "name": {
+          "local": "San Ignacio",
+          "en": "San Ignacio",
+          "slug": "san-ignacio-pe0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.344",
+      "lon": "-79.205"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

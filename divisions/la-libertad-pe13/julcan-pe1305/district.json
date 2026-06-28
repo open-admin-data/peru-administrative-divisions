@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE130502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calamarca",
+      "en": "Calamarca",
+      "slug": "calamarca-pe130502"
+    },
+    "code": {
+      "id": "PE130502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1305",
+      "level": 2,
+      "name": {
+        "local": "Julcan",
+        "en": "Julcan",
+        "slug": "julcan-pe1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1305",
+        "level": 2,
+        "name": {
+          "local": "Julcan",
+          "en": "Julcan",
+          "slug": "julcan-pe1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.117",
+      "lon": "-78.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carabamba",
+      "en": "Carabamba",
+      "slug": "carabamba-pe130503"
+    },
+    "code": {
+      "id": "PE130503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1305",
+      "level": 2,
+      "name": {
+        "local": "Julcan",
+        "en": "Julcan",
+        "slug": "julcan-pe1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1305",
+        "level": 2,
+        "name": {
+          "local": "Julcan",
+          "en": "Julcan",
+          "slug": "julcan-pe1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.156",
+      "lon": "-78.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaso",
+      "en": "Huaso",
+      "slug": "huaso-pe130504"
+    },
+    "code": {
+      "id": "PE130504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1305",
+      "level": 2,
+      "name": {
+        "local": "Julcan",
+        "en": "Julcan",
+        "slug": "julcan-pe1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1305",
+        "level": 2,
+        "name": {
+          "local": "Julcan",
+          "en": "Julcan",
+          "slug": "julcan-pe1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.268",
+      "lon": "-78.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Julcan",
+      "en": "Julcan",
+      "slug": "julcan-pe130501"
+    },
+    "code": {
+      "id": "PE130501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1305",
+      "level": 2,
+      "name": {
+        "local": "Julcan",
+        "en": "Julcan",
+        "slug": "julcan-pe1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1305",
+        "level": 2,
+        "name": {
+          "local": "Julcan",
+          "en": "Julcan",
+          "slug": "julcan-pe1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.099",
+      "lon": "-78.479"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

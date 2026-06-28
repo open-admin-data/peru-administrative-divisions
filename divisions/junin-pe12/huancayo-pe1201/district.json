@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "PE120104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carhuacallanga",
+      "en": "Carhuacallanga",
+      "slug": "carhuacallanga-pe120104"
+    },
+    "code": {
+      "id": "PE120104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.357",
+      "lon": "-75.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chacapampa",
+      "en": "Chacapampa",
+      "slug": "chacapampa-pe120105"
+    },
+    "code": {
+      "id": "PE120105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.398",
+      "lon": "-75.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chicche",
+      "en": "Chicche",
+      "slug": "chicche-pe120106"
+    },
+    "code": {
+      "id": "PE120106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.292",
+      "lon": "-75.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilca",
+      "en": "Chilca",
+      "slug": "chilca-pe120107"
+    },
+    "code": {
+      "id": "PE120107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.078",
+      "lon": "-75.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chongos Alto",
+      "en": "Chongos Alto",
+      "slug": "chongos-alto-pe120108"
+    },
+    "code": {
+      "id": "PE120108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.491",
+      "lon": "-75.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chupuro",
+      "en": "Chupuro",
+      "slug": "chupuro-pe120111"
+    },
+    "code": {
+      "id": "PE120111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.211",
+      "lon": "-75.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colca",
+      "en": "Colca",
+      "slug": "colca-pe120112"
+    },
+    "code": {
+      "id": "PE120112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.319",
+      "lon": "-75.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cullhuas",
+      "en": "Cullhuas",
+      "slug": "cullhuas-pe120113"
+    },
+    "code": {
+      "id": "PE120113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.26",
+      "lon": "-75.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Tambo",
+      "en": "El Tambo",
+      "slug": "el-tambo-pe120114"
+    },
+    "code": {
+      "id": "PE120114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.972",
+      "lon": "-75.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120116",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacrapuquio",
+      "en": "Huacrapuquio",
+      "slug": "huacrapuquio-pe120116"
+    },
+    "code": {
+      "id": "PE120116",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.184",
+      "lon": "-75.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120117",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Hualhuas",
+      "en": "Hualhuas",
+      "slug": "hualhuas-pe120117"
+    },
+    "code": {
+      "id": "PE120117",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.966",
+      "lon": "-75.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120119",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancan",
+      "en": "Huancan",
+      "slug": "huancan-pe120119"
+    },
+    "code": {
+      "id": "PE120119",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.109",
+      "lon": "-75.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancayo",
+      "en": "Huancayo",
+      "slug": "huancayo-pe120101"
+    },
+    "code": {
+      "id": "PE120101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.995",
+      "lon": "-75.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120120",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huasicancha",
+      "en": "Huasicancha",
+      "slug": "huasicancha-pe120120"
+    },
+    "code": {
+      "id": "PE120120",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.366",
+      "lon": "-75.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120121",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayucachi",
+      "en": "Huayucachi",
+      "slug": "huayucachi-pe120121"
+    },
+    "code": {
+      "id": "PE120121",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.135",
+      "lon": "-75.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120122",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ingenio",
+      "en": "Ingenio",
+      "slug": "ingenio-pe120122"
+    },
+    "code": {
+      "id": "PE120122",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.861",
+      "lon": "-75.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120124",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pariahuanca",
+      "en": "Pariahuanca",
+      "slug": "pariahuanca-pe120124"
+    },
+    "code": {
+      "id": "PE120124",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.944",
+      "lon": "-74.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120125",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pilcomayo",
+      "en": "Pilcomayo",
+      "slug": "pilcomayo-pe120125"
+    },
+    "code": {
+      "id": "PE120125",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.043",
+      "lon": "-75.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120126",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucara",
+      "en": "Pucara",
+      "slug": "pucara-pe120126"
+    },
+    "code": {
+      "id": "PE120126",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.175",
+      "lon": "-75.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120127",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quichuay",
+      "en": "Quichuay",
+      "slug": "quichuay-pe120127"
+    },
+    "code": {
+      "id": "PE120127",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.851",
+      "lon": "-75.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120128",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quilcas",
+      "en": "Quilcas",
+      "slug": "quilcas-pe120128"
+    },
+    "code": {
+      "id": "PE120128",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.886",
+      "lon": "-75.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120129",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Agustin",
+      "en": "San Agustin",
+      "slug": "san-agustin-pe120129"
+    },
+    "code": {
+      "id": "PE120129",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.989",
+      "lon": "-75.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120130",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jeronimo de Tunan",
+      "en": "San Jeronimo de Tunan",
+      "slug": "san-jeronimo-de-tunan-pe120130"
+    },
+    "code": {
+      "id": "PE120130",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.934",
+      "lon": "-75.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120132",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saño",
+      "en": "Sano",
+      "slug": "sano-pe120132"
+    },
+    "code": {
+      "id": "PE120132",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.956",
+      "lon": "-75.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120135",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Domingo de Acobamba",
+      "en": "Santo Domingo de Acobamba",
+      "slug": "santo-domingo-de-acobamba-pe120135"
+    },
+    "code": {
+      "id": "PE120135",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.836",
+      "lon": "-74.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120133",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sapallanga",
+      "en": "Sapallanga",
+      "slug": "sapallanga-pe120133"
+    },
+    "code": {
+      "id": "PE120133",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.119",
+      "lon": "-75.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120134",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sicaya",
+      "en": "Sicaya",
+      "slug": "sicaya-pe120134"
+    },
+    "code": {
+      "id": "PE120134",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.018",
+      "lon": "-75.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120136",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Viques",
+      "en": "Viques",
+      "slug": "viques-pe120136"
+    },
+    "code": {
+      "id": "PE120136",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1201",
+      "level": 2,
+      "name": {
+        "local": "Huancayo",
+        "en": "Huancayo",
+        "slug": "huancayo-pe1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1201",
+        "level": 2,
+        "name": {
+          "local": "Huancayo",
+          "en": "Huancayo",
+          "slug": "huancayo-pe1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.161",
+      "lon": "-75.226"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

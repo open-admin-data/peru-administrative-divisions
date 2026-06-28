@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE120602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coviriali",
+      "en": "Coviriali",
+      "slug": "coviriali-pe120602"
+    },
+    "code": {
+      "id": "PE120602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.319",
+      "lon": "-74.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llaylla",
+      "en": "Llaylla",
+      "slug": "llaylla-pe120603"
+    },
+    "code": {
+      "id": "PE120603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.478",
+      "lon": "-74.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120699",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mazamari - Pangoa",
+      "en": "Mazamari - Pangoa",
+      "slug": "mazamari-pangoa-pe120699"
+    },
+    "code": {
+      "id": "PE120699",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.67",
+      "lon": "-74.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampa Hermosa",
+      "en": "Pampa Hermosa",
+      "slug": "pampa-hermosa-pe120605"
+    },
+    "code": {
+      "id": "PE120605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.433",
+      "lon": "-74.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rio Negro",
+      "en": "Rio Negro",
+      "slug": "rio-negro-pe120607"
+    },
+    "code": {
+      "id": "PE120607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.104",
+      "lon": "-74.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rio Tambo",
+      "en": "Rio Tambo",
+      "slug": "rio-tambo-pe120608"
+    },
+    "code": {
+      "id": "PE120608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.56",
+      "lon": "-73.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Satipo",
+      "en": "Satipo",
+      "slug": "satipo-pe120601"
+    },
+    "code": {
+      "id": "PE120601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.154",
+      "lon": "-74.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vizcatan del Ene",
+      "en": "Vizcatan del Ene",
+      "slug": "vizcatan-del-ene-pe120609"
+    },
+    "code": {
+      "id": "PE120609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1206",
+      "level": 2,
+      "name": {
+        "local": "Satipo",
+        "en": "Satipo",
+        "slug": "satipo-pe1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1206",
+        "level": 2,
+        "name": {
+          "local": "Satipo",
+          "en": "Satipo",
+          "slug": "satipo-pe1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.198",
+      "lon": "-74.177"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

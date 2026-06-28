@@ -1,0 +1,68 @@
+# Madre de Dios — Peru Administrative Divisions
+
+> 3 provinces, 11 districts
+> Code: PE17
+> Coordinates: -11.608, -70.741
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Manu
+
+Code: PE1702, Coordinates: -12.293, -71.156
+Districts: 4
+
+#### Fitzcarrald
+
+Code: PE170202, Coordinates: -12.016, -70.914
+
+#### Huepetuhe
+
+Code: PE170204, Coordinates: -12.999, -70.674
+
+#### Madre de Dios
+
+Code: PE170203, Coordinates: -12.667, -70.634
+
+#### Manu
+
+Code: PE170201, Coordinates: -12.387, -71.512
+
+### Tahuamanu
+
+Code: PE1703, Coordinates: -10.903, -70.964
+Districts: 3
+
+#### Iberia
+
+Code: PE170302, Coordinates: -11.444, -69.721
+
+#### Iñapari (Inapari)
+
+Code: PE170301, Coordinates: -10.69, -70.923
+
+#### Tahuamanu
+
+Code: PE170303, Coordinates: -11.63, -69.959
+
+### Tambopata
+
+Code: PE1701, Coordinates: -12.188, -69.598
+Districts: 4
+
+#### Inambari
+
+Code: PE170102, Coordinates: -12.973, -69.928
+
+#### Laberinto
+
+Code: PE170104, Coordinates: -12.396, -70.137
+
+#### Las Piedras
+
+Code: PE170103, Coordinates: -11.979, -69.47
+
+#### Tambopata
+
+Code: PE170101, Coordinates: -12.187, -69.848
+

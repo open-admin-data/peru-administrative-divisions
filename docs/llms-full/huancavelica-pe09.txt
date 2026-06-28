@@ -1,0 +1,444 @@
+# Huancavelica — Peru Administrative Divisions
+
+> 7 provinces, 100 districts
+> Code: PE09
+> Coordinates: -13.057, -75.015
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Acobamba
+
+Code: PE0902, Coordinates: -12.779, -74.643
+Districts: 8
+
+#### Acobamba
+
+Code: PE090201, Coordinates: -12.83, -74.576
+
+#### Andabamba
+
+Code: PE090202, Coordinates: -12.654, -74.667
+
+#### Anta
+
+Code: PE090203, Coordinates: -12.827, -74.644
+
+#### Caja
+
+Code: PE090204, Coordinates: -12.876, -74.469
+
+#### Marcas
+
+Code: PE090205, Coordinates: -12.882, -74.381
+
+#### Paucara
+
+Code: PE090206, Coordinates: -12.727, -74.715
+
+#### Pomacocha
+
+Code: PE090207, Coordinates: -12.86, -74.521
+
+#### Rosario
+
+Code: PE090208, Coordinates: -12.739, -74.595
+
+### Angaraes
+
+Code: PE0903, Coordinates: -13.058, -74.656
+Districts: 12
+
+#### Anchonga
+
+Code: PE090302, Coordinates: -12.884, -74.705
+
+#### Callanmarca
+
+Code: PE090303, Coordinates: -12.882, -74.626
+
+#### Ccochaccasa
+
+Code: PE090304, Coordinates: -12.927, -74.778
+
+#### Chincho
+
+Code: PE090305, Coordinates: -12.981, -74.359
+
+#### Congalla
+
+Code: PE090306, Coordinates: -12.978, -74.53
+
+#### Huanca-Huanca
+
+Code: PE090307, Coordinates: -12.975, -74.635
+
+#### Huayllay Grande
+
+Code: PE090308, Coordinates: -12.921, -74.671
+
+#### Julcamarca
+
+Code: PE090309, Coordinates: -13.004, -74.431
+
+#### Lircay
+
+Code: PE090301, Coordinates: -13.115, -74.757
+
+#### San Antonio de Antaparco
+
+Code: PE090310, Coordinates: -13.068, -74.435
+
+#### Santo Tomas de Pata
+
+Code: PE090311, Coordinates: -13.138, -74.454
+
+#### Secclla
+
+Code: PE090312, Coordinates: -13.083, -74.555
+
+### Castrovirreyna
+
+Code: PE0904, Coordinates: -13.15, -75.352
+Districts: 13
+
+#### Arma
+
+Code: PE090402, Coordinates: -13.12, -75.5
+
+#### Aurahua
+
+Code: PE090403, Coordinates: -12.955, -75.428
+
+#### Capillas
+
+Code: PE090404, Coordinates: -13.335, -75.593
+
+#### Castrovirreyna
+
+Code: PE090401, Coordinates: -13.168, -75.302
+
+#### Chupamarca
+
+Code: PE090405, Coordinates: -12.916, -75.57
+
+#### Cocas
+
+Code: PE090406, Coordinates: -13.274, -75.358
+
+#### Huachos
+
+Code: PE090407, Coordinates: -13.197, -75.481
+
+#### Huamatambo
+
+Code: PE090408, Coordinates: -13.105, -75.69
+
+#### Mollepampa
+
+Code: PE090409, Coordinates: -13.289, -75.423
+
+#### San Juan
+
+Code: PE090410, Coordinates: -13.266, -75.666
+
+#### Santa Ana
+
+Code: PE090411, Coordinates: -13.084, -75.144
+
+#### Tantara
+
+Code: PE090412, Coordinates: -13.139, -75.62
+
+#### Ticrapo
+
+Code: PE090413, Coordinates: -13.42, -75.399
+
+### Churcampa
+
+Code: PE0905, Coordinates: -12.599, -74.51
+Districts: 11
+
+#### Anco
+
+Code: PE090502, Coordinates: -12.642, -74.572
+
+#### Chinchihuasi
+
+Code: PE090503, Coordinates: -12.451, -74.552
+
+#### Churcampa
+
+Code: PE090501, Coordinates: -12.713, -74.388
+
+#### Cosme
+
+Code: PE090511, Coordinates: -12.581, -74.648
+
+#### El Carmen
+
+Code: PE090504, Coordinates: -12.701, -74.495
+
+#### La Merced
+
+Code: PE090505, Coordinates: -12.787, -74.326
+
+#### Locroja
+
+Code: PE090506, Coordinates: -12.711, -74.446
+
+#### Pachamarca
+
+Code: PE090510, Coordinates: -12.512, -74.465
+
+#### Paucarbamba
+
+Code: PE090507, Coordinates: -12.575, -74.517
+
+#### San Miguel de Mayocc
+
+Code: PE090508, Coordinates: -12.785, -74.411
+
+#### San Pedro de Coris
+
+Code: PE090509, Coordinates: -12.598, -74.42
+
+### Huancavelica
+
+Code: PE0901, Coordinates: -12.772, -75.152
+Districts: 19
+
+#### Acobambilla
+
+Code: PE090102, Coordinates: -12.705, -75.379
+
+#### Acoria
+
+Code: PE090103, Coordinates: -12.595, -74.804
+
+#### Ascension
+
+Code: PE090118, Coordinates: -12.826, -75.218
+
+#### Conayca
+
+Code: PE090104, Coordinates: -12.519, -75.027
+
+#### Cuenca
+
+Code: PE090105, Coordinates: -12.451, -75.036
+
+#### Huachocolpa
+
+Code: PE090106, Coordinates: -13.056, -74.972
+
+#### Huancavelica
+
+Code: PE090101, Coordinates: -12.841, -74.997
+
+#### Huando
+
+Code: PE090119, Coordinates: -12.623, -75.011
+
+#### Huayllahuara
+
+Code: PE090107, Coordinates: -12.399, -75.182
+
+#### Izcuchaca
+
+Code: PE090108, Coordinates: -12.498, -75.011
+
+#### Laria
+
+Code: PE090109, Coordinates: -12.555, -75.073
+
+#### Manta
+
+Code: PE090110, Coordinates: -12.606, -75.156
+
+#### Mariscal Caceres
+
+Code: PE090111, Coordinates: -12.55, -74.937
+
+#### Moya
+
+Code: PE090112, Coordinates: -12.456, -75.137
+
+#### Nuevo Occoro
+
+Code: PE090113, Coordinates: -12.683, -75.115
+
+#### Palca
+
+Code: PE090114, Coordinates: -12.676, -74.981
+
+#### Pilchaca
+
+Code: PE090115, Coordinates: -12.416, -75.085
+
+#### Vilca
+
+Code: PE090116, Coordinates: -12.522, -75.24
+
+#### Yauli
+
+Code: PE090117, Coordinates: -12.82, -74.82
+
+### Huaytara
+
+Code: PE0906, Coordinates: -13.636, -75.134
+Districts: 16
+
+#### Ayavi
+
+Code: PE090602, Coordinates: -13.724, -75.363
+
+#### Cordova
+
+Code: PE090603, Coordinates: -14.008, -75.158
+
+#### Huayacundo Arma
+
+Code: PE090604, Coordinates: -13.559, -75.319
+
+#### Huaytara
+
+Code: PE090601, Coordinates: -13.666, -75.438
+
+#### Laramarca
+
+Code: PE090605, Coordinates: -13.906, -75.072
+
+#### Ocoyo
+
+Code: PE090606, Coordinates: -14.044, -75.066
+
+#### Pilpichaca
+
+Code: PE090607, Coordinates: -13.463, -74.98
+
+#### Querco
+
+Code: PE090608, Coordinates: -13.885, -74.885
+
+#### Quito-Arma
+
+Code: PE090609, Coordinates: -13.533, -75.402
+
+#### San Antonio de Cusicancha
+
+Code: PE090610, Coordinates: -13.459, -75.25
+
+#### San Francisco de Sangayaico
+
+Code: PE090611, Coordinates: -13.785, -75.301
+
+#### San Isidro
+
+Code: PE090612, Coordinates: -13.979, -75.24
+
+#### Santiago de Chocorvos
+
+Code: PE090613, Coordinates: -13.793, -75.108
+
+#### Santiago de Quirahuara
+
+Code: PE090614, Coordinates: -14.057, -74.896
+
+#### Santo Domingo de Capillas
+
+Code: PE090615, Coordinates: -13.653, -75.145
+
+#### Tambo
+
+Code: PE090616, Coordinates: -13.594, -75.189
+
+### Tayacaja
+
+Code: PE0907, Coordinates: -12.26, -74.747
+Districts: 21
+
+#### Acostambo
+
+Code: PE090702, Coordinates: -12.423, -75.001
+
+#### Acraquia
+
+Code: PE090703, Coordinates: -12.396, -74.941
+
+#### Ahuaycha
+
+Code: PE090704, Coordinates: -12.414, -74.887
+
+#### Andaymarca
+
+Code: PE090720, Coordinates: -12.307, -74.623
+
+#### Colcabamba
+
+Code: PE090705, Coordinates: -12.389, -74.708
+
+#### Daniel Hernandez
+
+Code: PE090706, Coordinates: -12.355, -74.831
+
+#### Huachocolpa
+
+Code: PE090707, Coordinates: -12.061, -74.542
+
+#### Huaribamba
+
+Code: PE090709, Coordinates: -12.254, -74.862
+
+#### Ñahuimpuquio (Nahuimpuquio)
+
+Code: PE090710, Coordinates: -12.333, -75.085
+
+#### Pampas
+
+Code: PE090701, Coordinates: -12.438, -74.843
+
+#### Pazos
+
+Code: PE090711, Coordinates: -12.222, -75.014
+
+#### Pichos
+
+Code: PE090722, Coordinates: -12.181, -74.93
+
+#### Quichuas
+
+Code: PE090719, Coordinates: -12.472, -74.722
+
+#### Quishuar
+
+Code: PE090713, Coordinates: -12.249, -74.768
+
+#### Roble
+
+Code: PE090721, Coordinates: -12.236, -74.449
+
+#### Salcabamba
+
+Code: PE090714, Coordinates: -12.185, -74.775
+
+#### Salcahuasi
+
+Code: PE090715, Coordinates: -12.112, -74.75
+
+#### San Marcos de Rocchac
+
+Code: PE090716, Coordinates: -12.083, -74.946
+
+#### Santiago de Tucuma
+
+Code: PE090723, Coordinates: -12.314, -74.89
+
+#### Surcubamba
+
+Code: PE090717, Coordinates: -12.159, -74.652
+
+#### Tintay Puncu
+
+Code: PE090718, Coordinates: -12.184, -74.554
+

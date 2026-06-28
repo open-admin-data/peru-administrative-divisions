@@ -1,0 +1,190 @@
+[
+  {
+    "id": "PE2502",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Atalaya",
+      "en": "Atalaya",
+      "slug": "atalaya-pe2502"
+    },
+    "code": {
+      "id": "PE2502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.43",
+      "lon": "-73.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2501",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Coronel Portillo",
+      "en": "Coronel Portillo",
+      "slug": "coronel-portillo-pe2501"
+    },
+    "code": {
+      "id": "PE2501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.678",
+      "lon": "-73.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2503",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Padre Abad",
+      "en": "Padre Abad",
+      "slug": "padre-abad-pe2503"
+    },
+    "code": {
+      "id": "PE2503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.814",
+      "lon": "-75.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2504",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Purus",
+      "en": "Purus",
+      "slug": "purus-pe2504"
+    },
+    "code": {
+      "id": "PE2504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.218",
+      "lon": "-71.577"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

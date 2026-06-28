@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE020701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-pe020701"
+    },
+    "code": {
+      "id": "PE020701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0207",
+      "level": 2,
+      "name": {
+        "local": "Carlos Fermin Fitzcarrald",
+        "en": "Carlos Fermin Fitzcarrald",
+        "slug": "carlos-fermin-fitzcarrald-pe0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0207",
+        "level": 2,
+        "name": {
+          "local": "Carlos Fermin Fitzcarrald",
+          "en": "Carlos Fermin Fitzcarrald",
+          "slug": "carlos-fermin-fitzcarrald-pe0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.093",
+      "lon": "-77.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Nicolas",
+      "en": "San Nicolas",
+      "slug": "san-nicolas-pe020702"
+    },
+    "code": {
+      "id": "PE020702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0207",
+      "level": 2,
+      "name": {
+        "local": "Carlos Fermin Fitzcarrald",
+        "en": "Carlos Fermin Fitzcarrald",
+        "slug": "carlos-fermin-fitzcarrald-pe0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0207",
+        "level": 2,
+        "name": {
+          "local": "Carlos Fermin Fitzcarrald",
+          "en": "Carlos Fermin Fitzcarrald",
+          "slug": "carlos-fermin-fitzcarrald-pe0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.031",
+      "lon": "-77.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauya",
+      "en": "Yauya",
+      "slug": "yauya-pe020703"
+    },
+    "code": {
+      "id": "PE020703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0207",
+      "level": 2,
+      "name": {
+        "local": "Carlos Fermin Fitzcarrald",
+        "en": "Carlos Fermin Fitzcarrald",
+        "slug": "carlos-fermin-fitzcarrald-pe0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0207",
+        "level": 2,
+        "name": {
+          "local": "Carlos Fermin Fitzcarrald",
+          "en": "Carlos Fermin Fitzcarrald",
+          "slug": "carlos-fermin-fitzcarrald-pe0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.028",
+      "lon": "-77.247"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

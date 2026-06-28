@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE061302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andabamba",
+      "en": "Andabamba",
+      "slug": "andabamba-pe061302"
+    },
+    "code": {
+      "id": "PE061302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.663",
+      "lon": "-78.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Catache",
+      "en": "Catache",
+      "slug": "catache-pe061303"
+    },
+    "code": {
+      "id": "PE061303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.741",
+      "lon": "-79.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chancaybaños",
+      "en": "Chancaybanos",
+      "slug": "chancaybanos-pe061304"
+    },
+    "code": {
+      "id": "PE061304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.554",
+      "lon": "-78.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Esperanza",
+      "en": "La Esperanza",
+      "slug": "la-esperanza-pe061305"
+    },
+    "code": {
+      "id": "PE061305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.621",
+      "lon": "-78.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ninabamba",
+      "en": "Ninabamba",
+      "slug": "ninabamba-pe061306"
+    },
+    "code": {
+      "id": "PE061306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.692",
+      "lon": "-78.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pulan",
+      "en": "Pulan",
+      "slug": "pulan-pe061307"
+    },
+    "code": {
+      "id": "PE061307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.752",
+      "lon": "-78.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe061301"
+    },
+    "code": {
+      "id": "PE061301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.629",
+      "lon": "-78.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saucepampa",
+      "en": "Saucepampa",
+      "slug": "saucepampa-pe061308"
+    },
+    "code": {
+      "id": "PE061308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.685",
+      "lon": "-78.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sexi",
+      "en": "Sexi",
+      "slug": "sexi-pe061309"
+    },
+    "code": {
+      "id": "PE061309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.588",
+      "lon": "-79.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uticyacu",
+      "en": "Uticyacu",
+      "slug": "uticyacu-pe061310"
+    },
+    "code": {
+      "id": "PE061310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.613",
+      "lon": "-78.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauyucan",
+      "en": "Yauyucan",
+      "slug": "yauyucan-pe061311"
+    },
+    "code": {
+      "id": "PE061311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0613",
+      "level": 2,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-pe0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0613",
+        "level": 2,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-pe0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.682",
+      "lon": "-78.841"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

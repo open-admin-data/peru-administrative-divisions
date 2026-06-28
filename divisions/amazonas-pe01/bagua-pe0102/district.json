@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE010202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aramango",
+      "en": "Aramango",
+      "slug": "aramango-pe010202"
+    },
+    "code": {
+      "id": "PE010202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0102",
+      "level": 2,
+      "name": {
+        "local": "Bagua",
+        "en": "Bagua",
+        "slug": "bagua-pe0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0102",
+        "level": 2,
+        "name": {
+          "local": "Bagua",
+          "en": "Bagua",
+          "slug": "bagua-pe0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.376",
+      "lon": "-78.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bagua",
+      "en": "Bagua",
+      "slug": "bagua-pe010201"
+    },
+    "code": {
+      "id": "PE010201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0102",
+      "level": 2,
+      "name": {
+        "local": "Bagua",
+        "en": "Bagua",
+        "slug": "bagua-pe0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0102",
+        "level": 2,
+        "name": {
+          "local": "Bagua",
+          "en": "Bagua",
+          "slug": "bagua-pe0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.584",
+      "lon": "-78.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Copallin",
+      "en": "Copallin",
+      "slug": "copallin-pe010203"
+    },
+    "code": {
+      "id": "PE010203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0102",
+      "level": 2,
+      "name": {
+        "local": "Bagua",
+        "en": "Bagua",
+        "slug": "bagua-pe0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0102",
+        "level": 2,
+        "name": {
+          "local": "Bagua",
+          "en": "Bagua",
+          "slug": "bagua-pe0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.647",
+      "lon": "-78.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Parco",
+      "en": "El Parco",
+      "slug": "el-parco-pe010204"
+    },
+    "code": {
+      "id": "PE010204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0102",
+      "level": 2,
+      "name": {
+        "local": "Bagua",
+        "en": "Bagua",
+        "slug": "bagua-pe0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0102",
+        "level": 2,
+        "name": {
+          "local": "Bagua",
+          "en": "Bagua",
+          "slug": "bagua-pe0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.622",
+      "lon": "-78.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Imaza",
+      "en": "Imaza",
+      "slug": "imaza-pe010205"
+    },
+    "code": {
+      "id": "PE010205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0102",
+      "level": 2,
+      "name": {
+        "local": "Bagua",
+        "en": "Bagua",
+        "slug": "bagua-pe0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0102",
+        "level": 2,
+        "name": {
+          "local": "Bagua",
+          "en": "Bagua",
+          "slug": "bagua-pe0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.993",
+      "lon": "-78.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Peca",
+      "en": "La Peca",
+      "slug": "la-peca-pe010206"
+    },
+    "code": {
+      "id": "PE010206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0102",
+      "level": 2,
+      "name": {
+        "local": "Bagua",
+        "en": "Bagua",
+        "slug": "bagua-pe0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0102",
+        "level": 2,
+        "name": {
+          "local": "Bagua",
+          "en": "Bagua",
+          "slug": "bagua-pe0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.598",
+      "lon": "-78.426"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

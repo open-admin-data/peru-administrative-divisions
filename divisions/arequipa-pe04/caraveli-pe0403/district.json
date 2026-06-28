@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PE040302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acari",
+      "en": "Acari",
+      "slug": "acari-pe040302"
+    },
+    "code": {
+      "id": "PE040302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.39",
+      "lon": "-74.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atico",
+      "en": "Atico",
+      "slug": "atico-pe040303"
+    },
+    "code": {
+      "id": "PE040303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.07",
+      "lon": "-73.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atiquipa",
+      "en": "Atiquipa",
+      "slug": "atiquipa-pe040304"
+    },
+    "code": {
+      "id": "PE040304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.665",
+      "lon": "-74.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bella Union",
+      "en": "Bella Union",
+      "slug": "bella-union-pe040305"
+    },
+    "code": {
+      "id": "PE040305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.377",
+      "lon": "-74.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cahuacho",
+      "en": "Cahuacho",
+      "slug": "cahuacho-pe040306"
+    },
+    "code": {
+      "id": "PE040306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.553",
+      "lon": "-73.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caraveli",
+      "en": "Caraveli",
+      "slug": "caraveli-pe040301"
+    },
+    "code": {
+      "id": "PE040301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.864",
+      "lon": "-73.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chala",
+      "en": "Chala",
+      "slug": "chala-pe040307"
+    },
+    "code": {
+      "id": "PE040307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.776",
+      "lon": "-74.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaparra",
+      "en": "Chaparra",
+      "slug": "chaparra-pe040308"
+    },
+    "code": {
+      "id": "PE040308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.831",
+      "lon": "-73.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanuhuanu",
+      "en": "Huanuhuanu",
+      "slug": "huanuhuanu-pe040309"
+    },
+    "code": {
+      "id": "PE040309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.548",
+      "lon": "-74.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jaqui",
+      "en": "Jaqui",
+      "slug": "jaqui-pe040310"
+    },
+    "code": {
+      "id": "PE040310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.445",
+      "lon": "-74.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lomas",
+      "en": "Lomas",
+      "slug": "lomas-pe040311"
+    },
+    "code": {
+      "id": "PE040311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.362",
+      "lon": "-74.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040312",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quicacha",
+      "en": "Quicacha",
+      "slug": "quicacha-pe040312"
+    },
+    "code": {
+      "id": "PE040312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.561",
+      "lon": "-73.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040313",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauca",
+      "en": "Yauca",
+      "slug": "yauca-pe040313"
+    },
+    "code": {
+      "id": "PE040313",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0403",
+      "level": 2,
+      "name": {
+        "local": "Caraveli",
+        "en": "Caraveli",
+        "slug": "caraveli-pe0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0403",
+        "level": 2,
+        "name": {
+          "local": "Caraveli",
+          "en": "Caraveli",
+          "slug": "caraveli-pe0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.636",
+      "lon": "-74.442"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

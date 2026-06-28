@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE060701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bambamarca",
+      "en": "Bambamarca",
+      "slug": "bambamarca-pe060701"
+    },
+    "code": {
+      "id": "PE060701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0607",
+      "level": 2,
+      "name": {
+        "local": "Hualgayoc",
+        "en": "Hualgayoc",
+        "slug": "hualgayoc-pe0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0607",
+        "level": 2,
+        "name": {
+          "local": "Hualgayoc",
+          "en": "Hualgayoc",
+          "slug": "hualgayoc-pe0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.697",
+      "lon": "-78.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chugur",
+      "en": "Chugur",
+      "slug": "chugur-pe060702"
+    },
+    "code": {
+      "id": "PE060702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0607",
+      "level": 2,
+      "name": {
+        "local": "Hualgayoc",
+        "en": "Hualgayoc",
+        "slug": "hualgayoc-pe0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0607",
+        "level": 2,
+        "name": {
+          "local": "Hualgayoc",
+          "en": "Hualgayoc",
+          "slug": "hualgayoc-pe0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.689",
+      "lon": "-78.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Hualgayoc",
+      "en": "Hualgayoc",
+      "slug": "hualgayoc-pe060703"
+    },
+    "code": {
+      "id": "PE060703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0607",
+      "level": 2,
+      "name": {
+        "local": "Hualgayoc",
+        "en": "Hualgayoc",
+        "slug": "hualgayoc-pe0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0607",
+        "level": 2,
+        "name": {
+          "local": "Hualgayoc",
+          "en": "Hualgayoc",
+          "slug": "hualgayoc-pe0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.761",
+      "lon": "-78.607"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

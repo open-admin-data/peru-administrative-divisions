@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE0902,Acobamba,Acobamba,acobamba-pe0902,PE0902,8,-12.779,-74.643
+PE0903,Angaraes,Angaraes,angaraes-pe0903,PE0903,12,-13.058,-74.656
+PE0904,Castrovirreyna,Castrovirreyna,castrovirreyna-pe0904,PE0904,13,-13.15,-75.352
+PE0905,Churcampa,Churcampa,churcampa-pe0905,PE0905,11,-12.599,-74.51
+PE0901,Huancavelica,Huancavelica,huancavelica-pe0901,PE0901,19,-12.772,-75.152
+PE0906,Huaytara,Huaytara,huaytara-pe0906,PE0906,16,-13.636,-75.134
+PE0907,Tayacaja,Tayacaja,tayacaja-pe0907,PE0907,21,-12.26,-74.747

@@ -1,0 +1,102 @@
+# Peru Administrative Divisions
+
+> Open dataset of Peru's administrative hierarchy:
+> 25 departments, 196 provinces, 1,873 districts.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total departments: 25
+- Total provinces: 196
+- Total districts: 1,873
+- Coordinates: included (all levels)
+- Last updated: 2026-06-28
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All departments (JSON)](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/data/all-department.json)
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/data/all-province.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/data/all-district.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/data/schema.json)
+
+## Browse by Department
+
+- [Amazonas](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/amazonas-pe01/) — 7 provinces, 84 districts
+- [Ancash](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/ancash-pe02/) — 20 provinces, 166 districts
+- [Apurimac](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/apurimac-pe03/) — 7 provinces, 84 districts
+- [Arequipa](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/arequipa-pe04/) — 8 provinces, 109 districts
+- [Ayacucho](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/ayacucho-pe05/) — 11 provinces, 119 districts
+- [Cajamarca](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/cajamarca-pe06/) — 13 provinces, 127 districts
+- [Callao](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/callao-pe07/) — 1 provinces, 7 districts
+- [Cusco](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/cusco-pe08/) — 13 provinces, 112 districts
+- [Huancavelica](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/huancavelica-pe09/) — 7 provinces, 100 districts
+- [Huanuco](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/huanuco-pe10/) — 11 provinces, 84 districts
+- [Ica](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/ica-pe11/) — 5 provinces, 43 districts
+- [Junin](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/junin-pe12/) — 9 provinces, 123 districts
+- [La Libertad](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/la-libertad-pe13/) — 12 provinces, 83 districts
+- [Lambayeque](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/lambayeque-pe14/) — 3 provinces, 38 districts
+- [Lima](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/lima-pe15/) — 10 provinces, 171 districts
+- [Loreto](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/loreto-pe16/) — 8 provinces, 53 districts
+- [Madre de Dios](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/madre-de-dios-pe17/) — 3 provinces, 11 districts
+- [Moquegua](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/moquegua-pe18/) — 3 provinces, 20 districts
+- [Pasco](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/pasco-pe19/) — 3 provinces, 29 districts
+- [Piura](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/piura-pe20/) — 8 provinces, 65 districts
+- [Puno](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/puno-pe21/) — 13 provinces, 110 districts
+- [San Martin](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/san-martin-pe22/) — 10 provinces, 77 districts
+- [Tacna](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/tacna-pe23/) — 4 provinces, 28 districts
+- [Tumbes](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/tumbes-pe24/) — 3 provinces, 13 districts
+- [Ucayali](https://github.com/open-admin-data/peru-administrative-divisions/tree/main/divisions/ucayali-pe25/) — 4 provinces, 17 districts
+
+## Per-Department Full Data
+
+- [Amazonas](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/amazonas-pe01.txt)
+- [Ancash](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/ancash-pe02.txt)
+- [Apurimac](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/apurimac-pe03.txt)
+- [Arequipa](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/arequipa-pe04.txt)
+- [Ayacucho](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/ayacucho-pe05.txt)
+- [Cajamarca](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/cajamarca-pe06.txt)
+- [Callao](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/callao-pe07.txt)
+- [Cusco](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/cusco-pe08.txt)
+- [Huancavelica](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/huancavelica-pe09.txt)
+- [Huanuco](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/huanuco-pe10.txt)
+- [Ica](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/ica-pe11.txt)
+- [Junin](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/junin-pe12.txt)
+- [La Libertad](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/la-libertad-pe13.txt)
+- [Lambayeque](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/lambayeque-pe14.txt)
+- [Lima](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/lima-pe15.txt)
+- [Loreto](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/loreto-pe16.txt)
+- [Madre de Dios](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/madre-de-dios-pe17.txt)
+- [Moquegua](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/moquegua-pe18.txt)
+- [Pasco](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/pasco-pe19.txt)
+- [Piura](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/piura-pe20.txt)
+- [Puno](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/puno-pe21.txt)
+- [San Martin](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/san-martin-pe22.txt)
+- [Tacna](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/tacna-pe23.txt)
+- [Tumbes](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/tumbes-pe24.txt)
+- [Ucayali](https://raw.githubusercontent.com/open-admin-data/peru-administrative-divisions/main/docs/llms-full/ucayali-pe25.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (department), 2 (province), 3 (district)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Peru Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/peru-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

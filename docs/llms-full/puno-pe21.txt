@@ -1,0 +1,514 @@
+# Puno — Peru Administrative Divisions
+
+> 13 provinces, 110 districts
+> Code: PE21
+> Coordinates: -15.15, -70.093
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Azangaro
+
+Code: PE2102, Coordinates: -14.836, -70.174
+Districts: 15
+
+#### Achaya
+
+Code: PE210202, Coordinates: -15.237, -70.173
+
+#### Arapa
+
+Code: PE210203, Coordinates: -15.08, -70.093
+
+#### Asillo
+
+Code: PE210204, Coordinates: -14.727, -70.358
+
+#### Azangaro
+
+Code: PE210201, Coordinates: -14.862, -70.15
+
+#### Caminaca
+
+Code: PE210205, Coordinates: -15.295, -70.09
+
+#### Chupa
+
+Code: PE210206, Coordinates: -15.112, -69.933
+
+#### Jose Domingo Choquehuanca
+
+Code: PE210207, Coordinates: -15.035, -70.331
+
+#### Muñani (Munani)
+
+Code: PE210208, Coordinates: -14.684, -69.966
+
+#### Potoni
+
+Code: PE210209, Coordinates: -14.414, -70.056
+
+#### Saman
+
+Code: PE210210, Coordinates: -15.294, -70.027
+
+#### San Anton
+
+Code: PE210211, Coordinates: -14.52, -70.25
+
+#### San Jose
+
+Code: PE210212, Coordinates: -14.67, -70.162
+
+#### San Juan de Salinas
+
+Code: PE210213, Coordinates: -14.997, -70.119
+
+#### Santiago de Pupuja
+
+Code: PE210214, Coordinates: -15.08, -70.248
+
+#### Tirapata
+
+Code: PE210215, Coordinates: -14.925, -70.393
+
+### Carabaya
+
+Code: PE2103, Coordinates: -13.816, -70.218
+Districts: 10
+
+#### Ajoyani
+
+Code: PE210302, Coordinates: -14.184, -70.23
+
+#### Ayapata
+
+Code: PE210303, Coordinates: -13.534, -70.143
+
+#### Coasa
+
+Code: PE210304, Coordinates: -13.661, -69.834
+
+#### Corani
+
+Code: PE210305, Coordinates: -13.908, -70.66
+
+#### Crucero
+
+Code: PE210306, Coordinates: -14.351, -69.929
+
+#### Ituata
+
+Code: PE210307, Coordinates: -13.857, -70.141
+
+#### Macusani
+
+Code: PE210301, Coordinates: -14.057, -70.457
+
+#### Ollachea
+
+Code: PE210308, Coordinates: -13.75, -70.525
+
+#### San Gaban
+
+Code: PE210309, Coordinates: -13.54, -70.409
+
+#### Usicayos
+
+Code: PE210310, Coordinates: -14.148, -69.967
+
+### Chucuito
+
+Code: PE2104, Coordinates: -16.675, -69.284
+Districts: 7
+
+#### Desaguadero
+
+Code: PE210402, Coordinates: -16.613, -69.088
+
+#### Huacullani
+
+Code: PE210403, Coordinates: -16.596, -69.402
+
+#### Juli
+
+Code: PE210401, Coordinates: -16.336, -69.53
+
+#### Kelluyo
+
+Code: PE210404, Coordinates: -16.717, -69.204
+
+#### Pisacoma
+
+Code: PE210405, Coordinates: -16.948, -69.435
+
+#### Pomata
+
+Code: PE210406, Coordinates: -16.363, -69.288
+
+#### Zepita
+
+Code: PE210407, Coordinates: -16.499, -69.189
+
+### El Collao
+
+Code: PE2105, Coordinates: -16.626, -69.756
+Districts: 5
+
+#### Capazo
+
+Code: PE210502, Coordinates: -17.098, -69.714
+
+#### Conduriri
+
+Code: PE210505, Coordinates: -16.568, -69.631
+
+#### Ilave
+
+Code: PE210501, Coordinates: -16.235, -69.675
+
+#### Pilcuyo
+
+Code: PE210503, Coordinates: -16.09, -69.517
+
+#### Santa Rosa
+
+Code: PE210504, Coordinates: -16.852, -69.823
+
+### Huancane
+
+Code: PE2106, Coordinates: -15.15, -69.551
+Districts: 8
+
+#### Cojata
+
+Code: PE210602, Coordinates: -15.016, -69.447
+
+#### Huancane
+
+Code: PE210601, Coordinates: -15.184, -69.824
+
+#### Huatasani
+
+Code: PE210603, Coordinates: -15.025, -69.805
+
+#### Inchupalla
+
+Code: PE210604, Coordinates: -15.004, -69.646
+
+#### Pusi
+
+Code: PE210605, Coordinates: -15.444, -69.973
+
+#### Rosaspata
+
+Code: PE210606, Coordinates: -15.22, -69.503
+
+#### Taraco
+
+Code: PE210607, Coordinates: -15.308, -69.95
+
+#### Vilque Chico
+
+Code: PE210608, Coordinates: -15.157, -69.619
+
+### Lampa
+
+Code: PE2107, Coordinates: -15.382, -70.648
+Districts: 10
+
+#### Cabanilla
+
+Code: PE210702, Coordinates: -15.576, -70.391
+
+#### Calapuja
+
+Code: PE210703, Coordinates: -15.314, -70.212
+
+#### Lampa
+
+Code: PE210701, Coordinates: -15.338, -70.399
+
+#### Nicasio
+
+Code: PE210704, Coordinates: -15.225, -70.286
+
+#### Ocuviri
+
+Code: PE210705, Coordinates: -15.181, -70.847
+
+#### Palca
+
+Code: PE210706, Coordinates: -15.303, -70.624
+
+#### Paratia
+
+Code: PE210707, Coordinates: -15.449, -70.682
+
+#### Pucara
+
+Code: PE210708, Coordinates: -15.069, -70.451
+
+#### Santa Lucia
+
+Code: PE210709, Coordinates: -15.584, -70.616
+
+#### Vilavila
+
+Code: PE210710, Coordinates: -15.179, -70.644
+
+### Melgar
+
+Code: PE2108, Coordinates: -14.635, -70.75
+Districts: 9
+
+#### Antauta
+
+Code: PE210802, Coordinates: -14.384, -70.385
+
+#### Ayaviri
+
+Code: PE210801, Coordinates: -14.935, -70.62
+
+#### Cupi
+
+Code: PE210803, Coordinates: -14.911, -70.929
+
+#### Llalli
+
+Code: PE210804, Coordinates: -14.997, -70.924
+
+#### Macari
+
+Code: PE210805, Coordinates: -14.716, -70.952
+
+#### Nuñoa (Nunoa)
+
+Code: PE210806, Coordinates: -14.377, -70.712
+
+#### Orurillo
+
+Code: PE210807, Coordinates: -14.7, -70.499
+
+#### Santa Rosa
+
+Code: PE210808, Coordinates: -14.584, -70.822
+
+#### Umachiri
+
+Code: PE210809, Coordinates: -14.885, -70.744
+
+### Moho
+
+Code: PE2109, Coordinates: -15.35, -69.402
+Districts: 4
+
+#### Conima
+
+Code: PE210902, Coordinates: -15.454, -69.415
+
+#### Huayrapata
+
+Code: PE210903, Coordinates: -15.276, -69.287
+
+#### Moho
+
+Code: PE210901, Coordinates: -15.343, -69.493
+
+#### Tilali
+
+Code: PE210904, Coordinates: -15.488, -69.332
+
+### Puno
+
+Code: PE2101, Coordinates: -16.067, -70.047
+Districts: 15
+
+#### Acora
+
+Code: PE210102, Coordinates: -16.288, -69.908
+
+#### Amantani
+
+Code: PE210103, Coordinates: -15.665, -69.71
+
+#### Atuncolla
+
+Code: PE210104, Coordinates: -15.678, -70.156
+
+#### Capachica
+
+Code: PE210105, Coordinates: -15.604, -69.832
+
+#### Chucuito
+
+Code: PE210106, Coordinates: -15.933, -69.91
+
+#### Coata
+
+Code: PE210107, Coordinates: -15.562, -69.966
+
+#### Huata
+
+Code: PE210108, Coordinates: -15.624, -69.995
+
+#### Mañazo (Manazo)
+
+Code: PE210109, Coordinates: -15.889, -70.395
+
+#### Paucarcolla
+
+Code: PE210110, Coordinates: -15.725, -70.074
+
+#### Pichacani
+
+Code: PE210111, Coordinates: -16.252, -70.168
+
+#### Plateria
+
+Code: PE210112, Coordinates: -15.961, -69.873
+
+#### Puno
+
+Code: PE210101, Coordinates: -15.899, -70.041
+
+#### San Antonio
+
+Code: PE210113, Coordinates: -16.094, -70.322
+
+#### Tiquillaca
+
+Code: PE210114, Coordinates: -15.927, -70.288
+
+#### Vilque
+
+Code: PE210115, Coordinates: -15.788, -70.261
+
+### San Antonio de Putina
+
+Code: PE2110, Coordinates: -14.708, -69.549
+Districts: 5
+
+#### Ananea
+
+Code: PE211002, Coordinates: -14.682, -69.503
+
+#### Pedro Vilca Apaza
+
+Code: PE211003, Coordinates: -15.018, -69.904
+
+#### Putina
+
+Code: PE211001, Coordinates: -14.721, -69.798
+
+#### Quilcapuncu
+
+Code: PE211004, Coordinates: -14.848, -69.633
+
+#### Sina
+
+Code: PE211005, Coordinates: -14.491, -69.209
+
+### San Roman
+
+Code: PE2111, Coordinates: -15.674, -70.329
+Districts: 5
+
+#### Cabana
+
+Code: PE211102, Coordinates: -15.645, -70.268
+
+#### Cabanillas
+
+Code: PE211103, Coordinates: -15.827, -70.643
+
+#### Caracoto
+
+Code: PE211104, Coordinates: -15.554, -70.083
+
+#### Juliaca
+
+Code: PE211101, Coordinates: -15.445, -70.231
+
+#### San Miguel
+
+Code: PE211105, Coordinates: -15.41, -70.133
+
+### Sandia
+
+Code: PE2112, Coordinates: -13.833, -69.334
+Districts: 10
+
+#### Alto Inambari
+
+Code: PE211209, Coordinates: -14.04, -69.298
+
+#### Cuyocuyo
+
+Code: PE211202, Coordinates: -14.535, -69.555
+
+#### Limbani
+
+Code: PE211203, Coordinates: -13.839, -69.598
+
+#### Patambuco
+
+Code: PE211204, Coordinates: -14.301, -69.635
+
+#### Phara
+
+Code: PE211205, Coordinates: -14.077, -69.569
+
+#### Quiaca
+
+Code: PE211206, Coordinates: -14.45, -69.35
+
+#### San Juan del Oro
+
+Code: PE211207, Coordinates: -14.201, -69.096
+
+#### San Pedro de Putina Punco
+
+Code: PE211210, Coordinates: -13.615, -69.224
+
+#### Sandia
+
+Code: PE211201, Coordinates: -14.311, -69.435
+
+#### Yanahuaya
+
+Code: PE211208, Coordinates: -14.344, -69.116
+
+### Yunguyo
+
+Code: PE2113, Coordinates: -16.305, -69.118
+Districts: 7
+
+#### Anapia
+
+Code: PE211302, Coordinates: -16.299, -68.88
+
+#### Copani
+
+Code: PE211303, Coordinates: -16.38, -69.053
+
+#### Cuturapi
+
+Code: PE211304, Coordinates: -16.294, -69.183
+
+#### Ollaraya
+
+Code: PE211305, Coordinates: -16.234, -68.994
+
+#### Tinicachi
+
+Code: PE211306, Coordinates: -16.198, -68.97
+
+#### Unicachi
+
+Code: PE211307, Coordinates: -16.222, -68.973
+
+#### Yunguyo
+
+Code: PE211301, Coordinates: -16.278, -69.12
+

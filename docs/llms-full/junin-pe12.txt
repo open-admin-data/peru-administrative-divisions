@@ -1,0 +1,546 @@
+# Junin — Peru Administrative Divisions
+
+> 9 provinces, 123 districts
+> Code: PE12
+> Coordinates: -11.669, -74.906
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Chanchamayo
+
+Code: PE1203, Coordinates: -11.001, -75.049
+Districts: 6
+
+#### Chanchamayo
+
+Code: PE120301, Coordinates: -11.059, -75.499
+
+#### Perene
+
+Code: PE120302, Coordinates: -10.96, -75.081
+
+#### Pichanaqui
+
+Code: PE120303, Coordinates: -11.002, -74.815
+
+#### San Luis de Shuaro
+
+Code: PE120304, Coordinates: -10.842, -75.224
+
+#### San Ramon
+
+Code: PE120305, Coordinates: -11.155, -75.441
+
+#### Vitoc
+
+Code: PE120306, Coordinates: -11.259, -75.3
+
+### Chupaca
+
+Code: PE1209, Coordinates: -12.21, -75.456
+Districts: 9
+
+#### Ahuac
+
+Code: PE120902, Coordinates: -12.09, -75.345
+
+#### Chongos Bajo
+
+Code: PE120903, Coordinates: -12.181, -75.291
+
+#### Chupaca
+
+Code: PE120901, Coordinates: -12.074, -75.28
+
+#### Huachac
+
+Code: PE120904, Coordinates: -12.031, -75.339
+
+#### Huamancaca Chico
+
+Code: PE120905, Coordinates: -12.078, -75.248
+
+#### San Juan de Iscos
+
+Code: PE120906, Coordinates: -12.115, -75.298
+
+#### San Juan de Jarpa
+
+Code: PE120907, Coordinates: -12.126, -75.455
+
+#### Tres de Diciembre
+
+Code: PE120908, Coordinates: -12.118, -75.246
+
+#### Yanacancha
+
+Code: PE120909, Coordinates: -12.256, -75.46
+
+### Concepcion
+
+Code: PE1202, Coordinates: -11.807, -75.011
+Districts: 15
+
+#### Aco
+
+Code: PE120202, Coordinates: -11.955, -75.393
+
+#### Andamarca
+
+Code: PE120203, Coordinates: -11.688, -74.84
+
+#### Chambara
+
+Code: PE120204, Coordinates: -12.001, -75.431
+
+#### Cochas
+
+Code: PE120205, Coordinates: -11.612, -75.155
+
+#### Comas
+
+Code: PE120206, Coordinates: -11.658, -74.982
+
+#### Concepcion
+
+Code: PE120201, Coordinates: -11.91, -75.319
+
+#### Heroinas Toledo
+
+Code: PE120207, Coordinates: -11.839, -75.286
+
+#### Manzanares
+
+Code: PE120208, Coordinates: -12, -75.364
+
+#### Mariscal Castilla
+
+Code: PE120209, Coordinates: -11.589, -75.114
+
+#### Matahuasi
+
+Code: PE120210, Coordinates: -11.883, -75.358
+
+#### Mito
+
+Code: PE120211, Coordinates: -11.927, -75.36
+
+#### Nueve de Julio
+
+Code: PE120212, Coordinates: -11.891, -75.315
+
+#### Orcotuna
+
+Code: PE120213, Coordinates: -11.974, -75.324
+
+#### San Jose de Quero
+
+Code: PE120214, Coordinates: -12.092, -75.568
+
+#### Santa Rosa de Ocopa
+
+Code: PE120215, Coordinates: -11.87, -75.304
+
+### Huancayo
+
+Code: PE1201, Coordinates: -12.172, -75.161
+Districts: 28
+
+#### Carhuacallanga
+
+Code: PE120104, Coordinates: -12.357, -75.199
+
+#### Chacapampa
+
+Code: PE120105, Coordinates: -12.398, -75.234
+
+#### Chicche
+
+Code: PE120106, Coordinates: -12.292, -75.293
+
+#### Chilca
+
+Code: PE120107, Coordinates: -12.078, -75.183
+
+#### Chongos Alto
+
+Code: PE120108, Coordinates: -12.491, -75.433
+
+#### Chupuro
+
+Code: PE120111, Coordinates: -12.211, -75.243
+
+#### Colca
+
+Code: PE120112, Coordinates: -12.319, -75.187
+
+#### Cullhuas
+
+Code: PE120113, Coordinates: -12.26, -75.147
+
+#### El Tambo
+
+Code: PE120114, Coordinates: -11.972, -75.147
+
+#### Huacrapuquio
+
+Code: PE120116, Coordinates: -12.184, -75.212
+
+#### Hualhuas
+
+Code: PE120117, Coordinates: -11.966, -75.247
+
+#### Huancan
+
+Code: PE120119, Coordinates: -12.109, -75.209
+
+#### Huancayo
+
+Code: PE120101, Coordinates: -11.995, -75.031
+
+#### Huasicancha
+
+Code: PE120120, Coordinates: -12.366, -75.291
+
+#### Huayucachi
+
+Code: PE120121, Coordinates: -12.135, -75.22
+
+#### Ingenio
+
+Code: PE120122, Coordinates: -11.861, -75.224
+
+#### Pariahuanca
+
+Code: PE120124, Coordinates: -11.944, -74.9
+
+#### Pilcomayo
+
+Code: PE120125, Coordinates: -12.043, -75.252
+
+#### Pucara
+
+Code: PE120126, Coordinates: -12.175, -75.108
+
+#### Quichuay
+
+Code: PE120127, Coordinates: -11.851, -75.246
+
+#### Quilcas
+
+Code: PE120128, Coordinates: -11.886, -75.157
+
+#### San Agustin
+
+Code: PE120129, Coordinates: -11.989, -75.237
+
+#### San Jeronimo de Tunan
+
+Code: PE120130, Coordinates: -11.934, -75.293
+
+#### Saño (Sano)
+
+Code: PE120132, Coordinates: -11.956, -75.258
+
+#### Santo Domingo de Acobamba
+
+Code: PE120135, Coordinates: -11.836, -74.74
+
+#### Sapallanga
+
+Code: PE120133, Coordinates: -12.119, -75.139
+
+#### Sicaya
+
+Code: PE120134, Coordinates: -12.018, -75.29
+
+#### Viques
+
+Code: PE120136, Coordinates: -12.161, -75.226
+
+### Jauja
+
+Code: PE1204, Coordinates: -11.659, -75.477
+Districts: 34
+
+#### Acolla
+
+Code: PE120402, Coordinates: -11.678, -75.57
+
+#### Apata
+
+Code: PE120403, Coordinates: -11.651, -75.266
+
+#### Ataura
+
+Code: PE120404, Coordinates: -11.797, -75.446
+
+#### Canchayllo
+
+Code: PE120405, Coordinates: -11.903, -75.825
+
+#### Curicaca
+
+Code: PE120406, Coordinates: -11.766, -75.679
+
+#### El Mantaro
+
+Code: PE120407, Coordinates: -11.816, -75.388
+
+#### Huamali
+
+Code: PE120408, Coordinates: -11.789, -75.397
+
+#### Huaripampa
+
+Code: PE120409, Coordinates: -11.826, -75.485
+
+#### Huertas
+
+Code: PE120410, Coordinates: -11.766, -75.472
+
+#### Janjaillo
+
+Code: PE120411, Coordinates: -11.765, -75.62
+
+#### Jauja
+
+Code: PE120401, Coordinates: -11.775, -75.493
+
+#### Julcan
+
+Code: PE120412, Coordinates: -11.754, -75.429
+
+#### Leonor Ordoñez (Leonor Ordonez)
+
+Code: PE120413, Coordinates: -11.864, -75.426
+
+#### Llocllapampa
+
+Code: PE120414, Coordinates: -11.83, -75.626
+
+#### Marco
+
+Code: PE120415, Coordinates: -11.761, -75.566
+
+#### Masma
+
+Code: PE120416, Coordinates: -11.774, -75.415
+
+#### Masma Chicche
+
+Code: PE120417, Coordinates: -11.774, -75.358
+
+#### Molinos
+
+Code: PE120418, Coordinates: -11.595, -75.329
+
+#### Monobamba
+
+Code: PE120419, Coordinates: -11.442, -75.131
+
+#### Muqui
+
+Code: PE120420, Coordinates: -11.837, -75.436
+
+#### Muquiyauyo
+
+Code: PE120421, Coordinates: -11.836, -75.465
+
+#### Paca
+
+Code: PE120422, Coordinates: -11.689, -75.526
+
+#### Paccha
+
+Code: PE120423, Coordinates: -11.876, -75.534
+
+#### Pancan
+
+Code: PE120424, Coordinates: -11.748, -75.5
+
+#### Parco
+
+Code: PE120425, Coordinates: -11.824, -75.534
+
+#### Pomacancha
+
+Code: PE120426, Coordinates: -11.635, -75.684
+
+#### Ricran
+
+Code: PE120427, Coordinates: -11.557, -75.474
+
+#### San Lorenzo
+
+Code: PE120428, Coordinates: -11.833, -75.376
+
+#### San Pedro de Chunan
+
+Code: PE120429, Coordinates: -11.717, -75.486
+
+#### Sausa
+
+Code: PE120430, Coordinates: -11.793, -75.483
+
+#### Sincos
+
+Code: PE120431, Coordinates: -11.951, -75.555
+
+#### Tunan Marca
+
+Code: PE120432, Coordinates: -11.697, -75.605
+
+#### Yauli
+
+Code: PE120433, Coordinates: -11.685, -75.468
+
+#### Yauyos
+
+Code: PE120434, Coordinates: -11.799, -75.513
+
+### Junin
+
+Code: PE1205, Coordinates: -11.058, -75.928
+Districts: 4
+
+#### Carhuamayo
+
+Code: PE120502, Coordinates: -10.913, -76.018
+
+#### Junin
+
+Code: PE120501, Coordinates: -11.167, -75.999
+
+#### Ondores
+
+Code: PE120503, Coordinates: -11.065, -76.198
+
+#### Ulcumayo
+
+Code: PE120504, Coordinates: -10.936, -75.73
+
+### Satipo
+
+Code: PE1206, Coordinates: -11.56, -74.179
+Districts: 8
+
+#### Coviriali
+
+Code: PE120602, Coordinates: -11.319, -74.659
+
+#### Llaylla
+
+Code: PE120603, Coordinates: -11.478, -74.663
+
+#### Mazamari - Pangoa
+
+Code: PE120699, Coordinates: -11.67, -74.352
+
+#### Pampa Hermosa
+
+Code: PE120605, Coordinates: -11.433, -74.834
+
+#### Rio Negro
+
+Code: PE120607, Coordinates: -11.104, -74.723
+
+#### Rio Tambo
+
+Code: PE120608, Coordinates: -11.56, -73.784
+
+#### Satipo
+
+Code: PE120601, Coordinates: -11.154, -74.523
+
+#### Vizcatan del Ene
+
+Code: PE120609, Coordinates: -12.198, -74.177
+
+### Tarma
+
+Code: PE1207, Coordinates: -11.252, -75.695
+Districts: 9
+
+#### Acobamba
+
+Code: PE120702, Coordinates: -11.349, -75.663
+
+#### Huaricolca
+
+Code: PE120703, Coordinates: -11.522, -75.618
+
+#### Huasahuasi
+
+Code: PE120704, Coordinates: -11.109, -75.704
+
+#### La Union
+
+Code: PE120705, Coordinates: -11.363, -75.818
+
+#### Palca
+
+Code: PE120706, Coordinates: -11.326, -75.521
+
+#### Palcamayo
+
+Code: PE120707, Coordinates: -11.261, -75.774
+
+#### San Pedro de Cajas
+
+Code: PE120708, Coordinates: -11.141, -75.819
+
+#### Tapo
+
+Code: PE120709, Coordinates: -11.434, -75.537
+
+#### Tarma
+
+Code: PE120701, Coordinates: -11.459, -75.757
+
+### Yauli
+
+Code: PE1208, Coordinates: -11.505, -76.122
+Districts: 10
+
+#### Chacapalpa
+
+Code: PE120802, Coordinates: -11.717, -75.82
+
+#### Huay-Huay
+
+Code: PE120803, Coordinates: -11.718, -75.968
+
+#### La Oroya
+
+Code: PE120801, Coordinates: -11.602, -75.871
+
+#### Marcapomacocha
+
+Code: PE120804, Coordinates: -11.417, -76.252
+
+#### Morococha
+
+Code: PE120805, Coordinates: -11.51, -76.125
+
+#### Paccha
+
+Code: PE120806, Coordinates: -11.439, -75.997
+
+#### Santa Barbara de Carhuacayan
+
+Code: PE120807, Coordinates: -11.201, -76.343
+
+#### Santa Rosa de Sacco
+
+Code: PE120808, Coordinates: -11.564, -75.994
+
+#### Suitucancha
+
+Code: PE120809, Coordinates: -11.847, -75.975
+
+#### Yauli
+
+Code: PE120810, Coordinates: -11.74, -76.112
+

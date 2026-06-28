@@ -1,0 +1,566 @@
+[
+  {
+    "id": "PE1302",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ascope",
+      "en": "Ascope",
+      "slug": "ascope-pe1302"
+    },
+    "code": {
+      "id": "PE1302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.694",
+      "lon": "-79.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1303",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bolivar",
+      "en": "Bolivar",
+      "slug": "bolivar-pe1303"
+    },
+    "code": {
+      "id": "PE1303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.308",
+      "lon": "-77.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1304",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chepen",
+      "en": "Chepen",
+      "slug": "chepen-pe1304"
+    },
+    "code": {
+      "id": "PE1304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.136",
+      "lon": "-79.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1311",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Gran Chimu",
+      "en": "Gran Chimu",
+      "slug": "gran-chimu-pe1311"
+    },
+    "code": {
+      "id": "PE1311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.596",
+      "lon": "-78.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1305",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Julcan",
+      "en": "Julcan",
+      "slug": "julcan-pe1305"
+    },
+    "code": {
+      "id": "PE1305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.189",
+      "lon": "-78.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1306",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Otuzco",
+      "en": "Otuzco",
+      "slug": "otuzco-pe1306"
+    },
+    "code": {
+      "id": "PE1306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.861",
+      "lon": "-78.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1307",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pacasmayo",
+      "en": "Pacasmayo",
+      "slug": "pacasmayo-pe1307"
+    },
+    "code": {
+      "id": "PE1307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.429",
+      "lon": "-79.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1308",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pataz",
+      "en": "Pataz",
+      "slug": "pataz-pe1308"
+    },
+    "code": {
+      "id": "PE1308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.063",
+      "lon": "-77.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1309",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sanchez Carrion",
+      "en": "Sanchez Carrion",
+      "slug": "sanchez-carrion-pe1309"
+    },
+    "code": {
+      "id": "PE1309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.745",
+      "lon": "-77.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1310",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santiago de Chuco",
+      "en": "Santiago de Chuco",
+      "slug": "santiago-de-chuco-pe1310"
+    },
+    "code": {
+      "id": "PE1310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.267",
+      "lon": "-78.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1301",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-pe1301"
+    },
+    "code": {
+      "id": "PE1301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.084",
+      "lon": "-78.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1312",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Viru",
+      "en": "Viru",
+      "slug": "viru-pe1312"
+    },
+    "code": {
+      "id": "PE1312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.555",
+      "lon": "-78.538"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

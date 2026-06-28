@@ -1,0 +1,34 @@
+{
+  "id": "PE05",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ayacucho",
+    "en": "Ayacucho",
+    "slug": "ayacucho-pe05"
+  },
+  "code": {
+    "id": "PE05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 11,
+    "district": 119
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.9",
+    "lon": "-74.232"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/ayacucho-pe05/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

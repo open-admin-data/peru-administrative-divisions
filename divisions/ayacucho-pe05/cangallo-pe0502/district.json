@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE050201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cangallo",
+      "en": "Cangallo",
+      "slug": "cangallo-pe050201"
+    },
+    "code": {
+      "id": "PE050201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0502",
+      "level": 2,
+      "name": {
+        "local": "Cangallo",
+        "en": "Cangallo",
+        "slug": "cangallo-pe0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0502",
+        "level": 2,
+        "name": {
+          "local": "Cangallo",
+          "en": "Cangallo",
+          "slug": "cangallo-pe0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.597",
+      "lon": "-74.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuschi",
+      "en": "Chuschi",
+      "slug": "chuschi-pe050202"
+    },
+    "code": {
+      "id": "PE050202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0502",
+      "level": 2,
+      "name": {
+        "local": "Cangallo",
+        "en": "Cangallo",
+        "slug": "cangallo-pe0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0502",
+        "level": 2,
+        "name": {
+          "local": "Cangallo",
+          "en": "Cangallo",
+          "slug": "cangallo-pe0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.49",
+      "lon": "-74.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Los Morochucos",
+      "en": "Los Morochucos",
+      "slug": "los-morochucos-pe050203"
+    },
+    "code": {
+      "id": "PE050203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0502",
+      "level": 2,
+      "name": {
+        "local": "Cangallo",
+        "en": "Cangallo",
+        "slug": "cangallo-pe0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0502",
+        "level": 2,
+        "name": {
+          "local": "Cangallo",
+          "en": "Cangallo",
+          "slug": "cangallo-pe0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.496",
+      "lon": "-74.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maria Parado de Bellido",
+      "en": "Maria Parado de Bellido",
+      "slug": "maria-parado-de-bellido-pe050204"
+    },
+    "code": {
+      "id": "PE050204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0502",
+      "level": 2,
+      "name": {
+        "local": "Cangallo",
+        "en": "Cangallo",
+        "slug": "cangallo-pe0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0502",
+        "level": 2,
+        "name": {
+          "local": "Cangallo",
+          "en": "Cangallo",
+          "slug": "cangallo-pe0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.559",
+      "lon": "-74.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paras",
+      "en": "Paras",
+      "slug": "paras-pe050205"
+    },
+    "code": {
+      "id": "PE050205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0502",
+      "level": 2,
+      "name": {
+        "local": "Cangallo",
+        "en": "Cangallo",
+        "slug": "cangallo-pe0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0502",
+        "level": 2,
+        "name": {
+          "local": "Cangallo",
+          "en": "Cangallo",
+          "slug": "cangallo-pe0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.461",
+      "lon": "-74.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Totos",
+      "en": "Totos",
+      "slug": "totos-pe050206"
+    },
+    "code": {
+      "id": "PE050206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0502",
+      "level": 2,
+      "name": {
+        "local": "Cangallo",
+        "en": "Cangallo",
+        "slug": "cangallo-pe0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0502",
+        "level": 2,
+        "name": {
+          "local": "Cangallo",
+          "en": "Cangallo",
+          "slug": "cangallo-pe0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.56",
+      "lon": "-74.5"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

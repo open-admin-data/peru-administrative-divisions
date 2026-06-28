@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PE080902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Echarate",
+      "en": "Echarate",
+      "slug": "echarate-pe080902"
+    },
+    "code": {
+      "id": "PE080902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.275",
+      "lon": "-72.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayopata",
+      "en": "Huayopata",
+      "slug": "huayopata-pe080903"
+    },
+    "code": {
+      "id": "PE080903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.053",
+      "lon": "-72.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080911",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inkawasi",
+      "en": "Inkawasi",
+      "slug": "inkawasi-pe080911"
+    },
+    "code": {
+      "id": "PE080911",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.287",
+      "lon": "-73.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kimbiri",
+      "en": "Kimbiri",
+      "slug": "kimbiri-pe080907"
+    },
+    "code": {
+      "id": "PE080907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.616",
+      "lon": "-73.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maranura",
+      "en": "Maranura",
+      "slug": "maranura-pe080904"
+    },
+    "code": {
+      "id": "PE080904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.934",
+      "lon": "-72.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080914",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Megantoni",
+      "en": "Megantoni",
+      "slug": "megantoni-pe080914"
+    },
+    "code": {
+      "id": "PE080914",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.732",
+      "lon": "-72.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocobamba",
+      "en": "Ocobamba",
+      "slug": "ocobamba-pe080905"
+    },
+    "code": {
+      "id": "PE080905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.891",
+      "lon": "-72.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080910",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pichari",
+      "en": "Pichari",
+      "slug": "pichari-pe080910"
+    },
+    "code": {
+      "id": "PE080910",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.398",
+      "lon": "-73.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quellouno",
+      "en": "Quellouno",
+      "slug": "quellouno-pe080906"
+    },
+    "code": {
+      "id": "PE080906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.507",
+      "lon": "-72.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-pe080901"
+    },
+    "code": {
+      "id": "PE080901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.861",
+      "lon": "-72.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080908",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Teresa",
+      "en": "Santa Teresa",
+      "slug": "santa-teresa-pe080908"
+    },
+    "code": {
+      "id": "PE080908",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.231",
+      "lon": "-72.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080909",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilcabamba",
+      "en": "Vilcabamba",
+      "slug": "vilcabamba-pe080909"
+    },
+    "code": {
+      "id": "PE080909",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.043",
+      "lon": "-73.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080913",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Villa Kintiarina",
+      "en": "Villa Kintiarina",
+      "slug": "villa-kintiarina-pe080913"
+    },
+    "code": {
+      "id": "PE080913",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.911",
+      "lon": "-73.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080912",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Villa Virgen",
+      "en": "Villa Virgen",
+      "slug": "villa-virgen-pe080912"
+    },
+    "code": {
+      "id": "PE080912",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0809",
+      "level": 2,
+      "name": {
+        "local": "La Convencion",
+        "en": "La Convencion",
+        "slug": "la-convencion-pe0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0809",
+        "level": 2,
+        "name": {
+          "local": "La Convencion",
+          "en": "La Convencion",
+          "slug": "la-convencion-pe0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.049",
+      "lon": "-73.356"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

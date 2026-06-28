@@ -1,0 +1,866 @@
+[
+  {
+    "id": "PE021002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anra",
+      "en": "Anra",
+      "slug": "anra-pe021002"
+    },
+    "code": {
+      "id": "PE021002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.257",
+      "lon": "-76.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cajay",
+      "en": "Cajay",
+      "slug": "cajay-pe021003"
+    },
+    "code": {
+      "id": "PE021003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.274",
+      "lon": "-77.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chavin de Huantar",
+      "en": "Chavin de Huantar",
+      "slug": "chavin-de-huantar-pe021004"
+    },
+    "code": {
+      "id": "PE021004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.665",
+      "lon": "-77.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacachi",
+      "en": "Huacachi",
+      "slug": "huacachi-pe021005"
+    },
+    "code": {
+      "id": "PE021005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.314",
+      "lon": "-76.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacchis",
+      "en": "Huacchis",
+      "slug": "huacchis-pe021006"
+    },
+    "code": {
+      "id": "PE021006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.193",
+      "lon": "-76.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huachis",
+      "en": "Huachis",
+      "slug": "huachis-pe021007"
+    },
+    "code": {
+      "id": "PE021007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.421",
+      "lon": "-77.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021008",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huantar",
+      "en": "Huantar",
+      "slug": "huantar-pe021008"
+    },
+    "code": {
+      "id": "PE021008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.465",
+      "lon": "-77.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huari",
+      "en": "Huari",
+      "slug": "huari-pe021001"
+    },
+    "code": {
+      "id": "PE021001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.299",
+      "lon": "-77.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021009",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Masin",
+      "en": "Masin",
+      "slug": "masin-pe021009"
+    },
+    "code": {
+      "id": "PE021009",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.338",
+      "lon": "-77.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021010",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucas",
+      "en": "Paucas",
+      "slug": "paucas-pe021010"
+    },
+    "code": {
+      "id": "PE021010",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.162",
+      "lon": "-76.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021011",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ponto",
+      "en": "Ponto",
+      "slug": "ponto-pe021011"
+    },
+    "code": {
+      "id": "PE021011",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.342",
+      "lon": "-76.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021012",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rahuapampa",
+      "en": "Rahuapampa",
+      "slug": "rahuapampa-pe021012"
+    },
+    "code": {
+      "id": "PE021012",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.351",
+      "lon": "-77.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021013",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rapayan",
+      "en": "Rapayan",
+      "slug": "rapayan-pe021013"
+    },
+    "code": {
+      "id": "PE021013",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.274",
+      "lon": "-76.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021014",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Marcos",
+      "en": "San Marcos",
+      "slug": "san-marcos-pe021014"
+    },
+    "code": {
+      "id": "PE021014",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.635",
+      "lon": "-77.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021015",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Chana",
+      "en": "San Pedro de Chana",
+      "slug": "san-pedro-de-chana-pe021015"
+    },
+    "code": {
+      "id": "PE021015",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.471",
+      "lon": "-76.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021016",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uco",
+      "en": "Uco",
+      "slug": "uco-pe021016"
+    },
+    "code": {
+      "id": "PE021016",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0210",
+      "level": 2,
+      "name": {
+        "local": "Huari",
+        "en": "Huari",
+        "slug": "huari-pe0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0210",
+        "level": 2,
+        "name": {
+          "local": "Huari",
+          "en": "Huari",
+          "slug": "huari-pe0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.182",
+      "lon": "-76.933"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE150802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ambar",
+      "en": "Ambar",
+      "slug": "ambar-pe150802"
+    },
+    "code": {
+      "id": "PE150802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.787",
+      "lon": "-77.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caleta de Carquin",
+      "en": "Caleta de Carquin",
+      "slug": "caleta-de-carquin-pe150803"
+    },
+    "code": {
+      "id": "PE150803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.088",
+      "lon": "-77.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Checras",
+      "en": "Checras",
+      "slug": "checras-pe150804"
+    },
+    "code": {
+      "id": "PE150804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.933",
+      "lon": "-76.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacho",
+      "en": "Huacho",
+      "slug": "huacho-pe150801"
+    },
+    "code": {
+      "id": "PE150801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.273",
+      "lon": "-77.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Hualmay",
+      "en": "Hualmay",
+      "slug": "hualmay-pe150805"
+    },
+    "code": {
+      "id": "PE150805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.091",
+      "lon": "-77.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaura",
+      "en": "Huaura",
+      "slug": "huaura-pe150806"
+    },
+    "code": {
+      "id": "PE150806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.994",
+      "lon": "-77.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leoncio Prado",
+      "en": "Leoncio Prado",
+      "slug": "leoncio-prado-pe150807"
+    },
+    "code": {
+      "id": "PE150807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.058",
+      "lon": "-76.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paccho",
+      "en": "Paccho",
+      "slug": "paccho-pe150808"
+    },
+    "code": {
+      "id": "PE150808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.96",
+      "lon": "-76.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Leonor",
+      "en": "Santa Leonor",
+      "slug": "santa-leonor-pe150809"
+    },
+    "code": {
+      "id": "PE150809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.955",
+      "lon": "-76.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150810",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Maria",
+      "en": "Santa Maria",
+      "slug": "santa-maria-pe150810"
+    },
+    "code": {
+      "id": "PE150810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.118",
+      "lon": "-77.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150811",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sayan",
+      "en": "Sayan",
+      "slug": "sayan-pe150811"
+    },
+    "code": {
+      "id": "PE150811",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.133",
+      "lon": "-77.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150812",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vegueta",
+      "en": "Vegueta",
+      "slug": "vegueta-pe150812"
+    },
+    "code": {
+      "id": "PE150812",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1508",
+      "level": 2,
+      "name": {
+        "local": "Huaura",
+        "en": "Huaura",
+        "slug": "huaura-pe1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1508",
+        "level": 2,
+        "name": {
+          "local": "Huaura",
+          "en": "Huaura",
+          "slug": "huaura-pe1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.96",
+      "lon": "-77.594"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

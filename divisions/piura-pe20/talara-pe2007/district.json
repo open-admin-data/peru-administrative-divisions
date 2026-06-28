@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE200702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Alto",
+      "en": "El Alto",
+      "slug": "el-alto-pe200702"
+    },
+    "code": {
+      "id": "PE200702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2007",
+      "level": 2,
+      "name": {
+        "local": "Talara",
+        "en": "Talara",
+        "slug": "talara-pe2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2007",
+        "level": 2,
+        "name": {
+          "local": "Talara",
+          "en": "Talara",
+          "slug": "talara-pe2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.305",
+      "lon": "-81.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Brea",
+      "en": "La Brea",
+      "slug": "la-brea-pe200703"
+    },
+    "code": {
+      "id": "PE200703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2007",
+      "level": 2,
+      "name": {
+        "local": "Talara",
+        "en": "Talara",
+        "slug": "talara-pe2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2007",
+        "level": 2,
+        "name": {
+          "local": "Talara",
+          "en": "Talara",
+          "slug": "talara-pe2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.706",
+      "lon": "-81.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lobitos",
+      "en": "Lobitos",
+      "slug": "lobitos-pe200704"
+    },
+    "code": {
+      "id": "PE200704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2007",
+      "level": 2,
+      "name": {
+        "local": "Talara",
+        "en": "Talara",
+        "slug": "talara-pe2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2007",
+        "level": 2,
+        "name": {
+          "local": "Talara",
+          "en": "Talara",
+          "slug": "talara-pe2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.407",
+      "lon": "-81.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Los Organos",
+      "en": "Los Organos",
+      "slug": "los-organos-pe200705"
+    },
+    "code": {
+      "id": "PE200705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2007",
+      "level": 2,
+      "name": {
+        "local": "Talara",
+        "en": "Talara",
+        "slug": "talara-pe2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2007",
+        "level": 2,
+        "name": {
+          "local": "Talara",
+          "en": "Talara",
+          "slug": "talara-pe2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.178",
+      "lon": "-81.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mancora",
+      "en": "Mancora",
+      "slug": "mancora-pe200706"
+    },
+    "code": {
+      "id": "PE200706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2007",
+      "level": 2,
+      "name": {
+        "local": "Talara",
+        "en": "Talara",
+        "slug": "talara-pe2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2007",
+        "level": 2,
+        "name": {
+          "local": "Talara",
+          "en": "Talara",
+          "slug": "talara-pe2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.157",
+      "lon": "-81.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pariñas",
+      "en": "Parinas",
+      "slug": "parinas-pe200701"
+    },
+    "code": {
+      "id": "PE200701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2007",
+      "level": 2,
+      "name": {
+        "local": "Talara",
+        "en": "Talara",
+        "slug": "talara-pe2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2007",
+        "level": 2,
+        "name": {
+          "local": "Talara",
+          "en": "Talara",
+          "slug": "talara-pe2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.488",
+      "lon": "-81.062"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

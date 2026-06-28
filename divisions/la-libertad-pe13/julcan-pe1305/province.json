@@ -1,0 +1,47 @@
+{
+  "id": "PE1305",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Julcan",
+    "en": "Julcan",
+    "slug": "julcan-pe1305"
+  },
+  "code": {
+    "id": "PE1305",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.189",
+    "lon": "-78.461"
+  },
+  "metadata": {},
+  "source": {}
+}

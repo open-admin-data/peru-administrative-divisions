@@ -1,0 +1,743 @@
+# Lima — Peru Administrative Divisions
+
+> 10 provinces, 171 districts
+> Code: PE15
+> Coordinates: -11.799, -76.653
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Barranca
+
+Code: PE1502, Coordinates: -10.626, -77.729
+Districts: 5
+
+#### Barranca
+
+Code: PE150201, Coordinates: -10.722, -77.707
+
+#### Paramonga
+
+Code: PE150202, Coordinates: -10.507, -77.751
+
+#### Pativilca
+
+Code: PE150203, Coordinates: -10.619, -77.651
+
+#### Supe
+
+Code: PE150204, Coordinates: -10.814, -77.602
+
+#### Supe Puerto
+
+Code: PE150205, Coordinates: -10.788, -77.731
+
+### Cajatambo
+
+Code: PE1503, Coordinates: -10.486, -77.013
+Districts: 5
+
+#### Cajatambo
+
+Code: PE150301, Coordinates: -10.445, -76.957
+
+#### Copa
+
+Code: PE150302, Coordinates: -10.379, -77.059
+
+#### Gorgor
+
+Code: PE150303, Coordinates: -10.62, -76.989
+
+#### Huancapon
+
+Code: PE150304, Coordinates: -10.524, -77.113
+
+#### Manas
+
+Code: PE150305, Coordinates: -10.614, -77.223
+
+### Cañete (Canete)
+
+Code: PE1505, Coordinates: -12.8, -76.398
+Districts: 16
+
+#### Asia
+
+Code: PE150502, Coordinates: -12.804, -76.49
+
+#### Calango
+
+Code: PE150503, Coordinates: -12.466, -76.438
+
+#### Cerro Azul
+
+Code: PE150504, Coordinates: -12.967, -76.469
+
+#### Chilca
+
+Code: PE150505, Coordinates: -12.419, -76.604
+
+#### Coayllo
+
+Code: PE150506, Coordinates: -12.652, -76.424
+
+#### Imperial
+
+Code: PE150507, Coordinates: -13.041, -76.365
+
+#### Lunahuana
+
+Code: PE150508, Coordinates: -13.012, -76.099
+
+#### Mala
+
+Code: PE150509, Coordinates: -12.655, -76.607
+
+#### Nuevo Imperial
+
+Code: PE150510, Coordinates: -12.945, -76.253
+
+#### Pacaran
+
+Code: PE150511, Coordinates: -12.895, -76.089
+
+#### Quilmana
+
+Code: PE150512, Coordinates: -12.868, -76.345
+
+#### San Antonio
+
+Code: PE150513, Coordinates: -12.616, -76.668
+
+#### San Luis
+
+Code: PE150514, Coordinates: -13.049, -76.422
+
+#### San Vicente de Cañete (San Vicente de Canete)
+
+Code: PE150501, Coordinates: -13.19, -76.255
+
+#### Santa Cruz de Flores
+
+Code: PE150515, Coordinates: -12.562, -76.661
+
+#### Zuñiga (Zuniga)
+
+Code: PE150516, Coordinates: -12.839, -76.02
+
+### Canta
+
+Code: PE1504, Coordinates: -11.534, -76.709
+Districts: 7
+
+#### Arahuay
+
+Code: PE150402, Coordinates: -11.65, -76.683
+
+#### Canta
+
+Code: PE150401, Coordinates: -11.473, -76.569
+
+#### Huamantanga
+
+Code: PE150403, Coordinates: -11.553, -76.817
+
+#### Huaros
+
+Code: PE150404, Coordinates: -11.41, -76.476
+
+#### Lachaqui
+
+Code: PE150405, Coordinates: -11.559, -76.598
+
+#### San Buenaventura
+
+Code: PE150406, Coordinates: -11.443, -76.647
+
+#### Santa Rosa de Quives
+
+Code: PE150407, Coordinates: -11.649, -76.817
+
+### Huaral
+
+Code: PE1506, Coordinates: -11.358, -76.915
+Districts: 12
+
+#### Atavillos Alto
+
+Code: PE150602, Coordinates: -11.278, -76.616
+
+#### Atavillos Bajo
+
+Code: PE150603, Coordinates: -11.348, -76.755
+
+#### Aucallama
+
+Code: PE150604, Coordinates: -11.526, -77.028
+
+#### Chancay
+
+Code: PE150605, Coordinates: -11.5, -77.3
+
+#### Huaral
+
+Code: PE150601, Coordinates: -11.405, -77.19
+
+#### Ihuari
+
+Code: PE150606, Coordinates: -11.213, -76.976
+
+#### Lampian
+
+Code: PE150607, Coordinates: -11.242, -76.854
+
+#### Pacaraos
+
+Code: PE150608, Coordinates: -11.14, -76.676
+
+#### San Miguel de Acos
+
+Code: PE150609, Coordinates: -11.294, -76.765
+
+#### Santa Cruz de Andamarca
+
+Code: PE150610, Coordinates: -11.139, -76.566
+
+#### Sumbilca
+
+Code: PE150611, Coordinates: -11.394, -76.85
+
+#### Veintisiete de Noviembre
+
+Code: PE150612, Coordinates: -11.155, -76.774
+
+### Huarochiri
+
+Code: PE1507, Coordinates: -11.934, -76.36
+Districts: 32
+
+#### Antioquia
+
+Code: PE150702, Coordinates: -12.058, -76.561
+
+#### Callahuanca
+
+Code: PE150703, Coordinates: -11.815, -76.581
+
+#### Carampoma
+
+Code: PE150704, Coordinates: -11.628, -76.374
+
+#### Chicla
+
+Code: PE150705, Coordinates: -11.673, -76.246
+
+#### Cuenca
+
+Code: PE150706, Coordinates: -12.146, -76.448
+
+#### Huachupampa
+
+Code: PE150707, Coordinates: -11.688, -76.611
+
+#### Huanza
+
+Code: PE150708, Coordinates: -11.563, -76.433
+
+#### Huarochiri
+
+Code: PE150709, Coordinates: -12.047, -76.292
+
+#### Lahuaytambo
+
+Code: PE150710, Coordinates: -12.097, -76.4
+
+#### Langa
+
+Code: PE150711, Coordinates: -12.156, -76.373
+
+#### Laraos
+
+Code: PE150712, Coordinates: -11.58, -76.534
+
+#### Mariatana
+
+Code: PE150713, Coordinates: -12.266, -76.368
+
+#### Matucana
+
+Code: PE150701, Coordinates: -11.81, -76.392
+
+#### Ricardo Palma
+
+Code: PE150714, Coordinates: -11.939, -76.622
+
+#### San Andres de Tupicocha
+
+Code: PE150715, Coordinates: -11.987, -76.456
+
+#### San Antonio
+
+Code: PE150716, Coordinates: -11.806, -76.787
+
+#### San Bartolome
+
+Code: PE150717, Coordinates: -11.916, -76.499
+
+#### San Damian
+
+Code: PE150718, Coordinates: -11.96, -76.329
+
+#### San Juan de Iris
+
+Code: PE150719, Coordinates: -11.725, -76.468
+
+#### San Juan de Tantaranche
+
+Code: PE150720, Coordinates: -12.01, -76.131
+
+#### San Lorenzo de Quinti
+
+Code: PE150721, Coordinates: -12.107, -76.119
+
+#### San Mateo
+
+Code: PE150722, Coordinates: -11.802, -76.239
+
+#### San Mateo de Otao
+
+Code: PE150723, Coordinates: -11.836, -76.522
+
+#### San Pedro de Casta
+
+Code: PE150724, Coordinates: -11.774, -76.555
+
+#### San Pedro de Huancayre
+
+Code: PE150725, Coordinates: -12.094, -76.203
+
+#### Sangallaya
+
+Code: PE150726, Coordinates: -12.219, -76.269
+
+#### Santa Cruz de Cocachacra
+
+Code: PE150727, Coordinates: -11.927, -76.56
+
+#### Santa Eulalia
+
+Code: PE150728, Coordinates: -11.844, -76.655
+
+#### Santiago de Anchucaya
+
+Code: PE150729, Coordinates: -12.041, -76.201
+
+#### Santiago de Tuna
+
+Code: PE150730, Coordinates: -11.979, -76.531
+
+#### Santo Domingo de los Olleros
+
+Code: PE150731, Coordinates: -12.269, -76.533
+
+#### Surco
+
+Code: PE150732, Coordinates: -11.868, -76.458
+
+### Huaura
+
+Code: PE1508, Coordinates: -11.027, -77.14
+Districts: 12
+
+#### Ambar
+
+Code: PE150802, Coordinates: -10.787, -77.305
+
+#### Caleta de Carquin
+
+Code: PE150803, Coordinates: -11.088, -77.619
+
+#### Checras
+
+Code: PE150804, Coordinates: -10.933, -76.833
+
+#### Huacho
+
+Code: PE150801, Coordinates: -11.273, -77.521
+
+#### Hualmay
+
+Code: PE150805, Coordinates: -11.091, -77.604
+
+#### Huaura
+
+Code: PE150806, Coordinates: -10.994, -77.437
+
+#### Leoncio Prado
+
+Code: PE150807, Coordinates: -11.058, -76.918
+
+#### Paccho
+
+Code: PE150808, Coordinates: -10.96, -76.956
+
+#### Santa Leonor
+
+Code: PE150809, Coordinates: -10.955, -76.673
+
+#### Santa Maria
+
+Code: PE150810, Coordinates: -11.118, -77.42
+
+#### Sayan
+
+Code: PE150811, Coordinates: -11.133, -77.219
+
+#### Vegueta
+
+Code: PE150812, Coordinates: -10.96, -77.594
+
+### Lima
+
+Code: PE1501, Coordinates: -12.046, -76.884
+Districts: 43
+
+#### Ancon
+
+Code: PE150102, Coordinates: -11.697, -77.091
+
+#### Ate
+
+Code: PE150103, Coordinates: -12.039, -76.897
+
+#### Barranco
+
+Code: PE150104, Coordinates: -12.144, -77.02
+
+#### Breña (Brena)
+
+Code: PE150105, Coordinates: -12.059, -77.05
+
+#### Carabayllo
+
+Code: PE150106, Coordinates: -11.819, -76.998
+
+#### Chaclacayo
+
+Code: PE150107, Coordinates: -11.992, -76.776
+
+#### Chorrillos
+
+Code: PE150108, Coordinates: -12.192, -77.009
+
+#### Cieneguilla
+
+Code: PE150109, Coordinates: -12.073, -76.777
+
+#### Comas
+
+Code: PE150110, Coordinates: -11.933, -77.041
+
+#### El Agustino
+
+Code: PE150111, Coordinates: -12.042, -76.996
+
+#### Independencia
+
+Code: PE150112, Coordinates: -11.989, -77.047
+
+#### Jesus Maria
+
+Code: PE150113, Coordinates: -12.078, -77.046
+
+#### La Molina
+
+Code: PE150114, Coordinates: -12.09, -76.922
+
+#### La Victoria
+
+Code: PE150115, Coordinates: -12.074, -77.018
+
+#### Lima
+
+Code: PE150101, Coordinates: -12.056, -77.026
+
+#### Lince
+
+Code: PE150116, Coordinates: -12.087, -77.037
+
+#### Los Olivos
+
+Code: PE150117, Coordinates: -11.966, -77.073
+
+#### Lurigancho
+
+Code: PE150118, Coordinates: -11.948, -76.762
+
+#### Lurin
+
+Code: PE150119, Coordinates: -12.238, -76.784
+
+#### Magdalena del Mar
+
+Code: PE150120, Coordinates: -12.096, -77.068
+
+#### Miraflores
+
+Code: PE150122, Coordinates: -12.121, -77.026
+
+#### Pachacamac
+
+Code: PE150123, Coordinates: -12.15, -76.791
+
+#### Pucusana
+
+Code: PE150124, Coordinates: -12.468, -76.772
+
+#### Pueblo Libre
+
+Code: PE150121, Coordinates: -12.077, -77.068
+
+#### Puente Piedra
+
+Code: PE150125, Coordinates: -11.876, -77.075
+
+#### Punta Hermosa
+
+Code: PE150126, Coordinates: -12.262, -76.729
+
+#### Punta Negra
+
+Code: PE150127, Coordinates: -12.298, -76.699
+
+#### Rimac
+
+Code: PE150128, Coordinates: -12.02, -77.035
+
+#### San Bartolo
+
+Code: PE150129, Coordinates: -12.368, -76.719
+
+#### San Borja
+
+Code: PE150130, Coordinates: -12.096, -76.996
+
+#### San Isidro
+
+Code: PE150131, Coordinates: -12.098, -77.035
+
+#### San Juan de Lurigancho
+
+Code: PE150132, Coordinates: -11.949, -76.978
+
+#### San Juan de Miraflores
+
+Code: PE150133, Coordinates: -12.155, -76.973
+
+#### San Luis
+
+Code: PE150134, Coordinates: -12.072, -76.996
+
+#### San Martin de Porres
+
+Code: PE150135, Coordinates: -11.988, -77.098
+
+#### San Miguel
+
+Code: PE150136, Coordinates: -12.078, -77.096
+
+#### Santa Anita
+
+Code: PE150137, Coordinates: -12.043, -76.962
+
+#### Santa Maria del Mar
+
+Code: PE150138, Coordinates: -12.408, -76.766
+
+#### Santa Rosa
+
+Code: PE150139, Coordinates: -11.805, -77.16
+
+#### Santiago de Surco
+
+Code: PE150140, Coordinates: -12.125, -76.982
+
+#### Surquillo
+
+Code: PE150141, Coordinates: -12.114, -77.01
+
+#### Villa El Salvador
+
+Code: PE150142, Coordinates: -12.217, -76.949
+
+#### Villa Maria del Triunfo
+
+Code: PE150143, Coordinates: -12.177, -76.919
+
+### Oyon
+
+Code: PE1509, Coordinates: -10.718, -76.84
+Districts: 6
+
+#### Andajes
+
+Code: PE150902, Coordinates: -10.764, -76.932
+
+#### Caujul
+
+Code: PE150903, Coordinates: -10.778, -77
+
+#### Cochamarca
+
+Code: PE150904, Coordinates: -10.882, -77.14
+
+#### Navan
+
+Code: PE150905, Coordinates: -10.862, -77.04
+
+#### Oyon
+
+Code: PE150901, Coordinates: -10.654, -76.768
+
+#### Pachangara
+
+Code: PE150906, Coordinates: -10.836, -76.813
+
+### Yauyos
+
+Code: PE1510, Coordinates: -12.522, -75.946
+Districts: 33
+
+#### Alis
+
+Code: PE151002, Coordinates: -12.289, -75.663
+
+#### Allauca
+
+Code: PE151003, Coordinates: -12.634, -76.036
+
+#### Ayaviri
+
+Code: PE151004, Coordinates: -12.362, -76.061
+
+#### Azangaro
+
+Code: PE151005, Coordinates: -13.011, -75.825
+
+#### Cacra
+
+Code: PE151006, Coordinates: -12.763, -75.733
+
+#### Carania
+
+Code: PE151007, Coordinates: -12.369, -75.876
+
+#### Catahuasi
+
+Code: PE151008, Coordinates: -12.74, -75.921
+
+#### Chocos
+
+Code: PE151009, Coordinates: -12.927, -75.914
+
+#### Cochas
+
+Code: PE151010, Coordinates: -12.285, -76.195
+
+#### Colonia
+
+Code: PE151011, Coordinates: -12.575, -75.856
+
+#### Hongos
+
+Code: PE151012, Coordinates: -12.761, -75.666
+
+#### Huampara
+
+Code: PE151013, Coordinates: -12.358, -76.185
+
+#### Huancaya
+
+Code: PE151014, Coordinates: -12.102, -75.82
+
+#### Huañec (Huanec)
+
+Code: PE151017, Coordinates: -12.268, -76.06
+
+#### Huangascar
+
+Code: PE151015, Coordinates: -12.935, -75.82
+
+#### Huantan
+
+Code: PE151016, Coordinates: -12.514, -75.706
+
+#### Laraos
+
+Code: PE151018, Coordinates: -12.406, -75.672
+
+#### Lincha
+
+Code: PE151019, Coordinates: -12.801, -75.604
+
+#### Madean
+
+Code: PE151020, Coordinates: -12.953, -75.705
+
+#### Miraflores
+
+Code: PE151021, Coordinates: -12.216, -75.893
+
+#### Omas
+
+Code: PE151022, Coordinates: -12.486, -76.283
+
+#### Putinza
+
+Code: PE151023, Coordinates: -12.663, -75.911
+
+#### Quinches
+
+Code: PE151024, Coordinates: -12.307, -76.151
+
+#### Quinocay
+
+Code: PE151025, Coordinates: -12.341, -76.28
+
+#### San Joaquin
+
+Code: PE151026, Coordinates: -12.244, -76.112
+
+#### San Pedro de Pilas
+
+Code: PE151027, Coordinates: -12.497, -76.191
+
+#### Tanta
+
+Code: PE151028, Coordinates: -12.124, -76.012
+
+#### Tauripampa
+
+Code: PE151029, Coordinates: -12.689, -76.184
+
+#### Tomas
+
+Code: PE151030, Coordinates: -12.165, -75.707
+
+#### Tupe
+
+Code: PE151031, Coordinates: -12.681, -75.758
+
+#### Viñac (Vinac)
+
+Code: PE151032, Coordinates: -12.895, -75.756
+
+#### Vitis
+
+Code: PE151033, Coordinates: -12.166, -75.855
+
+#### Yauyos
+
+Code: PE151001, Coordinates: -12.482, -75.971
+

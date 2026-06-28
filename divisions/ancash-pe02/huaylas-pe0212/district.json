@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE021201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caraz",
+      "en": "Caraz",
+      "slug": "caraz-pe021201"
+    },
+    "code": {
+      "id": "PE021201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.024",
+      "lon": "-77.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huallanca",
+      "en": "Huallanca",
+      "slug": "huallanca-pe021202"
+    },
+    "code": {
+      "id": "PE021202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.795",
+      "lon": "-77.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huata",
+      "en": "Huata",
+      "slug": "huata-pe021203"
+    },
+    "code": {
+      "id": "PE021203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.033",
+      "lon": "-77.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaylas",
+      "en": "Huaylas",
+      "slug": "huaylas-pe021204"
+    },
+    "code": {
+      "id": "PE021204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.883",
+      "lon": "-77.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mato",
+      "en": "Mato",
+      "slug": "mato-pe021205"
+    },
+    "code": {
+      "id": "PE021205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.959",
+      "lon": "-77.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pamparomas",
+      "en": "Pamparomas",
+      "slug": "pamparomas-pe021206"
+    },
+    "code": {
+      "id": "PE021206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.12",
+      "lon": "-77.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pueblo Libre",
+      "en": "Pueblo Libre",
+      "slug": "pueblo-libre-pe021207"
+    },
+    "code": {
+      "id": "PE021207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.151",
+      "lon": "-77.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe021208"
+    },
+    "code": {
+      "id": "PE021208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.909",
+      "lon": "-77.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Toribio",
+      "en": "Santo Toribio",
+      "slug": "santo-toribio-pe021209"
+    },
+    "code": {
+      "id": "PE021209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.846",
+      "lon": "-77.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yuracmarca",
+      "en": "Yuracmarca",
+      "slug": "yuracmarca-pe021210"
+    },
+    "code": {
+      "id": "PE021210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0212",
+      "level": 2,
+      "name": {
+        "local": "Huaylas",
+        "en": "Huaylas",
+        "slug": "huaylas-pe0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0212",
+        "level": 2,
+        "name": {
+          "local": "Huaylas",
+          "en": "Huaylas",
+          "slug": "huaylas-pe0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.768",
+      "lon": "-77.726"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

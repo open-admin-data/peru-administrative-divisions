@@ -1,0 +1,61 @@
+# Peru Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Per-Department Data Files
+
+- [Amazonas](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/amazonas-pe01.txt) — 7 provinces, 84 districts
+- [Ancash](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/ancash-pe02.txt) — 20 provinces, 166 districts
+- [Apurimac](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/apurimac-pe03.txt) — 7 provinces, 84 districts
+- [Arequipa](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/arequipa-pe04.txt) — 8 provinces, 109 districts
+- [Ayacucho](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/ayacucho-pe05.txt) — 11 provinces, 119 districts
+- [Cajamarca](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/cajamarca-pe06.txt) — 13 provinces, 127 districts
+- [Callao](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/callao-pe07.txt) — 1 provinces, 7 districts
+- [Cusco](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/cusco-pe08.txt) — 13 provinces, 112 districts
+- [Huancavelica](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/huancavelica-pe09.txt) — 7 provinces, 100 districts
+- [Huanuco](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/huanuco-pe10.txt) — 11 provinces, 84 districts
+- [Ica](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/ica-pe11.txt) — 5 provinces, 43 districts
+- [Junin](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/junin-pe12.txt) — 9 provinces, 123 districts
+- [La Libertad](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/la-libertad-pe13.txt) — 12 provinces, 83 districts
+- [Lambayeque](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/lambayeque-pe14.txt) — 3 provinces, 38 districts
+- [Lima](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/lima-pe15.txt) — 10 provinces, 171 districts
+- [Loreto](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/loreto-pe16.txt) — 8 provinces, 53 districts
+- [Madre de Dios](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/madre-de-dios-pe17.txt) — 3 provinces, 11 districts
+- [Moquegua](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/moquegua-pe18.txt) — 3 provinces, 20 districts
+- [Pasco](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/pasco-pe19.txt) — 3 provinces, 29 districts
+- [Piura](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/piura-pe20.txt) — 8 provinces, 65 districts
+- [Puno](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/puno-pe21.txt) — 13 provinces, 110 districts
+- [San Martin](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/san-martin-pe22.txt) — 10 provinces, 77 districts
+- [Tacna](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/tacna-pe23.txt) — 4 provinces, 28 districts
+- [Tumbes](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/tumbes-pe24.txt) — 3 provinces, 13 districts
+- [Ucayali](https://github.com/open-admin-data/peru-administrative-divisions/blob/main/docs/llms-full/ucayali-pe25.txt) — 4 provinces, 17 districts
+
+## Summary
+
+| Department | Provinces | Districts | 
+|---|---|---|
+| Amazonas | 7 | 84 | 
+| Ancash | 20 | 166 | 
+| Apurimac | 7 | 84 | 
+| Arequipa | 8 | 109 | 
+| Ayacucho | 11 | 119 | 
+| Cajamarca | 13 | 127 | 
+| Callao | 1 | 7 | 
+| Cusco | 13 | 112 | 
+| Huancavelica | 7 | 100 | 
+| Huanuco | 11 | 84 | 
+| Ica | 5 | 43 | 
+| Junin | 9 | 123 | 
+| La Libertad | 12 | 83 | 
+| Lambayeque | 3 | 38 | 
+| Lima | 10 | 171 | 
+| Loreto | 8 | 53 | 
+| Madre de Dios | 3 | 11 | 
+| Moquegua | 3 | 20 | 
+| Pasco | 3 | 29 | 
+| Piura | 8 | 65 | 
+| Puno | 13 | 110 | 
+| San Martin | 10 | 77 | 
+| Tacna | 4 | 28 | 
+| Tumbes | 3 | 13 | 
+| Ucayali | 4 | 17 | 

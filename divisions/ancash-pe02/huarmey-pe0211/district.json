@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE021102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochapeti",
+      "en": "Cochapeti",
+      "slug": "cochapeti-pe021102"
+    },
+    "code": {
+      "id": "PE021102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0211",
+      "level": 2,
+      "name": {
+        "local": "Huarmey",
+        "en": "Huarmey",
+        "slug": "huarmey-pe0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0211",
+        "level": 2,
+        "name": {
+          "local": "Huarmey",
+          "en": "Huarmey",
+          "slug": "huarmey-pe0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.98",
+      "lon": "-77.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Culebras",
+      "en": "Culebras",
+      "slug": "culebras-pe021103"
+    },
+    "code": {
+      "id": "PE021103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0211",
+      "level": 2,
+      "name": {
+        "local": "Huarmey",
+        "en": "Huarmey",
+        "slug": "huarmey-pe0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0211",
+        "level": 2,
+        "name": {
+          "local": "Huarmey",
+          "en": "Huarmey",
+          "slug": "huarmey-pe0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.842",
+      "lon": "-78.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huarmey",
+      "en": "Huarmey",
+      "slug": "huarmey-pe021101"
+    },
+    "code": {
+      "id": "PE021101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0211",
+      "level": 2,
+      "name": {
+        "local": "Huarmey",
+        "en": "Huarmey",
+        "slug": "huarmey-pe0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0211",
+        "level": 2,
+        "name": {
+          "local": "Huarmey",
+          "en": "Huarmey",
+          "slug": "huarmey-pe0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.212",
+      "lon": "-77.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayan",
+      "en": "Huayan",
+      "slug": "huayan-pe021104"
+    },
+    "code": {
+      "id": "PE021104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0211",
+      "level": 2,
+      "name": {
+        "local": "Huarmey",
+        "en": "Huarmey",
+        "slug": "huarmey-pe0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0211",
+        "level": 2,
+        "name": {
+          "local": "Huarmey",
+          "en": "Huarmey",
+          "slug": "huarmey-pe0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.906",
+      "lon": "-77.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Malvas",
+      "en": "Malvas",
+      "slug": "malvas-pe021105"
+    },
+    "code": {
+      "id": "PE021105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0211",
+      "level": 2,
+      "name": {
+        "local": "Huarmey",
+        "en": "Huarmey",
+        "slug": "huarmey-pe0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0211",
+        "level": 2,
+        "name": {
+          "local": "Huarmey",
+          "en": "Huarmey",
+          "slug": "huarmey-pe0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.917",
+      "lon": "-77.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

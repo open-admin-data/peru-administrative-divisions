@@ -1,0 +1,47 @@
+{
+  "id": "PE2007",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Talara",
+    "en": "Talara",
+    "slug": "talara-pe2007"
+  },
+  "code": {
+    "id": "PE2007",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE20",
+    "level": 1,
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.452",
+    "lon": "-81.066"
+  },
+  "metadata": {},
+  "source": {}
+}

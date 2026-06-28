@@ -1,0 +1,378 @@
+[
+  {
+    "id": "PE0401",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe0401"
+    },
+    "code": {
+      "id": "PE0401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.361",
+      "lon": "-71.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0402",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Camana",
+      "en": "Camana",
+      "slug": "camana-pe0402"
+    },
+    "code": {
+      "id": "PE0402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.401",
+      "lon": "-72.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0403",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Caraveli",
+      "en": "Caraveli",
+      "slug": "caraveli-pe0403"
+    },
+    "code": {
+      "id": "PE0403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.752",
+      "lon": "-73.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0404",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Castilla",
+      "en": "Castilla",
+      "slug": "castilla-pe0404"
+    },
+    "code": {
+      "id": "PE0404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.634",
+      "lon": "-72.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0405",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Caylloma",
+      "en": "Caylloma",
+      "slug": "caylloma-pe0405"
+    },
+    "code": {
+      "id": "PE0405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.701",
+      "lon": "-71.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0406",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Condesuyos",
+      "en": "Condesuyos",
+      "slug": "condesuyos-pe0406"
+    },
+    "code": {
+      "id": "PE0406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.547",
+      "lon": "-72.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0407",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Islay",
+      "en": "Islay",
+      "slug": "islay-pe0407"
+    },
+    "code": {
+      "id": "PE0407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.98",
+      "lon": "-71.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0408",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Union",
+      "en": "La Union",
+      "slug": "la-union-pe0408"
+    },
+    "code": {
+      "id": "PE0408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.108",
+      "lon": "-72.753"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

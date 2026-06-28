@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE081002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Accha",
+      "en": "Accha",
+      "slug": "accha-pe081002"
+    },
+    "code": {
+      "id": "PE081002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.986",
+      "lon": "-71.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ccapi",
+      "en": "Ccapi",
+      "slug": "ccapi-pe081003"
+    },
+    "code": {
+      "id": "PE081003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.874",
+      "lon": "-72.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colcha",
+      "en": "Colcha",
+      "slug": "colcha-pe081004"
+    },
+    "code": {
+      "id": "PE081004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.876",
+      "lon": "-71.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanoquite",
+      "en": "Huanoquite",
+      "slug": "huanoquite-pe081005"
+    },
+    "code": {
+      "id": "PE081005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.696",
+      "lon": "-72.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omacha",
+      "en": "Omacha",
+      "slug": "omacha-pe081006"
+    },
+    "code": {
+      "id": "PE081006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.151",
+      "lon": "-71.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paccaritambo",
+      "en": "Paccaritambo",
+      "slug": "paccaritambo-pe081007"
+    },
+    "code": {
+      "id": "PE081007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.763",
+      "lon": "-71.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paruro",
+      "en": "Paruro",
+      "slug": "paruro-pe081001"
+    },
+    "code": {
+      "id": "PE081001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.731",
+      "lon": "-71.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081008",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pillpinto",
+      "en": "Pillpinto",
+      "slug": "pillpinto-pe081008"
+    },
+    "code": {
+      "id": "PE081008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.97",
+      "lon": "-71.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081009",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yaurisque",
+      "en": "Yaurisque",
+      "slug": "yaurisque-pe081009"
+    },
+    "code": {
+      "id": "PE081009",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0810",
+      "level": 2,
+      "name": {
+        "local": "Paruro",
+        "en": "Paruro",
+        "slug": "paruro-pe0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0810",
+        "level": 2,
+        "name": {
+          "local": "Paruro",
+          "en": "Paruro",
+          "slug": "paruro-pe0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.65",
+      "lon": "-71.905"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

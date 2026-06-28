@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE010701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bagua Grande",
+      "en": "Bagua Grande",
+      "slug": "bagua-grande-pe010701"
+    },
+    "code": {
+      "id": "PE010701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.825",
+      "lon": "-78.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cajaruro",
+      "en": "Cajaruro",
+      "slug": "cajaruro-pe010702"
+    },
+    "code": {
+      "id": "PE010702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.612",
+      "lon": "-78.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cumba",
+      "en": "Cumba",
+      "slug": "cumba-pe010703"
+    },
+    "code": {
+      "id": "PE010703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.883",
+      "lon": "-78.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Milagro",
+      "en": "El Milagro",
+      "slug": "el-milagro-pe010704"
+    },
+    "code": {
+      "id": "PE010704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.704",
+      "lon": "-78.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jamalca",
+      "en": "Jamalca",
+      "slug": "jamalca-pe010705"
+    },
+    "code": {
+      "id": "PE010705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.937",
+      "lon": "-78.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lonya Grande",
+      "en": "Lonya Grande",
+      "slug": "lonya-grande-pe010706"
+    },
+    "code": {
+      "id": "PE010706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.069",
+      "lon": "-78.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yamon",
+      "en": "Yamon",
+      "slug": "yamon-pe010707"
+    },
+    "code": {
+      "id": "PE010707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0107",
+      "level": 2,
+      "name": {
+        "local": "Utcubamba",
+        "en": "Utcubamba",
+        "slug": "utcubamba-pe0107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0107",
+        "level": 2,
+        "name": {
+          "local": "Utcubamba",
+          "en": "Utcubamba",
+          "slug": "utcubamba-pe0107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.008",
+      "lon": "-78.526"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

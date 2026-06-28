@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE210902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Conima",
+      "en": "Conima",
+      "slug": "conima-pe210902"
+    },
+    "code": {
+      "id": "PE210902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2109",
+      "level": 2,
+      "name": {
+        "local": "Moho",
+        "en": "Moho",
+        "slug": "moho-pe2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2109",
+        "level": 2,
+        "name": {
+          "local": "Moho",
+          "en": "Moho",
+          "slug": "moho-pe2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.454",
+      "lon": "-69.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayrapata",
+      "en": "Huayrapata",
+      "slug": "huayrapata-pe210903"
+    },
+    "code": {
+      "id": "PE210903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2109",
+      "level": 2,
+      "name": {
+        "local": "Moho",
+        "en": "Moho",
+        "slug": "moho-pe2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2109",
+        "level": 2,
+        "name": {
+          "local": "Moho",
+          "en": "Moho",
+          "slug": "moho-pe2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.276",
+      "lon": "-69.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moho",
+      "en": "Moho",
+      "slug": "moho-pe210901"
+    },
+    "code": {
+      "id": "PE210901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2109",
+      "level": 2,
+      "name": {
+        "local": "Moho",
+        "en": "Moho",
+        "slug": "moho-pe2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2109",
+        "level": 2,
+        "name": {
+          "local": "Moho",
+          "en": "Moho",
+          "slug": "moho-pe2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.343",
+      "lon": "-69.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tilali",
+      "en": "Tilali",
+      "slug": "tilali-pe210904"
+    },
+    "code": {
+      "id": "PE210904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2109",
+      "level": 2,
+      "name": {
+        "local": "Moho",
+        "en": "Moho",
+        "slug": "moho-pe2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2109",
+        "level": 2,
+        "name": {
+          "local": "Moho",
+          "en": "Moho",
+          "slug": "moho-pe2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.488",
+      "lon": "-69.332"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

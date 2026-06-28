@@ -1,0 +1,613 @@
+[
+  {
+    "id": "PE0602",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cajabamba",
+      "en": "Cajabamba",
+      "slug": "cajabamba-pe0602"
+    },
+    "code": {
+      "id": "PE0602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.554",
+      "lon": "-78.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0601",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe0601"
+    },
+    "code": {
+      "id": "PE0601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.178",
+      "lon": "-78.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0603",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Celendin",
+      "en": "Celendin",
+      "slug": "celendin-pe0603"
+    },
+    "code": {
+      "id": "PE0603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.771",
+      "lon": "-78.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0604",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chota",
+      "en": "Chota",
+      "slug": "chota-pe0604"
+    },
+    "code": {
+      "id": "PE0604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.383",
+      "lon": "-79.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0605",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Contumaza",
+      "en": "Contumaza",
+      "slug": "contumaza-pe0605"
+    },
+    "code": {
+      "id": "PE0605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.42",
+      "lon": "-78.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0606",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cutervo",
+      "en": "Cutervo",
+      "slug": "cutervo-pe0606"
+    },
+    "code": {
+      "id": "PE0606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.165",
+      "lon": "-78.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0607",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Hualgayoc",
+      "en": "Hualgayoc",
+      "slug": "hualgayoc-pe0607"
+    },
+    "code": {
+      "id": "PE0607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.714",
+      "lon": "-78.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0608",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jaen",
+      "en": "Jaen",
+      "slug": "jaen-pe0608"
+    },
+    "code": {
+      "id": "PE0608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.73",
+      "lon": "-79.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0609",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Ignacio",
+      "en": "San Ignacio",
+      "slug": "san-ignacio-pe0609"
+    },
+    "code": {
+      "id": "PE0609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.074",
+      "lon": "-78.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0610",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Marcos",
+      "en": "San Marcos",
+      "slug": "san-marcos-pe0610"
+    },
+    "code": {
+      "id": "PE0610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.273",
+      "lon": "-78.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0611",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pe0611"
+    },
+    "code": {
+      "id": "PE0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.973",
+      "lon": "-79.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0612",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-pe0612"
+    },
+    "code": {
+      "id": "PE0612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.04",
+      "lon": "-78.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0613",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe0613"
+    },
+    "code": {
+      "id": "PE0613",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.689",
+      "lon": "-78.985"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

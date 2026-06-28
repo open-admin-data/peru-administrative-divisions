@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "PE140116",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cayalti",
+      "en": "Cayalti",
+      "slug": "cayalti-pe140116"
+    },
+    "code": {
+      "id": "PE140116",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.897",
+      "lon": "-79.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chiclayo",
+      "en": "Chiclayo",
+      "slug": "chiclayo-pe140101"
+    },
+    "code": {
+      "id": "PE140101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.787",
+      "lon": "-79.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chongoyape",
+      "en": "Chongoyape",
+      "slug": "chongoyape-pe140102"
+    },
+    "code": {
+      "id": "PE140102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.633",
+      "lon": "-79.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Eten",
+      "en": "Eten",
+      "slug": "eten-pe140103"
+    },
+    "code": {
+      "id": "PE140103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.942",
+      "lon": "-79.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Eten Puerto",
+      "en": "Eten Puerto",
+      "slug": "eten-puerto-pe140104"
+    },
+    "code": {
+      "id": "PE140104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.954",
+      "lon": "-79.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Leonardo Ortiz",
+      "en": "Jose Leonardo Ortiz",
+      "slug": "jose-leonardo-ortiz-pe140105"
+    },
+    "code": {
+      "id": "PE140105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.742",
+      "lon": "-79.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Victoria",
+      "en": "La Victoria",
+      "slug": "la-victoria-pe140106"
+    },
+    "code": {
+      "id": "PE140106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.819",
+      "lon": "-79.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lagunas",
+      "en": "Lagunas",
+      "slug": "lagunas-pe140107"
+    },
+    "code": {
+      "id": "PE140107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.038",
+      "lon": "-79.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monsefu",
+      "en": "Monsefu",
+      "slug": "monsefu-pe140108"
+    },
+    "code": {
+      "id": "PE140108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.864",
+      "lon": "-79.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nueva Arica",
+      "en": "Nueva Arica",
+      "slug": "nueva-arica-pe140109"
+    },
+    "code": {
+      "id": "PE140109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.941",
+      "lon": "-79.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oyotun",
+      "en": "Oyotun",
+      "slug": "oyotun-pe140110"
+    },
+    "code": {
+      "id": "PE140110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.779",
+      "lon": "-79.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140117",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Patapo",
+      "en": "Patapo",
+      "slug": "patapo-pe140117"
+    },
+    "code": {
+      "id": "PE140117",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.699",
+      "lon": "-79.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Picsi",
+      "en": "Picsi",
+      "slug": "picsi-pe140111"
+    },
+    "code": {
+      "id": "PE140111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.717",
+      "lon": "-79.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pimentel",
+      "en": "Pimentel",
+      "slug": "pimentel-pe140112"
+    },
+    "code": {
+      "id": "PE140112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.801",
+      "lon": "-79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140118",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomalca",
+      "en": "Pomalca",
+      "slug": "pomalca-pe140118"
+    },
+    "code": {
+      "id": "PE140118",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.78",
+      "lon": "-79.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140119",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucala",
+      "en": "Pucala",
+      "slug": "pucala-pe140119"
+    },
+    "code": {
+      "id": "PE140119",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.794",
+      "lon": "-79.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Reque",
+      "en": "Reque",
+      "slug": "reque-pe140113"
+    },
+    "code": {
+      "id": "PE140113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.863",
+      "lon": "-79.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140115",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saña",
+      "en": "Sana",
+      "slug": "sana-pe140115"
+    },
+    "code": {
+      "id": "PE140115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.886",
+      "lon": "-79.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe140114"
+    },
+    "code": {
+      "id": "PE140114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.882",
+      "lon": "-79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140120",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tuman",
+      "en": "Tuman",
+      "slug": "tuman-pe140120"
+    },
+    "code": {
+      "id": "PE140120",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1401",
+      "level": 2,
+      "name": {
+        "local": "Chiclayo",
+        "en": "Chiclayo",
+        "slug": "chiclayo-pe1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1401",
+        "level": 2,
+        "name": {
+          "local": "Chiclayo",
+          "en": "Chiclayo",
+          "slug": "chiclayo-pe1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.773",
+      "lon": "-79.687"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

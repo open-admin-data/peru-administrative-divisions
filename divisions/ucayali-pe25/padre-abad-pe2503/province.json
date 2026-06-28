@@ -1,0 +1,47 @@
+{
+  "id": "PE2503",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Padre Abad",
+    "en": "Padre Abad",
+    "slug": "padre-abad-pe2503"
+  },
+  "code": {
+    "id": "PE2503",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE25",
+    "level": 1,
+    "name": {
+      "local": "Ucayali",
+      "en": "Ucayali",
+      "slug": "ucayali-pe25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.814",
+    "lon": "-75.447"
+  },
+  "metadata": {},
+  "source": {}
+}

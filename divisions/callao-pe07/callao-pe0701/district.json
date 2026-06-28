@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE070102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bellavista",
+      "en": "Bellavista",
+      "slug": "bellavista-pe070102"
+    },
+    "code": {
+      "id": "PE070102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.06",
+      "lon": "-77.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE070101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Callao",
+      "en": "Callao",
+      "slug": "callao-pe070101"
+    },
+    "code": {
+      "id": "PE070101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.004",
+      "lon": "-77.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE070103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carmen de la Legua Reynoso",
+      "en": "Carmen de la Legua Reynoso",
+      "slug": "carmen-de-la-legua-reynoso-pe070103"
+    },
+    "code": {
+      "id": "PE070103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.042",
+      "lon": "-77.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE070104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Perla",
+      "en": "La Perla",
+      "slug": "la-perla-pe070104"
+    },
+    "code": {
+      "id": "PE070104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.071",
+      "lon": "-77.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE070105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Punta",
+      "en": "La Punta",
+      "slug": "la-punta-pe070105"
+    },
+    "code": {
+      "id": "PE070105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.071",
+      "lon": "-77.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE070107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mi Peru",
+      "en": "Mi Peru",
+      "slug": "mi-peru-pe070107"
+    },
+    "code": {
+      "id": "PE070107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.854",
+      "lon": "-77.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE070106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ventanilla",
+      "en": "Ventanilla",
+      "slug": "ventanilla-pe070106"
+    },
+    "code": {
+      "id": "PE070106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0701",
+      "level": 2,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      },
+      {
+        "id": "PE0701",
+        "level": 2,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.884",
+      "lon": "-77.123"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0906",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huaytara",
+    "en": "Huaytara",
+    "slug": "huaytara-pe0906"
+  },
+  "code": {
+    "id": "PE0906",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE09",
+    "level": 1,
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.636",
+    "lon": "-75.134"
+  },
+  "metadata": {},
+  "source": {}
+}

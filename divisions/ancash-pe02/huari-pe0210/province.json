@@ -1,0 +1,47 @@
+{
+  "id": "PE0210",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huari",
+    "en": "Huari",
+    "slug": "huari-pe0210"
+  },
+  "code": {
+    "id": "PE0210",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.456",
+    "lon": "-77.126"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE130602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Agallpampa",
+      "en": "Agallpampa",
+      "slug": "agallpampa-pe130602"
+    },
+    "code": {
+      "id": "PE130602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.937",
+      "lon": "-78.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Charat",
+      "en": "Charat",
+      "slug": "charat-pe130604"
+    },
+    "code": {
+      "id": "PE130604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.805",
+      "lon": "-78.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaranchal",
+      "en": "Huaranchal",
+      "slug": "huaranchal-pe130605"
+    },
+    "code": {
+      "id": "PE130605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.689",
+      "lon": "-78.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Cuesta",
+      "en": "La Cuesta",
+      "slug": "la-cuesta-pe130606"
+    },
+    "code": {
+      "id": "PE130606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.902",
+      "lon": "-78.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mache",
+      "en": "Mache",
+      "slug": "mache-pe130608"
+    },
+    "code": {
+      "id": "PE130608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.04",
+      "lon": "-78.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Otuzco",
+      "en": "Otuzco",
+      "slug": "otuzco-pe130601"
+    },
+    "code": {
+      "id": "PE130601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.849",
+      "lon": "-78.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paranday",
+      "en": "Paranday",
+      "slug": "paranday-pe130610"
+    },
+    "code": {
+      "id": "PE130610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.885",
+      "lon": "-78.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salpo",
+      "en": "Salpo",
+      "slug": "salpo-pe130611"
+    },
+    "code": {
+      "id": "PE130611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.03",
+      "lon": "-78.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130613",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sinsicap",
+      "en": "Sinsicap",
+      "slug": "sinsicap-pe130613"
+    },
+    "code": {
+      "id": "PE130613",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.76",
+      "lon": "-78.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130614",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Usquil",
+      "en": "Usquil",
+      "slug": "usquil-pe130614"
+    },
+    "code": {
+      "id": "PE130614",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1306",
+      "level": 2,
+      "name": {
+        "local": "Otuzco",
+        "en": "Otuzco",
+        "slug": "otuzco-pe1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1306",
+        "level": 2,
+        "name": {
+          "local": "Otuzco",
+          "en": "Otuzco",
+          "slug": "otuzco-pe1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.801",
+      "lon": "-78.36"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

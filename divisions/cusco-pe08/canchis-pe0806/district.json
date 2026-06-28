@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE080602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Checacupe",
+      "en": "Checacupe",
+      "slug": "checacupe-pe080602"
+    },
+    "code": {
+      "id": "PE080602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.979",
+      "lon": "-70.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Combapata",
+      "en": "Combapata",
+      "slug": "combapata-pe080603"
+    },
+    "code": {
+      "id": "PE080603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.088",
+      "lon": "-71.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marangani",
+      "en": "Marangani",
+      "slug": "marangani-pe080604"
+    },
+    "code": {
+      "id": "PE080604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.376",
+      "lon": "-71.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pitumarca",
+      "en": "Pitumarca",
+      "slug": "pitumarca-pe080605"
+    },
+    "code": {
+      "id": "PE080605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.881",
+      "lon": "-71.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-pe080606"
+    },
+    "code": {
+      "id": "PE080606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.173",
+      "lon": "-71.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-pe080607"
+    },
+    "code": {
+      "id": "PE080607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.171",
+      "lon": "-71.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sicuani",
+      "en": "Sicuani",
+      "slug": "sicuani-pe080601"
+    },
+    "code": {
+      "id": "PE080601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.254",
+      "lon": "-71.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tinta",
+      "en": "Tinta",
+      "slug": "tinta-pe080608"
+    },
+    "code": {
+      "id": "PE080608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0806",
+      "level": 2,
+      "name": {
+        "local": "Canchis",
+        "en": "Canchis",
+        "slug": "canchis-pe0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0806",
+        "level": 2,
+        "name": {
+          "local": "Canchis",
+          "en": "Canchis",
+          "slug": "canchis-pe0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.168",
+      "lon": "-71.403"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

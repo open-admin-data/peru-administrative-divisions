@@ -1,0 +1,331 @@
+[
+  {
+    "id": "PE0902",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Acobamba",
+      "en": "Acobamba",
+      "slug": "acobamba-pe0902"
+    },
+    "code": {
+      "id": "PE0902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.779",
+      "lon": "-74.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0903",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Angaraes",
+      "en": "Angaraes",
+      "slug": "angaraes-pe0903"
+    },
+    "code": {
+      "id": "PE0903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.058",
+      "lon": "-74.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0904",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Castrovirreyna",
+      "en": "Castrovirreyna",
+      "slug": "castrovirreyna-pe0904"
+    },
+    "code": {
+      "id": "PE0904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.15",
+      "lon": "-75.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0905",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Churcampa",
+      "en": "Churcampa",
+      "slug": "churcampa-pe0905"
+    },
+    "code": {
+      "id": "PE0905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.599",
+      "lon": "-74.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0901",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe0901"
+    },
+    "code": {
+      "id": "PE0901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.772",
+      "lon": "-75.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0906",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaytara",
+      "en": "Huaytara",
+      "slug": "huaytara-pe0906"
+    },
+    "code": {
+      "id": "PE0906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.636",
+      "lon": "-75.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0907",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tayacaja",
+      "en": "Tayacaja",
+      "slug": "tayacaja-pe0907"
+    },
+    "code": {
+      "id": "PE0907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.26",
+      "lon": "-74.747"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

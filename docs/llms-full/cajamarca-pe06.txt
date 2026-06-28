@@ -1,0 +1,582 @@
+# Cajamarca — Peru Administrative Divisions
+
+> 13 provinces, 127 districts
+> Code: PE06
+> Coordinates: -6.194, -78.84
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Cajabamba
+
+Code: PE0602, Coordinates: -7.554, -78.111
+Districts: 4
+
+#### Cachachi
+
+Code: PE060202, Coordinates: -7.568, -78.251
+
+#### Cajabamba
+
+Code: PE060201, Coordinates: -7.631, -78.036
+
+#### Condebamba
+
+Code: PE060203, Coordinates: -7.532, -78.095
+
+#### Sitacocha
+
+Code: PE060204, Coordinates: -7.492, -77.9
+
+### Cajamarca
+
+Code: PE0601, Coordinates: -7.178, -78.462
+Districts: 12
+
+#### Asuncion
+
+Code: PE060102, Coordinates: -7.335, -78.536
+
+#### Cajamarca
+
+Code: PE060101, Coordinates: -7.065, -78.595
+
+#### Chetilla
+
+Code: PE060103, Coordinates: -7.136, -78.658
+
+#### Cospan
+
+Code: PE060104, Coordinates: -7.453, -78.49
+
+#### Encañada (Encanada)
+
+Code: PE060105, Coordinates: -6.982, -78.408
+
+#### Jesus
+
+Code: PE060106, Coordinates: -7.299, -78.347
+
+#### Llacanora
+
+Code: PE060107, Coordinates: -7.189, -78.42
+
+#### Los Baños del Inca (Los Banos del Inca)
+
+Code: PE060108, Coordinates: -7.083, -78.47
+
+#### Magdalena
+
+Code: PE060109, Coordinates: -7.225, -78.631
+
+#### Matara
+
+Code: PE060110, Coordinates: -7.275, -78.263
+
+#### Namora
+
+Code: PE060111, Coordinates: -7.182, -78.292
+
+#### San Juan
+
+Code: PE060112, Coordinates: -7.269, -78.495
+
+### Celendin
+
+Code: PE0603, Coordinates: -6.771, -78.209
+Districts: 12
+
+#### Celendin
+
+Code: PE060301, Coordinates: -6.759, -78.108
+
+#### Chumuch
+
+Code: PE060302, Coordinates: -6.568, -78.199
+
+#### Cortegana
+
+Code: PE060303, Coordinates: -6.487, -78.281
+
+#### Huasmin
+
+Code: PE060304, Coordinates: -6.836, -78.331
+
+#### Jorge Chavez
+
+Code: PE060305, Coordinates: -6.942, -78.055
+
+#### Jose Galvez
+
+Code: PE060306, Coordinates: -6.926, -78.159
+
+#### La Libertad de Pallan
+
+Code: PE060312, Coordinates: -6.708, -78.283
+
+#### Miguel Iglesias
+
+Code: PE060307, Coordinates: -6.677, -78.204
+
+#### Oxamarca
+
+Code: PE060308, Coordinates: -7.048, -78.035
+
+#### Sorochuco
+
+Code: PE060309, Coordinates: -6.945, -78.296
+
+#### Sucre
+
+Code: PE060310, Coordinates: -7.022, -78.19
+
+#### Utco
+
+Code: PE060311, Coordinates: -6.88, -78.059
+
+### Chota
+
+Code: PE0604, Coordinates: -6.383, -79.18
+Districts: 19
+
+#### Anguia
+
+Code: PE060402, Coordinates: -6.336, -78.579
+
+#### Chadin
+
+Code: PE060403, Coordinates: -6.434, -78.41
+
+#### Chalamarca
+
+Code: PE060419, Coordinates: -6.523, -78.492
+
+#### Chiguirip
+
+Code: PE060404, Coordinates: -6.425, -78.713
+
+#### Chimban
+
+Code: PE060405, Coordinates: -6.297, -78.462
+
+#### Choropampa
+
+Code: PE060406, Coordinates: -6.372, -78.377
+
+#### Chota
+
+Code: PE060401, Coordinates: -6.57, -78.621
+
+#### Cochabamba
+
+Code: PE060407, Coordinates: -6.495, -78.863
+
+#### Conchan
+
+Code: PE060408, Coordinates: -6.485, -78.582
+
+#### Huambos
+
+Code: PE060409, Coordinates: -6.431, -78.971
+
+#### Lajas
+
+Code: PE060410, Coordinates: -6.567, -78.735
+
+#### Llama
+
+Code: PE060411, Coordinates: -6.538, -79.14
+
+#### Miracosta
+
+Code: PE060412, Coordinates: -6.408, -79.287
+
+#### Paccha
+
+Code: PE060413, Coordinates: -6.535, -78.396
+
+#### Pion
+
+Code: PE060414, Coordinates: -6.172, -78.482
+
+#### Querocoto
+
+Code: PE060415, Coordinates: -6.357, -79.093
+
+#### San Juan de Licupis
+
+Code: PE060416, Coordinates: -6.477, -79.248
+
+#### Tacabamba
+
+Code: PE060417, Coordinates: -6.394, -78.56
+
+#### Tocmoche
+
+Code: PE060418, Coordinates: -6.47, -79.361
+
+### Contumaza
+
+Code: PE0605, Coordinates: -7.42, -78.983
+Districts: 8
+
+#### Chilete
+
+Code: PE060502, Coordinates: -7.257, -78.824
+
+#### Contumaza
+
+Code: PE060501, Coordinates: -7.324, -78.727
+
+#### Cupisnique
+
+Code: PE060503, Coordinates: -7.372, -79.068
+
+#### Guzmango
+
+Code: PE060504, Coordinates: -7.36, -78.924
+
+#### San Benito
+
+Code: PE060505, Coordinates: -7.521, -78.959
+
+#### Santa Cruz de Toled
+
+Code: PE060506, Coordinates: -7.328, -78.866
+
+#### Tantarica
+
+Code: PE060507, Coordinates: -7.27, -78.945
+
+#### Yonan
+
+Code: PE060508, Coordinates: -7.285, -79.183
+
+### Cutervo
+
+Code: PE0606, Coordinates: -6.165, -78.899
+Districts: 15
+
+#### Callayuc
+
+Code: PE060602, Coordinates: -6.142, -78.923
+
+#### Choros
+
+Code: PE060603, Coordinates: -5.917, -78.768
+
+#### Cujillo
+
+Code: PE060604, Coordinates: -6.124, -78.56
+
+#### Cutervo
+
+Code: PE060601, Coordinates: -6.408, -78.819
+
+#### La Ramada
+
+Code: PE060605, Coordinates: -6.211, -78.56
+
+#### Pimpingos
+
+Code: PE060606, Coordinates: -6.065, -78.778
+
+#### Querocotillo
+
+Code: PE060607, Coordinates: -6.194, -79.113
+
+#### San Andres de Cutervo
+
+Code: PE060608, Coordinates: -6.213, -78.701
+
+#### San Juan de Cutervo
+
+Code: PE060609, Coordinates: -6.172, -78.6
+
+#### San Luis de Lucma
+
+Code: PE060610, Coordinates: -6.261, -78.572
+
+#### Santa Cruz
+
+Code: PE060611, Coordinates: -6.103, -78.845
+
+#### Santo Domingo de la Capilla
+
+Code: PE060612, Coordinates: -6.252, -78.847
+
+#### Santo Tomas
+
+Code: PE060613, Coordinates: -6.109, -78.662
+
+#### Socota
+
+Code: PE060614, Coordinates: -6.288, -78.718
+
+#### Toribio Casanova
+
+Code: PE060615, Coordinates: -5.988, -78.685
+
+### Hualgayoc
+
+Code: PE0607, Coordinates: -6.714, -78.566
+Districts: 3
+
+#### Bambamarca
+
+Code: PE060701, Coordinates: -6.697, -78.479
+
+#### Chugur
+
+Code: PE060702, Coordinates: -6.689, -78.7
+
+#### Hualgayoc
+
+Code: PE060703, Coordinates: -6.761, -78.607
+
+### Jaen
+
+Code: PE0608, Coordinates: -5.73, -79.027
+Districts: 12
+
+#### Bellavista
+
+Code: PE060802, Coordinates: -5.583, -78.729
+
+#### Chontali
+
+Code: PE060803, Coordinates: -5.618, -79.128
+
+#### Colasay
+
+Code: PE060804, Coordinates: -5.868, -78.988
+
+#### Huabal
+
+Code: PE060805, Coordinates: -5.611, -78.919
+
+#### Jaen
+
+Code: PE060801, Coordinates: -5.78, -78.858
+
+#### Las Pirias
+
+Code: PE060806, Coordinates: -5.631, -78.845
+
+#### Pomahuaca
+
+Code: PE060807, Coordinates: -5.887, -79.191
+
+#### Pucara
+
+Code: PE060808, Coordinates: -6.029, -79.111
+
+#### Sallique
+
+Code: PE060809, Coordinates: -5.625, -79.307
+
+#### San Felipe
+
+Code: PE060810, Coordinates: -5.789, -79.32
+
+#### San Jose del Alto
+
+Code: PE060811, Coordinates: -5.517, -79.053
+
+#### Santa Rosa
+
+Code: PE060812, Coordinates: -5.423, -78.613
+
+### San Ignacio
+
+Code: PE0609, Coordinates: -5.074, -78.978
+Districts: 7
+
+#### Chirinos
+
+Code: PE060902, Coordinates: -5.317, -78.901
+
+#### Huarango
+
+Code: PE060903, Coordinates: -5.017, -78.714
+
+#### La Coipa
+
+Code: PE060904, Coordinates: -5.372, -78.986
+
+#### Namballe
+
+Code: PE060905, Coordinates: -5.103, -79.19
+
+#### San Ignacio
+
+Code: PE060901, Coordinates: -5.134, -79.008
+
+#### San Jose de Lourdes
+
+Code: PE060906, Coordinates: -4.947, -78.854
+
+#### Tabaconas
+
+Code: PE060907, Coordinates: -5.344, -79.205
+
+### San Marcos
+
+Code: PE0610, Coordinates: -7.273, -78.041
+Districts: 7
+
+#### Chancay
+
+Code: PE061002, Coordinates: -7.413, -78.119
+
+#### Eduardo Villanueva
+
+Code: PE061003, Coordinates: -7.437, -78.148
+
+#### Gregorio Pita
+
+Code: PE061004, Coordinates: -7.221, -78.161
+
+#### Ichocan
+
+Code: PE061005, Coordinates: -7.404, -78.055
+
+#### Jose Manuel Quiroz
+
+Code: PE061006, Coordinates: -7.354, -78.011
+
+#### Jose Sabogal
+
+Code: PE061007, Coordinates: -7.214, -77.982
+
+#### Pedro Galvez
+
+Code: PE061001, Coordinates: -7.324, -78.184
+
+### San Miguel
+
+Code: PE0611, Coordinates: -6.973, -79.02
+Districts: 13
+
+#### Bolivar
+
+Code: PE061102, Coordinates: -6.977, -79.172
+
+#### Calquis
+
+Code: PE061103, Coordinates: -6.918, -78.942
+
+#### Catilluc
+
+Code: PE061104, Coordinates: -6.811, -78.728
+
+#### El Prado
+
+Code: PE061105, Coordinates: -7.045, -79.001
+
+#### La Florida
+
+Code: PE061106, Coordinates: -6.861, -79.175
+
+#### Llapa
+
+Code: PE061107, Coordinates: -6.907, -78.791
+
+#### Nanchoc
+
+Code: PE061108, Coordinates: -7.001, -79.254
+
+#### Niepos
+
+Code: PE061109, Coordinates: -6.935, -79.115
+
+#### San Gregorio
+
+Code: PE061110, Coordinates: -7.102, -79.126
+
+#### San Miguel
+
+Code: PE061101, Coordinates: -7.07, -78.929
+
+#### San Silvestre de Cochan
+
+Code: PE061111, Coordinates: -6.943, -78.737
+
+#### Tongod
+
+Code: PE061112, Coordinates: -6.789, -78.838
+
+#### Union Agua Blanca
+
+Code: PE061113, Coordinates: -7.114, -79.045
+
+### San Pablo
+
+Code: PE0612, Coordinates: -7.04, -78.748
+Districts: 4
+
+#### San Bernardino
+
+Code: PE061202, Coordinates: -7.165, -78.783
+
+#### San Luis
+
+Code: PE061203, Coordinates: -7.155, -78.865
+
+#### San Pablo
+
+Code: PE061201, Coordinates: -7.082, -78.779
+
+#### Tumbaden
+
+Code: PE061204, Coordinates: -6.967, -78.665
+
+### Santa Cruz
+
+Code: PE0613, Coordinates: -6.689, -78.985
+Districts: 11
+
+#### Andabamba
+
+Code: PE061302, Coordinates: -6.663, -78.814
+
+#### Catache
+
+Code: PE061303, Coordinates: -6.741, -79.049
+
+#### Chancaybaños (Chancaybanos)
+
+Code: PE061304, Coordinates: -6.554, -78.882
+
+#### La Esperanza
+
+Code: PE061305, Coordinates: -6.621, -78.858
+
+#### Ninabamba
+
+Code: PE061306, Coordinates: -6.692, -78.782
+
+#### Pulan
+
+Code: PE061307, Coordinates: -6.752, -78.907
+
+#### Santa Cruz
+
+Code: PE061301, Coordinates: -6.629, -78.942
+
+#### Saucepampa
+
+Code: PE061308, Coordinates: -6.685, -78.908
+
+#### Sexi
+
+Code: PE061309, Coordinates: -6.588, -79.035
+
+#### Uticyacu
+
+Code: PE061310, Coordinates: -6.613, -78.793
+
+#### Yauyucan
+
+Code: PE061311, Coordinates: -6.682, -78.841
+

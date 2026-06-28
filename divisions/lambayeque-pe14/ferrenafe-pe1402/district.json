@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE140202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cañaris",
+      "en": "Canaris",
+      "slug": "canaris-pe140202"
+    },
+    "code": {
+      "id": "PE140202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1402",
+      "level": 2,
+      "name": {
+        "local": "Ferreñafe",
+        "en": "Ferrenafe",
+        "slug": "ferrenafe-pe1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1402",
+        "level": 2,
+        "name": {
+          "local": "Ferreñafe",
+          "en": "Ferrenafe",
+          "slug": "ferrenafe-pe1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.068",
+      "lon": "-79.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ferreñafe",
+      "en": "Ferrenafe",
+      "slug": "ferrenafe-pe140201"
+    },
+    "code": {
+      "id": "PE140201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1402",
+      "level": 2,
+      "name": {
+        "local": "Ferreñafe",
+        "en": "Ferrenafe",
+        "slug": "ferrenafe-pe1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1402",
+        "level": 2,
+        "name": {
+          "local": "Ferreñafe",
+          "en": "Ferrenafe",
+          "slug": "ferrenafe-pe1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.626",
+      "lon": "-79.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Incahuasi",
+      "en": "Incahuasi",
+      "slug": "incahuasi-pe140203"
+    },
+    "code": {
+      "id": "PE140203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1402",
+      "level": 2,
+      "name": {
+        "local": "Ferreñafe",
+        "en": "Ferrenafe",
+        "slug": "ferrenafe-pe1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1402",
+        "level": 2,
+        "name": {
+          "local": "Ferreñafe",
+          "en": "Ferrenafe",
+          "slug": "ferrenafe-pe1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.237",
+      "lon": "-79.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manuel Antonio Mesones Muro",
+      "en": "Manuel Antonio Mesones Muro",
+      "slug": "manuel-antonio-mesones-muro-pe140204"
+    },
+    "code": {
+      "id": "PE140204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1402",
+      "level": 2,
+      "name": {
+        "local": "Ferreñafe",
+        "en": "Ferrenafe",
+        "slug": "ferrenafe-pe1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1402",
+        "level": 2,
+        "name": {
+          "local": "Ferreñafe",
+          "en": "Ferrenafe",
+          "slug": "ferrenafe-pe1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.633",
+      "lon": "-79.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pitipo",
+      "en": "Pitipo",
+      "slug": "pitipo-pe140205"
+    },
+    "code": {
+      "id": "PE140205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1402",
+      "level": 2,
+      "name": {
+        "local": "Ferreñafe",
+        "en": "Ferrenafe",
+        "slug": "ferrenafe-pe1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1402",
+        "level": 2,
+        "name": {
+          "local": "Ferreñafe",
+          "en": "Ferrenafe",
+          "slug": "ferrenafe-pe1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.481",
+      "lon": "-79.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-pe140206"
+    },
+    "code": {
+      "id": "PE140206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1402",
+      "level": 2,
+      "name": {
+        "local": "Ferreñafe",
+        "en": "Ferrenafe",
+        "slug": "ferrenafe-pe1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1402",
+        "level": 2,
+        "name": {
+          "local": "Ferreñafe",
+          "en": "Ferrenafe",
+          "slug": "ferrenafe-pe1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.628",
+      "lon": "-79.823"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

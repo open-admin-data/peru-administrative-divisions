@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE200302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canchaque",
+      "en": "Canchaque",
+      "slug": "canchaque-pe200302"
+    },
+    "code": {
+      "id": "PE200302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.301",
+      "lon": "-79.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Carmen de la Frontera",
+      "en": "El Carmen de la Frontera",
+      "slug": "el-carmen-de-la-frontera-pe200303"
+    },
+    "code": {
+      "id": "PE200303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.008",
+      "lon": "-79.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancabamba",
+      "en": "Huancabamba",
+      "slug": "huancabamba-pe200301"
+    },
+    "code": {
+      "id": "PE200301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.184",
+      "lon": "-79.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huarmaca",
+      "en": "Huarmaca",
+      "slug": "huarmaca-pe200304"
+    },
+    "code": {
+      "id": "PE200304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.698",
+      "lon": "-79.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lalaquiz",
+      "en": "Lalaquiz",
+      "slug": "lalaquiz-pe200305"
+    },
+    "code": {
+      "id": "PE200305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.178",
+      "lon": "-79.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel de el Faique",
+      "en": "San Miguel de el Faique",
+      "slug": "san-miguel-de-el-faique-pe200306"
+    },
+    "code": {
+      "id": "PE200306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.413",
+      "lon": "-79.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sondor",
+      "en": "Sondor",
+      "slug": "sondor-pe200307"
+    },
+    "code": {
+      "id": "PE200307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.394",
+      "lon": "-79.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sondorillo",
+      "en": "Sondorillo",
+      "slug": "sondorillo-pe200308"
+    },
+    "code": {
+      "id": "PE200308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2003",
+      "level": 2,
+      "name": {
+        "local": "Huancabamba",
+        "en": "Huancabamba",
+        "slug": "huancabamba-pe2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2003",
+        "level": 2,
+        "name": {
+          "local": "Huancabamba",
+          "en": "Huancabamba",
+          "slug": "huancabamba-pe2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.411",
+      "lon": "-79.442"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE210702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cabanilla",
+      "en": "Cabanilla",
+      "slug": "cabanilla-pe210702"
+    },
+    "code": {
+      "id": "PE210702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.576",
+      "lon": "-70.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calapuja",
+      "en": "Calapuja",
+      "slug": "calapuja-pe210703"
+    },
+    "code": {
+      "id": "PE210703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.314",
+      "lon": "-70.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lampa",
+      "en": "Lampa",
+      "slug": "lampa-pe210701"
+    },
+    "code": {
+      "id": "PE210701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.338",
+      "lon": "-70.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nicasio",
+      "en": "Nicasio",
+      "slug": "nicasio-pe210704"
+    },
+    "code": {
+      "id": "PE210704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.225",
+      "lon": "-70.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocuviri",
+      "en": "Ocuviri",
+      "slug": "ocuviri-pe210705"
+    },
+    "code": {
+      "id": "PE210705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.181",
+      "lon": "-70.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palca",
+      "en": "Palca",
+      "slug": "palca-pe210706"
+    },
+    "code": {
+      "id": "PE210706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.303",
+      "lon": "-70.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paratia",
+      "en": "Paratia",
+      "slug": "paratia-pe210707"
+    },
+    "code": {
+      "id": "PE210707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.449",
+      "lon": "-70.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucara",
+      "en": "Pucara",
+      "slug": "pucara-pe210708"
+    },
+    "code": {
+      "id": "PE210708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.069",
+      "lon": "-70.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210709",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Lucia",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-pe210709"
+    },
+    "code": {
+      "id": "PE210709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.584",
+      "lon": "-70.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210710",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilavila",
+      "en": "Vilavila",
+      "slug": "vilavila-pe210710"
+    },
+    "code": {
+      "id": "PE210710",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2107",
+      "level": 2,
+      "name": {
+        "local": "Lampa",
+        "en": "Lampa",
+        "slug": "lampa-pe2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2107",
+        "level": 2,
+        "name": {
+          "local": "Lampa",
+          "en": "Lampa",
+          "slug": "lampa-pe2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.179",
+      "lon": "-70.644"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

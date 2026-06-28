@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE060802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bellavista",
+      "en": "Bellavista",
+      "slug": "bellavista-pe060802"
+    },
+    "code": {
+      "id": "PE060802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.583",
+      "lon": "-78.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chontali",
+      "en": "Chontali",
+      "slug": "chontali-pe060803"
+    },
+    "code": {
+      "id": "PE060803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.618",
+      "lon": "-79.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colasay",
+      "en": "Colasay",
+      "slug": "colasay-pe060804"
+    },
+    "code": {
+      "id": "PE060804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.868",
+      "lon": "-78.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huabal",
+      "en": "Huabal",
+      "slug": "huabal-pe060805"
+    },
+    "code": {
+      "id": "PE060805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.611",
+      "lon": "-78.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jaen",
+      "en": "Jaen",
+      "slug": "jaen-pe060801"
+    },
+    "code": {
+      "id": "PE060801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.78",
+      "lon": "-78.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Las Pirias",
+      "en": "Las Pirias",
+      "slug": "las-pirias-pe060806"
+    },
+    "code": {
+      "id": "PE060806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.631",
+      "lon": "-78.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomahuaca",
+      "en": "Pomahuaca",
+      "slug": "pomahuaca-pe060807"
+    },
+    "code": {
+      "id": "PE060807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.887",
+      "lon": "-79.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucara",
+      "en": "Pucara",
+      "slug": "pucara-pe060808"
+    },
+    "code": {
+      "id": "PE060808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.029",
+      "lon": "-79.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sallique",
+      "en": "Sallique",
+      "slug": "sallique-pe060809"
+    },
+    "code": {
+      "id": "PE060809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.625",
+      "lon": "-79.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060810",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Felipe",
+      "en": "San Felipe",
+      "slug": "san-felipe-pe060810"
+    },
+    "code": {
+      "id": "PE060810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.789",
+      "lon": "-79.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060811",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose del Alto",
+      "en": "San Jose del Alto",
+      "slug": "san-jose-del-alto-pe060811"
+    },
+    "code": {
+      "id": "PE060811",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.517",
+      "lon": "-79.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060812",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe060812"
+    },
+    "code": {
+      "id": "PE060812",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0608",
+      "level": 2,
+      "name": {
+        "local": "Jaen",
+        "en": "Jaen",
+        "slug": "jaen-pe0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0608",
+        "level": 2,
+        "name": {
+          "local": "Jaen",
+          "en": "Jaen",
+          "slug": "jaen-pe0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.423",
+      "lon": "-78.613"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

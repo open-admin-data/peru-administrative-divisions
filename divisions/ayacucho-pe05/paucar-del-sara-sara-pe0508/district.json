@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE050802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colta",
+      "en": "Colta",
+      "slug": "colta-pe050802"
+    },
+    "code": {
+      "id": "PE050802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.14",
+      "lon": "-73.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Corculla",
+      "en": "Corculla",
+      "slug": "corculla-pe050803"
+    },
+    "code": {
+      "id": "PE050803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.262",
+      "lon": "-73.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lampa",
+      "en": "Lampa",
+      "slug": "lampa-pe050804"
+    },
+    "code": {
+      "id": "PE050804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.145",
+      "lon": "-73.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcabamba",
+      "en": "Marcabamba",
+      "slug": "marcabamba-pe050805"
+    },
+    "code": {
+      "id": "PE050805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.092",
+      "lon": "-73.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oyolo",
+      "en": "Oyolo",
+      "slug": "oyolo-pe050806"
+    },
+    "code": {
+      "id": "PE050806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.034",
+      "lon": "-73.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pararca",
+      "en": "Pararca",
+      "slug": "pararca-pe050807"
+    },
+    "code": {
+      "id": "PE050807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.21",
+      "lon": "-73.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pausa",
+      "en": "Pausa",
+      "slug": "pausa-pe050801"
+    },
+    "code": {
+      "id": "PE050801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.309",
+      "lon": "-73.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Javier de Alpabamba",
+      "en": "San Javier de Alpabamba",
+      "slug": "san-javier-de-alpabamba-pe050808"
+    },
+    "code": {
+      "id": "PE050808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.051",
+      "lon": "-73.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose de Ushua",
+      "en": "San Jose de Ushua",
+      "slug": "san-jose-de-ushua-pe050809"
+    },
+    "code": {
+      "id": "PE050809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.228",
+      "lon": "-73.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050810",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sara Sara",
+      "en": "Sara Sara",
+      "slug": "sara-sara-pe050810"
+    },
+    "code": {
+      "id": "PE050810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0508",
+      "level": 2,
+      "name": {
+        "local": "Paucar del Sara Sara",
+        "en": "Paucar del Sara Sara",
+        "slug": "paucar-del-sara-sara-pe0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0508",
+        "level": 2,
+        "name": {
+          "local": "Paucar del Sara Sara",
+          "en": "Paucar del Sara Sara",
+          "slug": "paucar-del-sara-sara-pe0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.267",
+      "lon": "-73.454"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

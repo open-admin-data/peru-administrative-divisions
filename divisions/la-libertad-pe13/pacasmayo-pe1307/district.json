@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE130702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Guadalupe",
+      "en": "Guadalupe",
+      "slug": "guadalupe-pe130702"
+    },
+    "code": {
+      "id": "PE130702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1307",
+      "level": 2,
+      "name": {
+        "local": "Pacasmayo",
+        "en": "Pacasmayo",
+        "slug": "pacasmayo-pe1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1307",
+        "level": 2,
+        "name": {
+          "local": "Pacasmayo",
+          "en": "Pacasmayo",
+          "slug": "pacasmayo-pe1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.28",
+      "lon": "-79.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jequetepeque",
+      "en": "Jequetepeque",
+      "slug": "jequetepeque-pe130703"
+    },
+    "code": {
+      "id": "PE130703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1307",
+      "level": 2,
+      "name": {
+        "local": "Pacasmayo",
+        "en": "Pacasmayo",
+        "slug": "pacasmayo-pe1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1307",
+        "level": 2,
+        "name": {
+          "local": "Pacasmayo",
+          "en": "Pacasmayo",
+          "slug": "pacasmayo-pe1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.359",
+      "lon": "-79.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacasmayo",
+      "en": "Pacasmayo",
+      "slug": "pacasmayo-pe130704"
+    },
+    "code": {
+      "id": "PE130704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1307",
+      "level": 2,
+      "name": {
+        "local": "Pacasmayo",
+        "en": "Pacasmayo",
+        "slug": "pacasmayo-pe1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1307",
+        "level": 2,
+        "name": {
+          "local": "Pacasmayo",
+          "en": "Pacasmayo",
+          "slug": "pacasmayo-pe1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.397",
+      "lon": "-79.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose",
+      "en": "San Jose",
+      "slug": "san-jose-pe130705"
+    },
+    "code": {
+      "id": "PE130705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1307",
+      "level": 2,
+      "name": {
+        "local": "Pacasmayo",
+        "en": "Pacasmayo",
+        "slug": "pacasmayo-pe1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1307",
+        "level": 2,
+        "name": {
+          "local": "Pacasmayo",
+          "en": "Pacasmayo",
+          "slug": "pacasmayo-pe1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.382",
+      "lon": "-79.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Lloc",
+      "en": "San Pedro de Lloc",
+      "slug": "san-pedro-de-lloc-pe130701"
+    },
+    "code": {
+      "id": "PE130701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1307",
+      "level": 2,
+      "name": {
+        "local": "Pacasmayo",
+        "en": "Pacasmayo",
+        "slug": "pacasmayo-pe1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1307",
+        "level": 2,
+        "name": {
+          "local": "Pacasmayo",
+          "en": "Pacasmayo",
+          "slug": "pacasmayo-pe1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.501",
+      "lon": "-79.405"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

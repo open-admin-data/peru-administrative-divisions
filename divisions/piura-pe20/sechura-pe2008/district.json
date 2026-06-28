@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE200802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bellavista de la Union",
+      "en": "Bellavista de la Union",
+      "slug": "bellavista-de-la-union-pe200802"
+    },
+    "code": {
+      "id": "PE200802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2008",
+      "level": 2,
+      "name": {
+        "local": "Sechura",
+        "en": "Sechura",
+        "slug": "sechura-pe2008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2008",
+        "level": 2,
+        "name": {
+          "local": "Sechura",
+          "en": "Sechura",
+          "slug": "sechura-pe2008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.427",
+      "lon": "-80.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bernal",
+      "en": "Bernal",
+      "slug": "bernal-pe200803"
+    },
+    "code": {
+      "id": "PE200803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2008",
+      "level": 2,
+      "name": {
+        "local": "Sechura",
+        "en": "Sechura",
+        "slug": "sechura-pe2008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2008",
+        "level": 2,
+        "name": {
+          "local": "Sechura",
+          "en": "Sechura",
+          "slug": "sechura-pe2008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.457",
+      "lon": "-80.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cristo Nos Valga",
+      "en": "Cristo Nos Valga",
+      "slug": "cristo-nos-valga-pe200804"
+    },
+    "code": {
+      "id": "PE200804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2008",
+      "level": 2,
+      "name": {
+        "local": "Sechura",
+        "en": "Sechura",
+        "slug": "sechura-pe2008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2008",
+        "level": 2,
+        "name": {
+          "local": "Sechura",
+          "en": "Sechura",
+          "slug": "sechura-pe2008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.545",
+      "lon": "-80.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rinconada Llicuar",
+      "en": "Rinconada Llicuar",
+      "slug": "rinconada-llicuar-pe200806"
+    },
+    "code": {
+      "id": "PE200806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2008",
+      "level": 2,
+      "name": {
+        "local": "Sechura",
+        "en": "Sechura",
+        "slug": "sechura-pe2008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2008",
+        "level": 2,
+        "name": {
+          "local": "Sechura",
+          "en": "Sechura",
+          "slug": "sechura-pe2008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.481",
+      "lon": "-80.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sechura",
+      "en": "Sechura",
+      "slug": "sechura-pe200801"
+    },
+    "code": {
+      "id": "PE200801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2008",
+      "level": 2,
+      "name": {
+        "local": "Sechura",
+        "en": "Sechura",
+        "slug": "sechura-pe2008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2008",
+        "level": 2,
+        "name": {
+          "local": "Sechura",
+          "en": "Sechura",
+          "slug": "sechura-pe2008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.921",
+      "lon": "-80.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vice",
+      "en": "Vice",
+      "slug": "vice-pe200805"
+    },
+    "code": {
+      "id": "PE200805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2008",
+      "level": 2,
+      "name": {
+        "local": "Sechura",
+        "en": "Sechura",
+        "slug": "sechura-pe2008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2008",
+        "level": 2,
+        "name": {
+          "local": "Sechura",
+          "en": "Sechura",
+          "slug": "sechura-pe2008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.449",
+      "lon": "-80.856"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

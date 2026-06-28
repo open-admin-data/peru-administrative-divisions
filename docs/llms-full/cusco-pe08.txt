@@ -1,0 +1,522 @@
+# Cusco — Peru Administrative Divisions
+
+> 13 provinces, 112 districts
+> Code: PE08
+> Coordinates: -13.335, -71.856
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Acomayo
+
+Code: PE0802, Coordinates: -13.925, -71.673
+Districts: 7
+
+#### Acomayo
+
+Code: PE080201, Coordinates: -13.902, -71.668
+
+#### Acopia
+
+Code: PE080202, Coordinates: -14.043, -71.507
+
+#### Acos
+
+Code: PE080203, Coordinates: -13.94, -71.74
+
+#### Mosoc Llacta
+
+Code: PE080204, Coordinates: -14.095, -71.47
+
+#### Pomacanchi
+
+Code: PE080205, Coordinates: -14.052, -71.626
+
+#### Rondocan
+
+Code: PE080206, Coordinates: -13.784, -71.765
+
+#### Sangarara
+
+Code: PE080207, Coordinates: -13.953, -71.565
+
+### Anta
+
+Code: PE0803, Coordinates: -13.499, -72.381
+Districts: 9
+
+#### Ancahuasi
+
+Code: PE080302, Coordinates: -13.455, -72.32
+
+#### Anta
+
+Code: PE080301, Coordinates: -13.485, -72.167
+
+#### Cachimayo
+
+Code: PE080303, Coordinates: -13.466, -72.045
+
+#### Chinchaypujio
+
+Code: PE080304, Coordinates: -13.612, -72.266
+
+#### Huarocondo
+
+Code: PE080305, Coordinates: -13.377, -72.278
+
+#### Limatambo
+
+Code: PE080306, Coordinates: -13.483, -72.437
+
+#### Mollepata
+
+Code: PE080307, Coordinates: -13.448, -72.651
+
+#### Pucyura
+
+Code: PE080308, Coordinates: -13.482, -72.102
+
+#### Zurite
+
+Code: PE080309, Coordinates: -13.469, -72.235
+
+### Calca
+
+Code: PE0804, Coordinates: -13.041, -72.038
+Districts: 8
+
+#### Calca
+
+Code: PE080401, Coordinates: -13.289, -71.974
+
+#### Coya
+
+Code: PE080402, Coordinates: -13.398, -71.919
+
+#### Lamay
+
+Code: PE080403, Coordinates: -13.326, -71.882
+
+#### Lares
+
+Code: PE080404, Coordinates: -13.067, -72.035
+
+#### Pisac
+
+Code: PE080405, Coordinates: -13.388, -71.8
+
+#### San Salvador
+
+Code: PE080406, Coordinates: -13.499, -71.776
+
+#### Taray
+
+Code: PE080407, Coordinates: -13.458, -71.887
+
+#### Yanatile
+
+Code: PE080408, Coordinates: -12.766, -72.136
+
+### Canas
+
+Code: PE0805, Coordinates: -14.371, -71.413
+Districts: 8
+
+#### Checca
+
+Code: PE080502, Coordinates: -14.502, -71.508
+
+#### Kunturkanki
+
+Code: PE080503, Coordinates: -14.527, -71.294
+
+#### Langui
+
+Code: PE080504, Coordinates: -14.4, -71.285
+
+#### Layo
+
+Code: PE080505, Coordinates: -14.533, -71.095
+
+#### Pampamarca
+
+Code: PE080506, Coordinates: -14.145, -71.453
+
+#### Quehue
+
+Code: PE080507, Coordinates: -14.36, -71.439
+
+#### Tupac Amaru
+
+Code: PE080508, Coordinates: -14.15, -71.527
+
+#### Yanaoca
+
+Code: PE080501, Coordinates: -14.269, -71.46
+
+### Canchis
+
+Code: PE0806, Coordinates: -14.099, -71.123
+Districts: 8
+
+#### Checacupe
+
+Code: PE080602, Coordinates: -13.979, -70.929
+
+#### Combapata
+
+Code: PE080603, Coordinates: -14.088, -71.355
+
+#### Marangani
+
+Code: PE080604, Coordinates: -14.376, -71.114
+
+#### Pitumarca
+
+Code: PE080605, Coordinates: -13.881, -71.149
+
+#### San Pablo
+
+Code: PE080606, Coordinates: -14.173, -71.068
+
+#### San Pedro
+
+Code: PE080607, Coordinates: -14.171, -71.341
+
+#### Sicuani
+
+Code: PE080601, Coordinates: -14.254, -71.094
+
+#### Tinta
+
+Code: PE080608, Coordinates: -14.168, -71.403
+
+### Chumbivilcas
+
+Code: PE0807, Coordinates: -14.412, -71.926
+Districts: 8
+
+#### Capacmarca
+
+Code: PE080702, Coordinates: -14.045, -71.99
+
+#### Chamaca
+
+Code: PE080703, Coordinates: -14.341, -71.863
+
+#### Colquemarca
+
+Code: PE080704, Coordinates: -14.244, -72.026
+
+#### Livitaca
+
+Code: PE080705, Coordinates: -14.345, -71.657
+
+#### Llusco
+
+Code: PE080706, Coordinates: -14.432, -72.156
+
+#### Quiñota (Quinota)
+
+Code: PE080707, Coordinates: -14.37, -72.205
+
+#### Santo Tomas
+
+Code: PE080701, Coordinates: -14.623, -72.194
+
+#### Velille
+
+Code: PE080708, Coordinates: -14.545, -71.854
+
+### Cusco
+
+Code: PE0801, Coordinates: -13.539, -71.954
+Districts: 8
+
+#### Ccorca
+
+Code: PE080102, Coordinates: -13.588, -72.089
+
+#### Cusco
+
+Code: PE080101, Coordinates: -13.498, -71.986
+
+#### Poroy
+
+Code: PE080103, Coordinates: -13.504, -72.044
+
+#### San Jeronimo
+
+Code: PE080104, Coordinates: -13.558, -71.888
+
+#### San Sebastian
+
+Code: PE080105, Coordinates: -13.535, -71.912
+
+#### Santiago
+
+Code: PE080106, Coordinates: -13.57, -71.992
+
+#### Saylla
+
+Code: PE080107, Coordinates: -13.548, -71.833
+
+#### Wanchaq
+
+Code: PE080108, Coordinates: -13.53, -71.955
+
+### Espinar
+
+Code: PE0808, Coordinates: -14.994, -71.224
+Districts: 8
+
+#### Alto Pichigua
+
+Code: PE080808, Coordinates: -14.738, -71.217
+
+#### Condoroma
+
+Code: PE080802, Coordinates: -15.292, -71.058
+
+#### Coporaque
+
+Code: PE080803, Coordinates: -14.767, -71.691
+
+#### Espinar
+
+Code: PE080801, Coordinates: -14.914, -71.343
+
+#### Ocoruro
+
+Code: PE080804, Coordinates: -15.075, -71.142
+
+#### Pallpata
+
+Code: PE080805, Coordinates: -14.944, -71.08
+
+#### Pichigua
+
+Code: PE080806, Coordinates: -14.689, -71.328
+
+#### Suyckutambo
+
+Code: PE080807, Coordinates: -15.001, -71.644
+
+### La Convencion
+
+Code: PE0809, Coordinates: -12.336, -72.769
+Districts: 14
+
+#### Echarate
+
+Code: PE080902, Coordinates: -12.275, -72.796
+
+#### Huayopata
+
+Code: PE080903, Coordinates: -13.053, -72.492
+
+#### Inkawasi
+
+Code: PE080911, Coordinates: -13.287, -73.208
+
+#### Kimbiri
+
+Code: PE080907, Coordinates: -12.616, -73.694
+
+#### Maranura
+
+Code: PE080904, Coordinates: -12.934, -72.614
+
+#### Megantoni
+
+Code: PE080914, Coordinates: -11.732, -72.903
+
+#### Ocobamba
+
+Code: PE080905, Coordinates: -12.891, -72.432
+
+#### Pichari
+
+Code: PE080910, Coordinates: -12.398, -73.787
+
+#### Quellouno
+
+Code: PE080906, Coordinates: -12.507, -72.39
+
+#### Santa Ana
+
+Code: PE080901, Coordinates: -12.861, -72.744
+
+#### Santa Teresa
+
+Code: PE080908, Coordinates: -13.231, -72.681
+
+#### Vilcabamba
+
+Code: PE080909, Coordinates: -13.043, -73.02
+
+#### Villa Kintiarina
+
+Code: PE080913, Coordinates: -12.911, -73.478
+
+#### Villa Virgen
+
+Code: PE080912, Coordinates: -13.049, -73.356
+
+### Paruro
+
+Code: PE0810, Coordinates: -13.936, -71.917
+Districts: 9
+
+#### Accha
+
+Code: PE081002, Coordinates: -13.986, -71.864
+
+#### Ccapi
+
+Code: PE081003, Coordinates: -13.874, -72.009
+
+#### Colcha
+
+Code: PE081004, Coordinates: -13.876, -71.866
+
+#### Huanoquite
+
+Code: PE081005, Coordinates: -13.696, -72.101
+
+#### Omacha
+
+Code: PE081006, Coordinates: -14.151, -71.796
+
+#### Paccaritambo
+
+Code: PE081007, Coordinates: -13.763, -71.945
+
+#### Paruro
+
+Code: PE081001, Coordinates: -13.731, -71.864
+
+#### Pillpinto
+
+Code: PE081008, Coordinates: -13.97, -71.766
+
+#### Yaurisque
+
+Code: PE081009, Coordinates: -13.65, -71.905
+
+### Paucartambo
+
+Code: PE0811, Coordinates: -13.17, -71.507
+Districts: 6
+
+#### Caicay
+
+Code: PE081102, Coordinates: -13.549, -71.679
+
+#### Challabamba
+
+Code: PE081103, Coordinates: -13.121, -71.774
+
+#### Colquepata
+
+Code: PE081104, Coordinates: -13.425, -71.637
+
+#### Huancarani
+
+Code: PE081105, Coordinates: -13.513, -71.63
+
+#### Kosñipata (Kosnipata)
+
+Code: PE081106, Coordinates: -13.113, -71.291
+
+#### Paucartambo
+
+Code: PE081101, Coordinates: -13.308, -71.49
+
+### Quispicanchi
+
+Code: PE0812, Coordinates: -13.517, -70.856
+Districts: 12
+
+#### Andahuaylillas
+
+Code: PE081202, Coordinates: -13.659, -71.682
+
+#### Camanti
+
+Code: PE081203, Coordinates: -13.365, -70.799
+
+#### Ccarhuayo
+
+Code: PE081204, Coordinates: -13.551, -71.357
+
+#### Ccatca
+
+Code: PE081205, Coordinates: -13.588, -71.463
+
+#### Cusipata
+
+Code: PE081206, Coordinates: -13.889, -71.432
+
+#### Huaro
+
+Code: PE081207, Coordinates: -13.752, -71.679
+
+#### Lucre
+
+Code: PE081208, Coordinates: -13.632, -71.775
+
+#### Marcapata
+
+Code: PE081209, Coordinates: -13.633, -70.919
+
+#### Ocongate
+
+Code: PE081210, Coordinates: -13.684, -71.27
+
+#### Oropesa
+
+Code: PE081211, Coordinates: -13.569, -71.783
+
+#### Quiquijana
+
+Code: PE081212, Coordinates: -13.803, -71.516
+
+#### Urcos
+
+Code: PE081201, Coordinates: -13.678, -71.588
+
+### Urubamba
+
+Code: PE0813, Coordinates: -13.268, -72.3
+Districts: 7
+
+#### Chinchero
+
+Code: PE081302, Coordinates: -13.41, -72.044
+
+#### Huayllabamba
+
+Code: PE081303, Coordinates: -13.325, -72.039
+
+#### Machupicchu
+
+Code: PE081304, Coordinates: -13.209, -72.475
+
+#### Maras
+
+Code: PE081305, Coordinates: -13.334, -72.156
+
+#### Ollantaytambo
+
+Code: PE081306, Coordinates: -13.235, -72.312
+
+#### Urubamba
+
+Code: PE081301, Coordinates: -13.244, -72.134
+
+#### Yucay
+
+Code: PE081307, Coordinates: -13.292, -72.078
+

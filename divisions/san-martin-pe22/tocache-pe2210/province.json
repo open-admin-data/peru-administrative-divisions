@@ -1,0 +1,47 @@
+{
+  "id": "PE2210",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tocache",
+    "en": "Tocache",
+    "slug": "tocache-pe2210"
+  },
+  "code": {
+    "id": "PE2210",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE22",
+    "level": 1,
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.241",
+    "lon": "-76.568"
+  },
+  "metadata": {},
+  "source": {}
+}

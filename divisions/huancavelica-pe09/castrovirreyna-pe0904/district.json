@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PE090402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arma",
+      "en": "Arma",
+      "slug": "arma-pe090402"
+    },
+    "code": {
+      "id": "PE090402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.12",
+      "lon": "-75.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aurahua",
+      "en": "Aurahua",
+      "slug": "aurahua-pe090403"
+    },
+    "code": {
+      "id": "PE090403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.955",
+      "lon": "-75.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capillas",
+      "en": "Capillas",
+      "slug": "capillas-pe090404"
+    },
+    "code": {
+      "id": "PE090404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.335",
+      "lon": "-75.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Castrovirreyna",
+      "en": "Castrovirreyna",
+      "slug": "castrovirreyna-pe090401"
+    },
+    "code": {
+      "id": "PE090401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.168",
+      "lon": "-75.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chupamarca",
+      "en": "Chupamarca",
+      "slug": "chupamarca-pe090405"
+    },
+    "code": {
+      "id": "PE090405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.916",
+      "lon": "-75.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cocas",
+      "en": "Cocas",
+      "slug": "cocas-pe090406"
+    },
+    "code": {
+      "id": "PE090406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.274",
+      "lon": "-75.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huachos",
+      "en": "Huachos",
+      "slug": "huachos-pe090407"
+    },
+    "code": {
+      "id": "PE090407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.197",
+      "lon": "-75.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamatambo",
+      "en": "Huamatambo",
+      "slug": "huamatambo-pe090408"
+    },
+    "code": {
+      "id": "PE090408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.105",
+      "lon": "-75.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mollepampa",
+      "en": "Mollepampa",
+      "slug": "mollepampa-pe090409"
+    },
+    "code": {
+      "id": "PE090409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.289",
+      "lon": "-75.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-pe090410"
+    },
+    "code": {
+      "id": "PE090410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.266",
+      "lon": "-75.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090411",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-pe090411"
+    },
+    "code": {
+      "id": "PE090411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.084",
+      "lon": "-75.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090412",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tantara",
+      "en": "Tantara",
+      "slug": "tantara-pe090412"
+    },
+    "code": {
+      "id": "PE090412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.139",
+      "lon": "-75.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090413",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ticrapo",
+      "en": "Ticrapo",
+      "slug": "ticrapo-pe090413"
+    },
+    "code": {
+      "id": "PE090413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0904",
+      "level": 2,
+      "name": {
+        "local": "Castrovirreyna",
+        "en": "Castrovirreyna",
+        "slug": "castrovirreyna-pe0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0904",
+        "level": 2,
+        "name": {
+          "local": "Castrovirreyna",
+          "en": "Castrovirreyna",
+          "slug": "castrovirreyna-pe0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.42",
+      "lon": "-75.399"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "PE0701",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Callao",
+      "en": "Callao",
+      "slug": "callao-pe0701"
+    },
+    "code": {
+      "id": "PE0701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE07",
+      "level": 1,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.949",
+      "lon": "-77.129"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

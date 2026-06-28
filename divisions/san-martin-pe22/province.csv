@@ -1,0 +1,11 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE2202,Bellavista,Bellavista,bellavista-pe2202,PE2202,6,-7.552,-76.339
+PE2203,El Dorado,El Dorado,el-dorado-pe2203,PE2203,5,-6.538,-76.748
+PE2204,Huallaga,Huallaga,huallaga-pe2204,PE2204,6,-6.751,-76.902
+PE2205,Lamas,Lamas,lamas-pe2205,PE2205,11,-6.324,-76.395
+PE2206,Mariscal Caceres,Mariscal Caceres,mariscal-caceres-pe2206,PE2206,5,-7.224,-77.118
+PE2201,Moyobamba,Moyobamba,moyobamba-pe2201,PE2201,6,-5.91,-76.994
+PE2207,Picota,Picota,picota-pe2207,PE2207,10,-6.941,-76.295
+PE2208,Rioja,Rioja,rioja-pe2208,PE2208,9,-5.821,-77.508
+PE2209,San Martin,San Martin,san-martin-pe2209,PE2209,14,-6.437,-75.721
+PE2210,Tocache,Tocache,tocache-pe2210,PE2210,5,-8.241,-76.568

@@ -1,0 +1,47 @@
+{
+  "id": "PE0903",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Angaraes",
+    "en": "Angaraes",
+    "slug": "angaraes-pe0903"
+  },
+  "code": {
+    "id": "PE0903",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE09",
+    "level": 1,
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.058",
+    "lon": "-74.656"
+  },
+  "metadata": {},
+  "source": {}
+}

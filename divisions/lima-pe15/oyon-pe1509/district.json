@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE150902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andajes",
+      "en": "Andajes",
+      "slug": "andajes-pe150902"
+    },
+    "code": {
+      "id": "PE150902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1509",
+      "level": 2,
+      "name": {
+        "local": "Oyon",
+        "en": "Oyon",
+        "slug": "oyon-pe1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1509",
+        "level": 2,
+        "name": {
+          "local": "Oyon",
+          "en": "Oyon",
+          "slug": "oyon-pe1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.764",
+      "lon": "-76.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caujul",
+      "en": "Caujul",
+      "slug": "caujul-pe150903"
+    },
+    "code": {
+      "id": "PE150903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1509",
+      "level": 2,
+      "name": {
+        "local": "Oyon",
+        "en": "Oyon",
+        "slug": "oyon-pe1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1509",
+        "level": 2,
+        "name": {
+          "local": "Oyon",
+          "en": "Oyon",
+          "slug": "oyon-pe1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.778",
+      "lon": "-77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochamarca",
+      "en": "Cochamarca",
+      "slug": "cochamarca-pe150904"
+    },
+    "code": {
+      "id": "PE150904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1509",
+      "level": 2,
+      "name": {
+        "local": "Oyon",
+        "en": "Oyon",
+        "slug": "oyon-pe1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1509",
+        "level": 2,
+        "name": {
+          "local": "Oyon",
+          "en": "Oyon",
+          "slug": "oyon-pe1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.882",
+      "lon": "-77.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Navan",
+      "en": "Navan",
+      "slug": "navan-pe150905"
+    },
+    "code": {
+      "id": "PE150905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1509",
+      "level": 2,
+      "name": {
+        "local": "Oyon",
+        "en": "Oyon",
+        "slug": "oyon-pe1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1509",
+        "level": 2,
+        "name": {
+          "local": "Oyon",
+          "en": "Oyon",
+          "slug": "oyon-pe1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.862",
+      "lon": "-77.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oyon",
+      "en": "Oyon",
+      "slug": "oyon-pe150901"
+    },
+    "code": {
+      "id": "PE150901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1509",
+      "level": 2,
+      "name": {
+        "local": "Oyon",
+        "en": "Oyon",
+        "slug": "oyon-pe1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1509",
+        "level": 2,
+        "name": {
+          "local": "Oyon",
+          "en": "Oyon",
+          "slug": "oyon-pe1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.654",
+      "lon": "-76.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachangara",
+      "en": "Pachangara",
+      "slug": "pachangara-pe150906"
+    },
+    "code": {
+      "id": "PE150906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1509",
+      "level": 2,
+      "name": {
+        "local": "Oyon",
+        "en": "Oyon",
+        "slug": "oyon-pe1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1509",
+        "level": 2,
+        "name": {
+          "local": "Oyon",
+          "en": "Oyon",
+          "slug": "oyon-pe1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.836",
+      "lon": "-76.813"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

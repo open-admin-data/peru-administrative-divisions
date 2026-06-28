@@ -1,0 +1,812 @@
+[
+  {
+    "id": "PE060602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Callayuc",
+      "en": "Callayuc",
+      "slug": "callayuc-pe060602"
+    },
+    "code": {
+      "id": "PE060602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.142",
+      "lon": "-78.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Choros",
+      "en": "Choros",
+      "slug": "choros-pe060603"
+    },
+    "code": {
+      "id": "PE060603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.917",
+      "lon": "-78.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cujillo",
+      "en": "Cujillo",
+      "slug": "cujillo-pe060604"
+    },
+    "code": {
+      "id": "PE060604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.124",
+      "lon": "-78.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cutervo",
+      "en": "Cutervo",
+      "slug": "cutervo-pe060601"
+    },
+    "code": {
+      "id": "PE060601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.408",
+      "lon": "-78.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Ramada",
+      "en": "La Ramada",
+      "slug": "la-ramada-pe060605"
+    },
+    "code": {
+      "id": "PE060605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.211",
+      "lon": "-78.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pimpingos",
+      "en": "Pimpingos",
+      "slug": "pimpingos-pe060606"
+    },
+    "code": {
+      "id": "PE060606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.065",
+      "lon": "-78.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Querocotillo",
+      "en": "Querocotillo",
+      "slug": "querocotillo-pe060607"
+    },
+    "code": {
+      "id": "PE060607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.194",
+      "lon": "-79.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Andres de Cutervo",
+      "en": "San Andres de Cutervo",
+      "slug": "san-andres-de-cutervo-pe060608"
+    },
+    "code": {
+      "id": "PE060608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.213",
+      "lon": "-78.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Cutervo",
+      "en": "San Juan de Cutervo",
+      "slug": "san-juan-de-cutervo-pe060609"
+    },
+    "code": {
+      "id": "PE060609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.172",
+      "lon": "-78.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Luis de Lucma",
+      "en": "San Luis de Lucma",
+      "slug": "san-luis-de-lucma-pe060610"
+    },
+    "code": {
+      "id": "PE060610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.261",
+      "lon": "-78.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe060611"
+    },
+    "code": {
+      "id": "PE060611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.103",
+      "lon": "-78.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060612",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Domingo de la Capilla",
+      "en": "Santo Domingo de la Capilla",
+      "slug": "santo-domingo-de-la-capilla-pe060612"
+    },
+    "code": {
+      "id": "PE060612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.252",
+      "lon": "-78.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060613",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Tomas",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-pe060613"
+    },
+    "code": {
+      "id": "PE060613",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.109",
+      "lon": "-78.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060614",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Socota",
+      "en": "Socota",
+      "slug": "socota-pe060614"
+    },
+    "code": {
+      "id": "PE060614",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.288",
+      "lon": "-78.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060615",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Toribio Casanova",
+      "en": "Toribio Casanova",
+      "slug": "toribio-casanova-pe060615"
+    },
+    "code": {
+      "id": "PE060615",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0606",
+      "level": 2,
+      "name": {
+        "local": "Cutervo",
+        "en": "Cutervo",
+        "slug": "cutervo-pe0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0606",
+        "level": 2,
+        "name": {
+          "local": "Cutervo",
+          "en": "Cutervo",
+          "slug": "cutervo-pe0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.988",
+      "lon": "-78.685"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

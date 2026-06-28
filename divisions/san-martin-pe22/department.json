@@ -1,0 +1,34 @@
+{
+  "id": "PE22",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Martin",
+    "en": "San Martin",
+    "slug": "san-martin-pe22"
+  },
+  "code": {
+    "id": "PE22",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 10,
+    "district": 77
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.101",
+    "lon": "-76.868"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/san-martin-pe22/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

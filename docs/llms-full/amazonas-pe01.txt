@@ -1,0 +1,380 @@
+# Amazonas — Peru Administrative Divisions
+
+> 7 provinces, 84 districts
+> Code: PE01
+> Coordinates: -4.987, -78.219
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Bagua
+
+Code: PE0102, Coordinates: -5.117, -78.429
+Districts: 6
+
+#### Aramango
+
+Code: PE010202, Coordinates: -5.376, -78.44
+
+#### Bagua
+
+Code: PE010201, Coordinates: -5.584, -78.534
+
+#### Copallin
+
+Code: PE010203, Coordinates: -5.647, -78.402
+
+#### El Parco
+
+Code: PE010204, Coordinates: -5.622, -78.476
+
+#### Imaza
+
+Code: PE010205, Coordinates: -4.993, -78.399
+
+#### La Peca
+
+Code: PE010206, Coordinates: -5.598, -78.426
+
+### Bongara
+
+Code: PE0103, Coordinates: -5.632, -77.886
+Districts: 12
+
+#### Chisquilla
+
+Code: PE010302, Coordinates: -5.902, -77.728
+
+#### Churuja
+
+Code: PE010303, Coordinates: -6.01, -77.927
+
+#### Corosha
+
+Code: PE010304, Coordinates: -5.823, -77.802
+
+#### Cuispes
+
+Code: PE010305, Coordinates: -5.909, -77.914
+
+#### Florida
+
+Code: PE010306, Coordinates: -5.815, -77.972
+
+#### Jazan
+
+Code: PE010307, Coordinates: -5.941, -78.021
+
+#### Jumbilla
+
+Code: PE010301, Coordinates: -5.974, -77.802
+
+#### Recta
+
+Code: PE010308, Coordinates: -5.937, -77.774
+
+#### San Carlos
+
+Code: PE010309, Coordinates: -6.007, -77.855
+
+#### Shipasbamba
+
+Code: PE010310, Coordinates: -5.884, -78.054
+
+#### Valera
+
+Code: PE010311, Coordinates: -6.078, -77.87
+
+#### Yambrasbamba
+
+Code: PE010312, Coordinates: -5.471, -77.848
+
+### Chachapoyas
+
+Code: PE0101, Coordinates: -6.465, -77.799
+Districts: 21
+
+#### Asuncion
+
+Code: PE010102, Coordinates: -5.995, -77.754
+
+#### Balsas
+
+Code: PE010103, Coordinates: -6.802, -77.955
+
+#### Chachapoyas
+
+Code: PE010101, Coordinates: -6.238, -77.851
+
+#### Cheto
+
+Code: PE010104, Coordinates: -6.293, -77.676
+
+#### Chiliquin
+
+Code: PE010105, Coordinates: -6.08, -77.756
+
+#### Chuquibamba
+
+Code: PE010106, Coordinates: -6.927, -77.896
+
+#### Granada
+
+Code: PE010107, Coordinates: -6.097, -77.574
+
+#### Huancas
+
+Code: PE010108, Coordinates: -6.156, -77.881
+
+#### La Jalca
+
+Code: PE010109, Coordinates: -6.492, -77.793
+
+#### Leimebamba
+
+Code: PE010110, Coordinates: -6.806, -77.824
+
+#### Levanto
+
+Code: PE010111, Coordinates: -6.317, -77.912
+
+#### Magdalena
+
+Code: PE010112, Coordinates: -6.417, -77.808
+
+#### Mariscal Castilla
+
+Code: PE010113, Coordinates: -6.582, -77.77
+
+#### Molinopampa
+
+Code: PE010114, Coordinates: -6.218, -77.59
+
+#### Montevideo
+
+Code: PE010115, Coordinates: -6.628, -77.731
+
+#### Olleros
+
+Code: PE010116, Coordinates: -6.003, -77.677
+
+#### Quinjalca
+
+Code: PE010117, Coordinates: -6.099, -77.674
+
+#### San Francisco de Daguas
+
+Code: PE010118, Coordinates: -6.236, -77.745
+
+#### San Isidro de Maino
+
+Code: PE010119, Coordinates: -6.349, -77.839
+
+#### Soloco
+
+Code: PE010120, Coordinates: -6.309, -77.764
+
+#### Sonche
+
+Code: PE010121, Coordinates: -6.174, -77.788
+
+### Condorcanqui
+
+Code: PE0104, Coordinates: -4.2, -78.078
+Districts: 3
+
+#### El Cenepa
+
+Code: PE010402, Coordinates: -4.051, -78.35
+
+#### Nieva
+
+Code: PE010401, Coordinates: -4.899, -77.954
+
+#### Rio Santiago
+
+Code: PE010403, Coordinates: -3.754, -77.918
+
+### Luya
+
+Code: PE0105, Coordinates: -6.324, -78.133
+Districts: 23
+
+#### Camporredondo
+
+Code: PE010502, Coordinates: -6.178, -78.338
+
+#### Cocabamba
+
+Code: PE010503, Coordinates: -6.632, -78.013
+
+#### Colcamar
+
+Code: PE010504, Coordinates: -6.319, -77.995
+
+#### Conila
+
+Code: PE010505, Coordinates: -6.117, -78.212
+
+#### Inguilpata
+
+Code: PE010506, Coordinates: -6.255, -78.013
+
+#### Lamud
+
+Code: PE010501, Coordinates: -6.111, -77.926
+
+#### Longuita
+
+Code: PE010507, Coordinates: -6.403, -78.004
+
+#### Lonya Chico
+
+Code: PE010508, Coordinates: -6.207, -78.037
+
+#### Luya
+
+Code: PE010509, Coordinates: -6.166, -78.028
+
+#### Luya Viejo
+
+Code: PE010510, Coordinates: -6.111, -78.117
+
+#### Maria
+
+Code: PE010511, Coordinates: -6.497, -77.957
+
+#### Ocalli
+
+Code: PE010512, Coordinates: -6.204, -78.222
+
+#### Ocumal
+
+Code: PE010513, Coordinates: -6.354, -78.149
+
+#### Pisuquia
+
+Code: PE010514, Coordinates: -6.47, -78.092
+
+#### Providencia
+
+Code: PE010515, Coordinates: -6.316, -78.293
+
+#### San Cristobal
+
+Code: PE010516, Coordinates: -6.078, -77.947
+
+#### San Francisco del Yeso
+
+Code: PE010517, Coordinates: -6.65, -77.861
+
+#### San Jeronimo
+
+Code: PE010518, Coordinates: -6.003, -78.009
+
+#### San Juan de Lopecancha
+
+Code: PE010519, Coordinates: -6.48, -77.903
+
+#### Santa Catalina
+
+Code: PE010520, Coordinates: -6.073, -78.096
+
+#### Santo Tomas
+
+Code: PE010521, Coordinates: -6.575, -77.901
+
+#### Tingo
+
+Code: PE010522, Coordinates: -6.39, -77.942
+
+#### Trita
+
+Code: PE010523, Coordinates: -6.156, -77.981
+
+### Rodriguez de Mendoza
+
+Code: PE0106, Coordinates: -6.364, -77.5
+Districts: 12
+
+#### Chirimoto
+
+Code: PE010602, Coordinates: -6.54, -77.42
+
+#### Cochamal
+
+Code: PE010603, Coordinates: -6.369, -77.657
+
+#### Huambo
+
+Code: PE010604, Coordinates: -6.439, -77.532
+
+#### Limabamba
+
+Code: PE010605, Coordinates: -6.553, -77.615
+
+#### Longar
+
+Code: PE010606, Coordinates: -6.344, -77.573
+
+#### Mariscal Benavides
+
+Code: PE010607, Coordinates: -6.294, -77.475
+
+#### Milpuc
+
+Code: PE010608, Coordinates: -6.501, -77.414
+
+#### Omia
+
+Code: PE010609, Coordinates: -6.403, -77.348
+
+#### San Nicolas
+
+Code: PE010601, Coordinates: -6.372, -77.454
+
+#### Santa Rosa
+
+Code: PE010610, Coordinates: -6.456, -77.458
+
+#### Totora
+
+Code: PE010611, Coordinates: -6.494, -77.467
+
+#### Vista Alegre
+
+Code: PE010612, Coordinates: -6.191, -77.339
+
+### Utcubamba
+
+Code: PE0107, Coordinates: -5.759, -78.392
+Districts: 7
+
+#### Bagua Grande
+
+Code: PE010701, Coordinates: -5.825, -78.444
+
+#### Cajaruro
+
+Code: PE010702, Coordinates: -5.612, -78.164
+
+#### Cumba
+
+Code: PE010703, Coordinates: -5.883, -78.619
+
+#### El Milagro
+
+Code: PE010704, Coordinates: -5.704, -78.629
+
+#### Jamalca
+
+Code: PE010705, Coordinates: -5.937, -78.222
+
+#### Lonya Grande
+
+Code: PE010706, Coordinates: -6.069, -78.407
+
+#### Yamon
+
+Code: PE010707, Coordinates: -6.008, -78.526
+

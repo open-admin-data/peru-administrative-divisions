@@ -1,0 +1,47 @@
+{
+  "id": "PE2006",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Sullana",
+    "en": "Sullana",
+    "slug": "sullana-pe2006"
+  },
+  "code": {
+    "id": "PE2006",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE20",
+    "level": 1,
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.688",
+    "lon": "-80.635"
+  },
+  "metadata": {},
+  "source": {}
+}

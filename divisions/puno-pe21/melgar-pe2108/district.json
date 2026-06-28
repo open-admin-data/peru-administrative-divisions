@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE210802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Antauta",
+      "en": "Antauta",
+      "slug": "antauta-pe210802"
+    },
+    "code": {
+      "id": "PE210802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.384",
+      "lon": "-70.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayaviri",
+      "en": "Ayaviri",
+      "slug": "ayaviri-pe210801"
+    },
+    "code": {
+      "id": "PE210801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.935",
+      "lon": "-70.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cupi",
+      "en": "Cupi",
+      "slug": "cupi-pe210803"
+    },
+    "code": {
+      "id": "PE210803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.911",
+      "lon": "-70.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llalli",
+      "en": "Llalli",
+      "slug": "llalli-pe210804"
+    },
+    "code": {
+      "id": "PE210804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.997",
+      "lon": "-70.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Macari",
+      "en": "Macari",
+      "slug": "macari-pe210805"
+    },
+    "code": {
+      "id": "PE210805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.716",
+      "lon": "-70.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nuñoa",
+      "en": "Nunoa",
+      "slug": "nunoa-pe210806"
+    },
+    "code": {
+      "id": "PE210806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.377",
+      "lon": "-70.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orurillo",
+      "en": "Orurillo",
+      "slug": "orurillo-pe210807"
+    },
+    "code": {
+      "id": "PE210807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.7",
+      "lon": "-70.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe210808"
+    },
+    "code": {
+      "id": "PE210808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.584",
+      "lon": "-70.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Umachiri",
+      "en": "Umachiri",
+      "slug": "umachiri-pe210809"
+    },
+    "code": {
+      "id": "PE210809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2108",
+      "level": 2,
+      "name": {
+        "local": "Melgar",
+        "en": "Melgar",
+        "slug": "melgar-pe2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2108",
+        "level": 2,
+        "name": {
+          "local": "Melgar",
+          "en": "Melgar",
+          "slug": "melgar-pe2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.885",
+      "lon": "-70.744"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

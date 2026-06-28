@@ -1,0 +1,56 @@
+[
+  {
+    "id": "PE250401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Purus",
+      "en": "Purus",
+      "slug": "purus-pe250401"
+    },
+    "code": {
+      "id": "PE250401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2504",
+      "level": 2,
+      "name": {
+        "local": "Purus",
+        "en": "Purus",
+        "slug": "purus-pe2504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2504",
+        "level": 2,
+        "name": {
+          "local": "Purus",
+          "en": "Purus",
+          "slug": "purus-pe2504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.218",
+      "lon": "-71.577"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE220502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alonso de Alvarado",
+      "en": "Alonso de Alvarado",
+      "slug": "alonso-de-alvarado-pe220502"
+    },
+    "code": {
+      "id": "PE220502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.293",
+      "lon": "-76.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barranquita",
+      "en": "Barranquita",
+      "slug": "barranquita-pe220503"
+    },
+    "code": {
+      "id": "PE220503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.296",
+      "lon": "-76.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caynarachi",
+      "en": "Caynarachi",
+      "slug": "caynarachi-pe220504"
+    },
+    "code": {
+      "id": "PE220504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.194",
+      "lon": "-76.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cuñumbuqui",
+      "en": "Cunumbuqui",
+      "slug": "cunumbuqui-pe220505"
+    },
+    "code": {
+      "id": "PE220505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.588",
+      "lon": "-76.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lamas",
+      "en": "Lamas",
+      "slug": "lamas-pe220501"
+    },
+    "code": {
+      "id": "PE220501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.397",
+      "lon": "-76.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pinto Recodo",
+      "en": "Pinto Recodo",
+      "slug": "pinto-recodo-pe220506"
+    },
+    "code": {
+      "id": "PE220506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.192",
+      "lon": "-76.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rumisapa",
+      "en": "Rumisapa",
+      "slug": "rumisapa-pe220507"
+    },
+    "code": {
+      "id": "PE220507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.441",
+      "lon": "-76.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Roque de Cumbaza",
+      "en": "San Roque de Cumbaza",
+      "slug": "san-roque-de-cumbaza-pe220508"
+    },
+    "code": {
+      "id": "PE220508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.202",
+      "lon": "-76.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shanao",
+      "en": "Shanao",
+      "slug": "shanao-pe220509"
+    },
+    "code": {
+      "id": "PE220509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.406",
+      "lon": "-76.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tabalosos",
+      "en": "Tabalosos",
+      "slug": "tabalosos-pe220510"
+    },
+    "code": {
+      "id": "PE220510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.366",
+      "lon": "-76.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zapatero",
+      "en": "Zapatero",
+      "slug": "zapatero-pe220511"
+    },
+    "code": {
+      "id": "PE220511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2205",
+      "level": 2,
+      "name": {
+        "local": "Lamas",
+        "en": "Lamas",
+        "slug": "lamas-pe2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2205",
+        "level": 2,
+        "name": {
+          "local": "Lamas",
+          "en": "Lamas",
+          "slug": "lamas-pe2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.534",
+      "lon": "-76.527"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

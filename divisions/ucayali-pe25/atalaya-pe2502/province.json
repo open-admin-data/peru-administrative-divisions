@@ -1,0 +1,47 @@
+{
+  "id": "PE2502",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Atalaya",
+    "en": "Atalaya",
+    "slug": "atalaya-pe2502"
+  },
+  "code": {
+    "id": "PE2502",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE25",
+    "level": 1,
+    "name": {
+      "local": "Ucayali",
+      "en": "Ucayali",
+      "slug": "ucayali-pe25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.43",
+    "lon": "-73.341"
+  },
+  "metadata": {},
+  "source": {}
+}

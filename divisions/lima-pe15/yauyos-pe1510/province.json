@@ -1,0 +1,47 @@
+{
+  "id": "PE1510",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Yauyos",
+    "en": "Yauyos",
+    "slug": "yauyos-pe1510"
+  },
+  "code": {
+    "id": "PE1510",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE15",
+    "level": 1,
+    "name": {
+      "local": "Lima",
+      "en": "Lima",
+      "slug": "lima-pe15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 33
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.522",
+    "lon": "-75.946"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE160601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Contamana",
+      "en": "Contamana",
+      "slug": "contamana-pe160601"
+    },
+    "code": {
+      "id": "PE160601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1606",
+      "level": 2,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1606",
+        "level": 2,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.928",
+      "lon": "-75.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inahuaya",
+      "en": "Inahuaya",
+      "slug": "inahuaya-pe160602"
+    },
+    "code": {
+      "id": "PE160602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1606",
+      "level": 2,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1606",
+        "level": 2,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.051",
+      "lon": "-75.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Padre Marquez",
+      "en": "Padre Marquez",
+      "slug": "padre-marquez-pe160603"
+    },
+    "code": {
+      "id": "PE160603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1606",
+      "level": 2,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1606",
+        "level": 2,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.866",
+      "lon": "-74.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampa Hermosa",
+      "en": "Pampa Hermosa",
+      "slug": "pampa-hermosa-pe160604"
+    },
+    "code": {
+      "id": "PE160604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1606",
+      "level": 2,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1606",
+        "level": 2,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.38",
+      "lon": "-75.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarayacu",
+      "en": "Sarayacu",
+      "slug": "sarayacu-pe160605"
+    },
+    "code": {
+      "id": "PE160605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1606",
+      "level": 2,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1606",
+        "level": 2,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.397",
+      "lon": "-75.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vargas Guerra",
+      "en": "Vargas Guerra",
+      "slug": "vargas-guerra-pe160606"
+    },
+    "code": {
+      "id": "PE160606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1606",
+      "level": 2,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1606",
+        "level": 2,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.977",
+      "lon": "-74.958"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

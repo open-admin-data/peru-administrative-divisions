@@ -1,0 +1,47 @@
+{
+  "id": "PE1206",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Satipo",
+    "en": "Satipo",
+    "slug": "satipo-pe1206"
+  },
+  "code": {
+    "id": "PE1206",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE12",
+    "level": 1,
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.56",
+    "lon": "-74.179"
+  },
+  "metadata": {},
+  "source": {}
+}

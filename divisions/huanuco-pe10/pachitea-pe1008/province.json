@@ -1,0 +1,47 @@
+{
+  "id": "PE1008",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Pachitea",
+    "en": "Pachitea",
+    "slug": "pachitea-pe1008"
+  },
+  "code": {
+    "id": "PE1008",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE10",
+    "level": 1,
+    "name": {
+      "local": "Huanuco",
+      "en": "Huanuco",
+      "slug": "huanuco-pe10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.94",
+    "lon": "-75.894"
+  },
+  "metadata": {},
+  "source": {}
+}

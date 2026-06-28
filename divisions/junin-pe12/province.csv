@@ -1,0 +1,10 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1203,Chanchamayo,Chanchamayo,chanchamayo-pe1203,PE1203,6,-11.001,-75.049
+PE1209,Chupaca,Chupaca,chupaca-pe1209,PE1209,9,-12.21,-75.456
+PE1202,Concepcion,Concepcion,concepcion-pe1202,PE1202,15,-11.807,-75.011
+PE1201,Huancayo,Huancayo,huancayo-pe1201,PE1201,28,-12.172,-75.161
+PE1204,Jauja,Jauja,jauja-pe1204,PE1204,34,-11.659,-75.477
+PE1205,Junin,Junin,junin-pe1205,PE1205,4,-11.058,-75.928
+PE1206,Satipo,Satipo,satipo-pe1206,PE1206,8,-11.56,-74.179
+PE1207,Tarma,Tarma,tarma-pe1207,PE1207,9,-11.252,-75.695
+PE1208,Yauli,Yauli,yauli-pe1208,PE1208,10,-11.505,-76.122

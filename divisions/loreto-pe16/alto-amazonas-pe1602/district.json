@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE160202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balsapuerto",
+      "en": "Balsapuerto",
+      "slug": "balsapuerto-pe160202"
+    },
+    "code": {
+      "id": "PE160202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1602",
+      "level": 2,
+      "name": {
+        "local": "Alto Amazonas",
+        "en": "Alto Amazonas",
+        "slug": "alto-amazonas-pe1602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1602",
+        "level": 2,
+        "name": {
+          "local": "Alto Amazonas",
+          "en": "Alto Amazonas",
+          "slug": "alto-amazonas-pe1602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.726",
+      "lon": "-76.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jeberos",
+      "en": "Jeberos",
+      "slug": "jeberos-pe160205"
+    },
+    "code": {
+      "id": "PE160205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1602",
+      "level": 2,
+      "name": {
+        "local": "Alto Amazonas",
+        "en": "Alto Amazonas",
+        "slug": "alto-amazonas-pe1602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1602",
+        "level": 2,
+        "name": {
+          "local": "Alto Amazonas",
+          "en": "Alto Amazonas",
+          "slug": "alto-amazonas-pe1602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.33",
+      "lon": "-76.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lagunas",
+      "en": "Lagunas",
+      "slug": "lagunas-pe160206"
+    },
+    "code": {
+      "id": "PE160206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1602",
+      "level": 2,
+      "name": {
+        "local": "Alto Amazonas",
+        "en": "Alto Amazonas",
+        "slug": "alto-amazonas-pe1602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1602",
+        "level": 2,
+        "name": {
+          "local": "Alto Amazonas",
+          "en": "Alto Amazonas",
+          "slug": "alto-amazonas-pe1602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.589",
+      "lon": "-76.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe160210"
+    },
+    "code": {
+      "id": "PE160210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1602",
+      "level": 2,
+      "name": {
+        "local": "Alto Amazonas",
+        "en": "Alto Amazonas",
+        "slug": "alto-amazonas-pe1602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1602",
+        "level": 2,
+        "name": {
+          "local": "Alto Amazonas",
+          "en": "Alto Amazonas",
+          "slug": "alto-amazonas-pe1602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.659",
+      "lon": "-75.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160211",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Teniente Cesar Lopez Rojas",
+      "en": "Teniente Cesar Lopez Rojas",
+      "slug": "teniente-cesar-lopez-rojas-pe160211"
+    },
+    "code": {
+      "id": "PE160211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1602",
+      "level": 2,
+      "name": {
+        "local": "Alto Amazonas",
+        "en": "Alto Amazonas",
+        "slug": "alto-amazonas-pe1602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1602",
+        "level": 2,
+        "name": {
+          "local": "Alto Amazonas",
+          "en": "Alto Amazonas",
+          "slug": "alto-amazonas-pe1602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.971",
+      "lon": "-75.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yurimaguas",
+      "en": "Yurimaguas",
+      "slug": "yurimaguas-pe160201"
+    },
+    "code": {
+      "id": "PE160201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1602",
+      "level": 2,
+      "name": {
+        "local": "Alto Amazonas",
+        "en": "Alto Amazonas",
+        "slug": "alto-amazonas-pe1602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1602",
+        "level": 2,
+        "name": {
+          "local": "Alto Amazonas",
+          "en": "Alto Amazonas",
+          "slug": "alto-amazonas-pe1602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.839",
+      "lon": "-76.107"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

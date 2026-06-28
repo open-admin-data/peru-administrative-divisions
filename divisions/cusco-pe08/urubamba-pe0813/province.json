@@ -1,0 +1,47 @@
+{
+  "id": "PE0813",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Urubamba",
+    "en": "Urubamba",
+    "slug": "urubamba-pe0813"
+  },
+  "code": {
+    "id": "PE0813",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.268",
+    "lon": "-72.3"
+  },
+  "metadata": {},
+  "source": {}
+}

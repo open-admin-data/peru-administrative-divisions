@@ -1,0 +1,47 @@
+{
+  "id": "PE1104",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Palpa",
+    "en": "Palpa",
+    "slug": "palpa-pe1104"
+  },
+  "code": {
+    "id": "PE1104",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE11",
+    "level": 1,
+    "name": {
+      "local": "Ica",
+      "en": "Ica",
+      "slug": "ica-pe11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.356",
+    "lon": "-75.162"
+  },
+  "metadata": {},
+  "source": {}
+}

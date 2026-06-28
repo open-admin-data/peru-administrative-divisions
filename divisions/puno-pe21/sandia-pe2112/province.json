@@ -1,0 +1,47 @@
+{
+  "id": "PE2112",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Sandia",
+    "en": "Sandia",
+    "slug": "sandia-pe2112"
+  },
+  "code": {
+    "id": "PE2112",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE21",
+    "level": 1,
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.833",
+    "lon": "-69.334"
+  },
+  "metadata": {},
+  "source": {}
+}

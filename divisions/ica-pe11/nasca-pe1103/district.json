@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE110302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Changuillo",
+      "en": "Changuillo",
+      "slug": "changuillo-pe110302"
+    },
+    "code": {
+      "id": "PE110302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1103",
+      "level": 2,
+      "name": {
+        "local": "Nasca",
+        "en": "Nasca",
+        "slug": "nasca-pe1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1103",
+        "level": 2,
+        "name": {
+          "local": "Nasca",
+          "en": "Nasca",
+          "slug": "nasca-pe1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.793",
+      "lon": "-75.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Ingenio",
+      "en": "El Ingenio",
+      "slug": "el-ingenio-pe110303"
+    },
+    "code": {
+      "id": "PE110303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1103",
+      "level": 2,
+      "name": {
+        "local": "Nasca",
+        "en": "Nasca",
+        "slug": "nasca-pe1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1103",
+        "level": 2,
+        "name": {
+          "local": "Nasca",
+          "en": "Nasca",
+          "slug": "nasca-pe1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.674",
+      "lon": "-74.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcona",
+      "en": "Marcona",
+      "slug": "marcona-pe110304"
+    },
+    "code": {
+      "id": "PE110304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1103",
+      "level": 2,
+      "name": {
+        "local": "Nasca",
+        "en": "Nasca",
+        "slug": "nasca-pe1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1103",
+        "level": 2,
+        "name": {
+          "local": "Nasca",
+          "en": "Nasca",
+          "slug": "nasca-pe1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.216",
+      "lon": "-75.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nasca",
+      "en": "Nasca",
+      "slug": "nasca-pe110301"
+    },
+    "code": {
+      "id": "PE110301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1103",
+      "level": 2,
+      "name": {
+        "local": "Nasca",
+        "en": "Nasca",
+        "slug": "nasca-pe1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1103",
+        "level": 2,
+        "name": {
+          "local": "Nasca",
+          "en": "Nasca",
+          "slug": "nasca-pe1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.854",
+      "lon": "-75.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vista Alegre",
+      "en": "Vista Alegre",
+      "slug": "vista-alegre-pe110305"
+    },
+    "code": {
+      "id": "PE110305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1103",
+      "level": 2,
+      "name": {
+        "local": "Nasca",
+        "en": "Nasca",
+        "slug": "nasca-pe1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1103",
+        "level": 2,
+        "name": {
+          "local": "Nasca",
+          "en": "Nasca",
+          "slug": "nasca-pe1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.92",
+      "lon": "-74.831"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

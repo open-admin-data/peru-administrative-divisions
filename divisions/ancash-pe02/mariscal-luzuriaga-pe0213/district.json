@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE021302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Casca",
+      "en": "Casca",
+      "slug": "casca-pe021302"
+    },
+    "code": {
+      "id": "PE021302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.824",
+      "lon": "-77.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Eleazar Guzman Barron",
+      "en": "Eleazar Guzman Barron",
+      "slug": "eleazar-guzman-barron-pe021303"
+    },
+    "code": {
+      "id": "PE021303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.888",
+      "lon": "-77.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fidel Olivas Escudero",
+      "en": "Fidel Olivas Escudero",
+      "slug": "fidel-olivas-escudero-pe021304"
+    },
+    "code": {
+      "id": "PE021304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.782",
+      "lon": "-77.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llama",
+      "en": "Llama",
+      "slug": "llama-pe021305"
+    },
+    "code": {
+      "id": "PE021305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.904",
+      "lon": "-77.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llumpa",
+      "en": "Llumpa",
+      "slug": "llumpa-pe021306"
+    },
+    "code": {
+      "id": "PE021306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.97",
+      "lon": "-77.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lucma",
+      "en": "Lucma",
+      "slug": "lucma-pe021307"
+    },
+    "code": {
+      "id": "PE021307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.924",
+      "lon": "-77.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Musga",
+      "en": "Musga",
+      "slug": "musga-pe021308"
+    },
+    "code": {
+      "id": "PE021308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.893",
+      "lon": "-77.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Piscobamba",
+      "en": "Piscobamba",
+      "slug": "piscobamba-pe021301"
+    },
+    "code": {
+      "id": "PE021301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0213",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Luzuriaga",
+        "en": "Mariscal Luzuriaga",
+        "slug": "mariscal-luzuriaga-pe0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0213",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Luzuriaga",
+          "en": "Mariscal Luzuriaga",
+          "slug": "mariscal-luzuriaga-pe0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.865",
+      "lon": "-77.357"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

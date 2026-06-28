@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE221002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nuevo Progreso",
+      "en": "Nuevo Progreso",
+      "slug": "nuevo-progreso-pe221002"
+    },
+    "code": {
+      "id": "PE221002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2210",
+      "level": 2,
+      "name": {
+        "local": "Tocache",
+        "en": "Tocache",
+        "slug": "tocache-pe2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2210",
+        "level": 2,
+        "name": {
+          "local": "Tocache",
+          "en": "Tocache",
+          "slug": "tocache-pe2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.548",
+      "lon": "-76.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE221003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Polvora",
+      "en": "Polvora",
+      "slug": "polvora-pe221003"
+    },
+    "code": {
+      "id": "PE221003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2210",
+      "level": 2,
+      "name": {
+        "local": "Tocache",
+        "en": "Tocache",
+        "slug": "tocache-pe2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2210",
+        "level": 2,
+        "name": {
+          "local": "Tocache",
+          "en": "Tocache",
+          "slug": "tocache-pe2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.983",
+      "lon": "-76.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE221004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shunte",
+      "en": "Shunte",
+      "slug": "shunte-pe221004"
+    },
+    "code": {
+      "id": "PE221004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2210",
+      "level": 2,
+      "name": {
+        "local": "Tocache",
+        "en": "Tocache",
+        "slug": "tocache-pe2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2210",
+        "level": 2,
+        "name": {
+          "local": "Tocache",
+          "en": "Tocache",
+          "slug": "tocache-pe2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.413",
+      "lon": "-76.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE221001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tocache",
+      "en": "Tocache",
+      "slug": "tocache-pe221001"
+    },
+    "code": {
+      "id": "PE221001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2210",
+      "level": 2,
+      "name": {
+        "local": "Tocache",
+        "en": "Tocache",
+        "slug": "tocache-pe2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2210",
+        "level": 2,
+        "name": {
+          "local": "Tocache",
+          "en": "Tocache",
+          "slug": "tocache-pe2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.263",
+      "lon": "-76.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE221005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uchiza",
+      "en": "Uchiza",
+      "slug": "uchiza-pe221005"
+    },
+    "code": {
+      "id": "PE221005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2210",
+      "level": 2,
+      "name": {
+        "local": "Tocache",
+        "en": "Tocache",
+        "slug": "tocache-pe2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2210",
+        "level": 2,
+        "name": {
+          "local": "Tocache",
+          "en": "Tocache",
+          "slug": "tocache-pe2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.359",
+      "lon": "-76.343"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

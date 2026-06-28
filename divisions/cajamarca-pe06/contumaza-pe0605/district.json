@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE060502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilete",
+      "en": "Chilete",
+      "slug": "chilete-pe060502"
+    },
+    "code": {
+      "id": "PE060502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.257",
+      "lon": "-78.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Contumaza",
+      "en": "Contumaza",
+      "slug": "contumaza-pe060501"
+    },
+    "code": {
+      "id": "PE060501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.324",
+      "lon": "-78.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cupisnique",
+      "en": "Cupisnique",
+      "slug": "cupisnique-pe060503"
+    },
+    "code": {
+      "id": "PE060503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.372",
+      "lon": "-79.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Guzmango",
+      "en": "Guzmango",
+      "slug": "guzmango-pe060504"
+    },
+    "code": {
+      "id": "PE060504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.36",
+      "lon": "-78.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Benito",
+      "en": "San Benito",
+      "slug": "san-benito-pe060505"
+    },
+    "code": {
+      "id": "PE060505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.521",
+      "lon": "-78.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz de Toled",
+      "en": "Santa Cruz de Toled",
+      "slug": "santa-cruz-de-toled-pe060506"
+    },
+    "code": {
+      "id": "PE060506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.328",
+      "lon": "-78.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tantarica",
+      "en": "Tantarica",
+      "slug": "tantarica-pe060507"
+    },
+    "code": {
+      "id": "PE060507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.27",
+      "lon": "-78.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yonan",
+      "en": "Yonan",
+      "slug": "yonan-pe060508"
+    },
+    "code": {
+      "id": "PE060508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0605",
+      "level": 2,
+      "name": {
+        "local": "Contumaza",
+        "en": "Contumaza",
+        "slug": "contumaza-pe0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0605",
+        "level": 2,
+        "name": {
+          "local": "Contumaza",
+          "en": "Contumaza",
+          "slug": "contumaza-pe0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.285",
+      "lon": "-79.183"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

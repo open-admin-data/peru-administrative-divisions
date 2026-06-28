@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE050402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayahuanco",
+      "en": "Ayahuanco",
+      "slug": "ayahuanco-pe050402"
+    },
+    "code": {
+      "id": "PE050402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.529",
+      "lon": "-74.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canayre",
+      "en": "Canayre",
+      "slug": "canayre-pe050409"
+    },
+    "code": {
+      "id": "PE050409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.327",
+      "lon": "-74.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050412",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaca",
+      "en": "Chaca",
+      "slug": "chaca-pe050412"
+    },
+    "code": {
+      "id": "PE050412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.785",
+      "lon": "-74.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamanguilla",
+      "en": "Huamanguilla",
+      "slug": "huamanguilla-pe050403"
+    },
+    "code": {
+      "id": "PE050403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.983",
+      "lon": "-74.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanta",
+      "en": "Huanta",
+      "slug": "huanta-pe050401"
+    },
+    "code": {
+      "id": "PE050401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.901",
+      "lon": "-74.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iguain",
+      "en": "Iguain",
+      "slug": "iguain-pe050404"
+    },
+    "code": {
+      "id": "PE050404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.977",
+      "lon": "-74.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llochegua",
+      "en": "Llochegua",
+      "slug": "llochegua-pe050408"
+    },
+    "code": {
+      "id": "PE050408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.455",
+      "lon": "-74.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luricocha",
+      "en": "Luricocha",
+      "slug": "luricocha-pe050405"
+    },
+    "code": {
+      "id": "PE050405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.855",
+      "lon": "-74.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050411",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucacolpa",
+      "en": "Pucacolpa",
+      "slug": "pucacolpa-pe050411"
+    },
+    "code": {
+      "id": "PE050411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.311",
+      "lon": "-74.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santillana",
+      "en": "Santillana",
+      "slug": "santillana-pe050406"
+    },
+    "code": {
+      "id": "PE050406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.662",
+      "lon": "-74.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sivia",
+      "en": "Sivia",
+      "slug": "sivia-pe050407"
+    },
+    "code": {
+      "id": "PE050407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.6",
+      "lon": "-73.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uchuraccay",
+      "en": "Uchuraccay",
+      "slug": "uchuraccay-pe050410"
+    },
+    "code": {
+      "id": "PE050410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0504",
+      "level": 2,
+      "name": {
+        "local": "Huanta",
+        "en": "Huanta",
+        "slug": "huanta-pe0504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0504",
+        "level": 2,
+        "name": {
+          "local": "Huanta",
+          "en": "Huanta",
+          "slug": "huanta-pe0504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.767",
+      "lon": "-74.074"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

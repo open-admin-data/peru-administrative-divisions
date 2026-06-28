@@ -1,0 +1,47 @@
+{
+  "id": "PE2303",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Jorge Basadre",
+    "en": "Jorge Basadre",
+    "slug": "jorge-basadre-pe2303"
+  },
+  "code": {
+    "id": "PE2303",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE23",
+    "level": 1,
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.585",
+    "lon": "-70.714"
+  },
+  "metadata": {},
+  "source": {}
+}

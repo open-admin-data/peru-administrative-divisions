@@ -1,0 +1,47 @@
+{
+  "id": "PE2304",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tarata",
+    "en": "Tarata",
+    "slug": "tarata-pe2304"
+  },
+  "code": {
+    "id": "PE2304",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE23",
+    "level": 1,
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.406",
+    "lon": "-69.942"
+  },
+  "metadata": {},
+  "source": {}
+}

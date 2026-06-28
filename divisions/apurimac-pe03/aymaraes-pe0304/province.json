@@ -1,0 +1,47 @@
+{
+  "id": "PE0304",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Aymaraes",
+    "en": "Aymaraes",
+    "slug": "aymaraes-pe0304"
+  },
+  "code": {
+    "id": "PE0304",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE03",
+    "level": 1,
+    "name": {
+      "local": "Apurimac",
+      "en": "Apurimac",
+      "slug": "apurimac-pe03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.321",
+    "lon": "-73.228"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PE0901",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huancavelica",
+    "en": "Huancavelica",
+    "slug": "huancavelica-pe0901"
+  },
+  "code": {
+    "id": "PE0901",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE09",
+    "level": 1,
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.772",
+    "lon": "-75.152"
+  },
+  "metadata": {},
+  "source": {}
+}

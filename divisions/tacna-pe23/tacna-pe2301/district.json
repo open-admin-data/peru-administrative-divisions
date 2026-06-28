@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE230102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto de la Alianza",
+      "en": "Alto de la Alianza",
+      "slug": "alto-de-la-alianza-pe230102"
+    },
+    "code": {
+      "id": "PE230102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.8",
+      "lon": "-70.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calana",
+      "en": "Calana",
+      "slug": "calana-pe230103"
+    },
+    "code": {
+      "id": "PE230103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.954",
+      "lon": "-70.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ciudad Nueva",
+      "en": "Ciudad Nueva",
+      "slug": "ciudad-nueva-pe230104"
+    },
+    "code": {
+      "id": "PE230104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.851",
+      "lon": "-70.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coronel Gregorio Albarracin Lanchipa",
+      "en": "Coronel Gregorio Albarracin Lanchipa",
+      "slug": "coronel-gregorio-albarracin-lanchipa-pe230110"
+    },
+    "code": {
+      "id": "PE230110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.103",
+      "lon": "-70.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inclan",
+      "en": "Inclan",
+      "slug": "inclan-pe230105"
+    },
+    "code": {
+      "id": "PE230105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.675",
+      "lon": "-70.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Yarada los Palos",
+      "en": "La Yarada los Palos",
+      "slug": "la-yarada-los-palos-pe230111"
+    },
+    "code": {
+      "id": "PE230111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.215",
+      "lon": "-70.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachia",
+      "en": "Pachia",
+      "slug": "pachia-pe230106"
+    },
+    "code": {
+      "id": "PE230106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.779",
+      "lon": "-70.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palca",
+      "en": "Palca",
+      "slug": "palca-pe230107"
+    },
+    "code": {
+      "id": "PE230107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.693",
+      "lon": "-69.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pocollay",
+      "en": "Pocollay",
+      "slug": "pocollay-pe230108"
+    },
+    "code": {
+      "id": "PE230108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.01",
+      "lon": "-70.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sama",
+      "en": "Sama",
+      "slug": "sama-pe230109"
+    },
+    "code": {
+      "id": "PE230109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.99",
+      "lon": "-70.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe230101"
+    },
+    "code": {
+      "id": "PE230101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2301",
+      "level": 2,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2301",
+        "level": 2,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-18.106",
+      "lon": "-69.981"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

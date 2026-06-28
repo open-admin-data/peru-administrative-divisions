@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "PE151002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alis",
+      "en": "Alis",
+      "slug": "alis-pe151002"
+    },
+    "code": {
+      "id": "PE151002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.289",
+      "lon": "-75.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Allauca",
+      "en": "Allauca",
+      "slug": "allauca-pe151003"
+    },
+    "code": {
+      "id": "PE151003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.634",
+      "lon": "-76.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayaviri",
+      "en": "Ayaviri",
+      "slug": "ayaviri-pe151004"
+    },
+    "code": {
+      "id": "PE151004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.362",
+      "lon": "-76.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Azangaro",
+      "en": "Azangaro",
+      "slug": "azangaro-pe151005"
+    },
+    "code": {
+      "id": "PE151005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.011",
+      "lon": "-75.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cacra",
+      "en": "Cacra",
+      "slug": "cacra-pe151006"
+    },
+    "code": {
+      "id": "PE151006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.763",
+      "lon": "-75.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carania",
+      "en": "Carania",
+      "slug": "carania-pe151007"
+    },
+    "code": {
+      "id": "PE151007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.369",
+      "lon": "-75.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151008",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Catahuasi",
+      "en": "Catahuasi",
+      "slug": "catahuasi-pe151008"
+    },
+    "code": {
+      "id": "PE151008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.74",
+      "lon": "-75.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151009",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chocos",
+      "en": "Chocos",
+      "slug": "chocos-pe151009"
+    },
+    "code": {
+      "id": "PE151009",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.927",
+      "lon": "-75.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151010",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochas",
+      "en": "Cochas",
+      "slug": "cochas-pe151010"
+    },
+    "code": {
+      "id": "PE151010",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.285",
+      "lon": "-76.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151011",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colonia",
+      "en": "Colonia",
+      "slug": "colonia-pe151011"
+    },
+    "code": {
+      "id": "PE151011",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.575",
+      "lon": "-75.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151012",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Hongos",
+      "en": "Hongos",
+      "slug": "hongos-pe151012"
+    },
+    "code": {
+      "id": "PE151012",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.761",
+      "lon": "-75.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151013",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huampara",
+      "en": "Huampara",
+      "slug": "huampara-pe151013"
+    },
+    "code": {
+      "id": "PE151013",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.358",
+      "lon": "-76.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151014",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancaya",
+      "en": "Huancaya",
+      "slug": "huancaya-pe151014"
+    },
+    "code": {
+      "id": "PE151014",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.102",
+      "lon": "-75.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151017",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huañec",
+      "en": "Huanec",
+      "slug": "huanec-pe151017"
+    },
+    "code": {
+      "id": "PE151017",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.268",
+      "lon": "-76.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151015",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huangascar",
+      "en": "Huangascar",
+      "slug": "huangascar-pe151015"
+    },
+    "code": {
+      "id": "PE151015",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.935",
+      "lon": "-75.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151016",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huantan",
+      "en": "Huantan",
+      "slug": "huantan-pe151016"
+    },
+    "code": {
+      "id": "PE151016",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.514",
+      "lon": "-75.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151018",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laraos",
+      "en": "Laraos",
+      "slug": "laraos-pe151018"
+    },
+    "code": {
+      "id": "PE151018",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.406",
+      "lon": "-75.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151019",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lincha",
+      "en": "Lincha",
+      "slug": "lincha-pe151019"
+    },
+    "code": {
+      "id": "PE151019",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.801",
+      "lon": "-75.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151020",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Madean",
+      "en": "Madean",
+      "slug": "madean-pe151020"
+    },
+    "code": {
+      "id": "PE151020",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.953",
+      "lon": "-75.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151021",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miraflores",
+      "en": "Miraflores",
+      "slug": "miraflores-pe151021"
+    },
+    "code": {
+      "id": "PE151021",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.216",
+      "lon": "-75.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151022",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omas",
+      "en": "Omas",
+      "slug": "omas-pe151022"
+    },
+    "code": {
+      "id": "PE151022",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.486",
+      "lon": "-76.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151023",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Putinza",
+      "en": "Putinza",
+      "slug": "putinza-pe151023"
+    },
+    "code": {
+      "id": "PE151023",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.663",
+      "lon": "-75.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151024",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quinches",
+      "en": "Quinches",
+      "slug": "quinches-pe151024"
+    },
+    "code": {
+      "id": "PE151024",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.307",
+      "lon": "-76.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151025",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quinocay",
+      "en": "Quinocay",
+      "slug": "quinocay-pe151025"
+    },
+    "code": {
+      "id": "PE151025",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.341",
+      "lon": "-76.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151026",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Joaquin",
+      "en": "San Joaquin",
+      "slug": "san-joaquin-pe151026"
+    },
+    "code": {
+      "id": "PE151026",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.244",
+      "lon": "-76.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151027",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Pilas",
+      "en": "San Pedro de Pilas",
+      "slug": "san-pedro-de-pilas-pe151027"
+    },
+    "code": {
+      "id": "PE151027",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.497",
+      "lon": "-76.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151028",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tanta",
+      "en": "Tanta",
+      "slug": "tanta-pe151028"
+    },
+    "code": {
+      "id": "PE151028",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.124",
+      "lon": "-76.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151029",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tauripampa",
+      "en": "Tauripampa",
+      "slug": "tauripampa-pe151029"
+    },
+    "code": {
+      "id": "PE151029",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.689",
+      "lon": "-76.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151030",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomas",
+      "en": "Tomas",
+      "slug": "tomas-pe151030"
+    },
+    "code": {
+      "id": "PE151030",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.165",
+      "lon": "-75.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151031",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tupe",
+      "en": "Tupe",
+      "slug": "tupe-pe151031"
+    },
+    "code": {
+      "id": "PE151031",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.681",
+      "lon": "-75.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151032",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Viñac",
+      "en": "Vinac",
+      "slug": "vinac-pe151032"
+    },
+    "code": {
+      "id": "PE151032",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.895",
+      "lon": "-75.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151033",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vitis",
+      "en": "Vitis",
+      "slug": "vitis-pe151033"
+    },
+    "code": {
+      "id": "PE151033",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.166",
+      "lon": "-75.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE151001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauyos",
+      "en": "Yauyos",
+      "slug": "yauyos-pe151001"
+    },
+    "code": {
+      "id": "PE151001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1510",
+      "level": 2,
+      "name": {
+        "local": "Yauyos",
+        "en": "Yauyos",
+        "slug": "yauyos-pe1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1510",
+        "level": 2,
+        "name": {
+          "local": "Yauyos",
+          "en": "Yauyos",
+          "slug": "yauyos-pe1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.482",
+      "lon": "-75.971"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,42 @@
+# Callao — Peru Administrative Divisions
+
+> 1 provinces, 7 districts
+> Code: PE07
+> Coordinates: -11.949, -77.129
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Callao
+
+Code: PE0701, Coordinates: -11.949, -77.129
+Districts: 7
+
+#### Bellavista
+
+Code: PE070102, Coordinates: -12.06, -77.111
+
+#### Callao
+
+Code: PE070101, Coordinates: -12.004, -77.118
+
+#### Carmen de la Legua Reynoso
+
+Code: PE070103, Coordinates: -12.042, -77.091
+
+#### La Perla
+
+Code: PE070104, Coordinates: -12.071, -77.118
+
+#### La Punta
+
+Code: PE070105, Coordinates: -12.071, -77.162
+
+#### Mi Peru
+
+Code: PE070107, Coordinates: -11.854, -77.12
+
+#### Ventanilla
+
+Code: PE070106, Coordinates: -11.884, -77.123
+

@@ -1,0 +1,866 @@
+[
+  {
+    "id": "PE050102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acocro",
+      "en": "Acocro",
+      "slug": "acocro-pe050102"
+    },
+    "code": {
+      "id": "PE050102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.302",
+      "lon": "-74.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acos Vinchos",
+      "en": "Acos Vinchos",
+      "slug": "acos-vinchos-pe050103"
+    },
+    "code": {
+      "id": "PE050103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.12",
+      "lon": "-74.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050116",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andres Avelino Caceres Dorregaray",
+      "en": "Andres Avelino Caceres Dorregaray",
+      "slug": "andres-avelino-caceres-dorregaray-pe050116"
+    },
+    "code": {
+      "id": "PE050116",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.154",
+      "lon": "-74.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-pe050101"
+    },
+    "code": {
+      "id": "PE050101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.137",
+      "lon": "-74.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carmen Alto",
+      "en": "Carmen Alto",
+      "slug": "carmen-alto-pe050104"
+    },
+    "code": {
+      "id": "PE050104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.205",
+      "lon": "-74.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chiara",
+      "en": "Chiara",
+      "slug": "chiara-pe050105"
+    },
+    "code": {
+      "id": "PE050105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.37",
+      "lon": "-74.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050115",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jesus Nazareno",
+      "en": "Jesus Nazareno",
+      "slug": "jesus-nazareno-pe050115"
+    },
+    "code": {
+      "id": "PE050115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.123",
+      "lon": "-74.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocros",
+      "en": "Ocros",
+      "slug": "ocros-pe050106"
+    },
+    "code": {
+      "id": "PE050106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.38",
+      "lon": "-73.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacaycasa",
+      "en": "Pacaycasa",
+      "slug": "pacaycasa-pe050107"
+    },
+    "code": {
+      "id": "PE050107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.045",
+      "lon": "-74.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quinua",
+      "en": "Quinua",
+      "slug": "quinua-pe050108"
+    },
+    "code": {
+      "id": "PE050108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.059",
+      "lon": "-74.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose de Ticllas",
+      "en": "San Jose de Ticllas",
+      "slug": "san-jose-de-ticllas-pe050109"
+    },
+    "code": {
+      "id": "PE050109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.119",
+      "lon": "-74.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan Bautista",
+      "en": "San Juan Bautista",
+      "slug": "san-juan-bautista-pe050110"
+    },
+    "code": {
+      "id": "PE050110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.203",
+      "lon": "-74.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Pischa",
+      "en": "Santiago de Pischa",
+      "slug": "santiago-de-pischa-pe050111"
+    },
+    "code": {
+      "id": "PE050111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.076",
+      "lon": "-74.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Socos",
+      "en": "Socos",
+      "slug": "socos-pe050112"
+    },
+    "code": {
+      "id": "PE050112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.261",
+      "lon": "-74.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambillo",
+      "en": "Tambillo",
+      "slug": "tambillo-pe050113"
+    },
+    "code": {
+      "id": "PE050113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.196",
+      "lon": "-74.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vinchos",
+      "en": "Vinchos",
+      "slug": "vinchos-pe050114"
+    },
+    "code": {
+      "id": "PE050114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0501",
+      "level": 2,
+      "name": {
+        "local": "Huamanga",
+        "en": "Huamanga",
+        "slug": "huamanga-pe0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0501",
+        "level": 2,
+        "name": {
+          "local": "Huamanga",
+          "en": "Huamanga",
+          "slug": "huamanga-pe0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.302",
+      "lon": "-74.489"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

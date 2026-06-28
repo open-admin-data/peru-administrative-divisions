@@ -1,0 +1,143 @@
+[
+  {
+    "id": "PE1702",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Manu",
+      "en": "Manu",
+      "slug": "manu-pe1702"
+    },
+    "code": {
+      "id": "PE1702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.293",
+      "lon": "-71.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1703",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tahuamanu",
+      "en": "Tahuamanu",
+      "slug": "tahuamanu-pe1703"
+    },
+    "code": {
+      "id": "PE1703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.903",
+      "lon": "-70.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1701",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tambopata",
+      "en": "Tambopata",
+      "slug": "tambopata-pe1701"
+    },
+    "code": {
+      "id": "PE1701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.188",
+      "lon": "-69.598"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

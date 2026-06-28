@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE211002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ananea",
+      "en": "Ananea",
+      "slug": "ananea-pe211002"
+    },
+    "code": {
+      "id": "PE211002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2110",
+      "level": 2,
+      "name": {
+        "local": "San Antonio de Putina",
+        "en": "San Antonio de Putina",
+        "slug": "san-antonio-de-putina-pe2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2110",
+        "level": 2,
+        "name": {
+          "local": "San Antonio de Putina",
+          "en": "San Antonio de Putina",
+          "slug": "san-antonio-de-putina-pe2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.682",
+      "lon": "-69.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pedro Vilca Apaza",
+      "en": "Pedro Vilca Apaza",
+      "slug": "pedro-vilca-apaza-pe211003"
+    },
+    "code": {
+      "id": "PE211003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2110",
+      "level": 2,
+      "name": {
+        "local": "San Antonio de Putina",
+        "en": "San Antonio de Putina",
+        "slug": "san-antonio-de-putina-pe2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2110",
+        "level": 2,
+        "name": {
+          "local": "San Antonio de Putina",
+          "en": "San Antonio de Putina",
+          "slug": "san-antonio-de-putina-pe2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.018",
+      "lon": "-69.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Putina",
+      "en": "Putina",
+      "slug": "putina-pe211001"
+    },
+    "code": {
+      "id": "PE211001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2110",
+      "level": 2,
+      "name": {
+        "local": "San Antonio de Putina",
+        "en": "San Antonio de Putina",
+        "slug": "san-antonio-de-putina-pe2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2110",
+        "level": 2,
+        "name": {
+          "local": "San Antonio de Putina",
+          "en": "San Antonio de Putina",
+          "slug": "san-antonio-de-putina-pe2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.721",
+      "lon": "-69.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quilcapuncu",
+      "en": "Quilcapuncu",
+      "slug": "quilcapuncu-pe211004"
+    },
+    "code": {
+      "id": "PE211004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2110",
+      "level": 2,
+      "name": {
+        "local": "San Antonio de Putina",
+        "en": "San Antonio de Putina",
+        "slug": "san-antonio-de-putina-pe2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2110",
+        "level": 2,
+        "name": {
+          "local": "San Antonio de Putina",
+          "en": "San Antonio de Putina",
+          "slug": "san-antonio-de-putina-pe2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.848",
+      "lon": "-69.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sina",
+      "en": "Sina",
+      "slug": "sina-pe211005"
+    },
+    "code": {
+      "id": "PE211005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2110",
+      "level": 2,
+      "name": {
+        "local": "San Antonio de Putina",
+        "en": "San Antonio de Putina",
+        "slug": "san-antonio-de-putina-pe2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2110",
+        "level": 2,
+        "name": {
+          "local": "San Antonio de Putina",
+          "en": "San Antonio de Putina",
+          "slug": "san-antonio-de-putina-pe2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.491",
+      "lon": "-69.209"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

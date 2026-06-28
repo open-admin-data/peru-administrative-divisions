@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE021402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acas",
+      "en": "Acas",
+      "slug": "acas-pe021402"
+    },
+    "code": {
+      "id": "PE021402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.502",
+      "lon": "-77.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cajamarquilla",
+      "en": "Cajamarquilla",
+      "slug": "cajamarquilla-pe021403"
+    },
+    "code": {
+      "id": "PE021403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.322",
+      "lon": "-77.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carhuapampa",
+      "en": "Carhuapampa",
+      "slug": "carhuapampa-pe021404"
+    },
+    "code": {
+      "id": "PE021404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.498",
+      "lon": "-77.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochas",
+      "en": "Cochas",
+      "slug": "cochas-pe021405"
+    },
+    "code": {
+      "id": "PE021405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.657",
+      "lon": "-77.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Congas",
+      "en": "Congas",
+      "slug": "congas-pe021406"
+    },
+    "code": {
+      "id": "PE021406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.321",
+      "lon": "-77.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llipa",
+      "en": "Llipa",
+      "slug": "llipa-pe021407"
+    },
+    "code": {
+      "id": "PE021407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.385",
+      "lon": "-77.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocros",
+      "en": "Ocros",
+      "slug": "ocros-pe021401"
+    },
+    "code": {
+      "id": "PE021401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.398",
+      "lon": "-77.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Cristobal de Rajan",
+      "en": "San Cristobal de Rajan",
+      "slug": "san-cristobal-de-rajan-pe021408"
+    },
+    "code": {
+      "id": "PE021408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.409",
+      "lon": "-77.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-pe021409"
+    },
+    "code": {
+      "id": "PE021409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.479",
+      "lon": "-77.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Chilcas",
+      "en": "Santiago de Chilcas",
+      "slug": "santiago-de-chilcas-pe021410"
+    },
+    "code": {
+      "id": "PE021410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0214",
+      "level": 2,
+      "name": {
+        "local": "Ocros",
+        "en": "Ocros",
+        "slug": "ocros-pe0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0214",
+        "level": 2,
+        "name": {
+          "local": "Ocros",
+          "en": "Ocros",
+          "slug": "ocros-pe0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.463",
+      "lon": "-77.387"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

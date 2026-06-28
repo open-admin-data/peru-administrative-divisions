@@ -1,0 +1,425 @@
+[
+  {
+    "id": "PE1203",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chanchamayo",
+      "en": "Chanchamayo",
+      "slug": "chanchamayo-pe1203"
+    },
+    "code": {
+      "id": "PE1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.001",
+      "lon": "-75.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1209",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chupaca",
+      "en": "Chupaca",
+      "slug": "chupaca-pe1209"
+    },
+    "code": {
+      "id": "PE1209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.21",
+      "lon": "-75.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1202",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Concepcion",
+      "en": "Concepcion",
+      "slug": "concepcion-pe1202"
+    },
+    "code": {
+      "id": "PE1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.807",
+      "lon": "-75.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1201",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancayo",
+      "en": "Huancayo",
+      "slug": "huancayo-pe1201"
+    },
+    "code": {
+      "id": "PE1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.172",
+      "lon": "-75.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1204",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jauja",
+      "en": "Jauja",
+      "slug": "jauja-pe1204"
+    },
+    "code": {
+      "id": "PE1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.659",
+      "lon": "-75.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1205",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe1205"
+    },
+    "code": {
+      "id": "PE1205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.058",
+      "lon": "-75.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1206",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Satipo",
+      "en": "Satipo",
+      "slug": "satipo-pe1206"
+    },
+    "code": {
+      "id": "PE1206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.56",
+      "lon": "-74.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1207",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tarma",
+      "en": "Tarma",
+      "slug": "tarma-pe1207"
+    },
+    "code": {
+      "id": "PE1207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.252",
+      "lon": "-75.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1208",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yauli",
+      "en": "Yauli",
+      "slug": "yauli-pe1208"
+    },
+    "code": {
+      "id": "PE1208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.505",
+      "lon": "-76.122"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

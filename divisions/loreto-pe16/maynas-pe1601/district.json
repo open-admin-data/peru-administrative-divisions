@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE160102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Nanay",
+      "en": "Alto Nanay",
+      "slug": "alto-nanay-pe160102"
+    },
+    "code": {
+      "id": "PE160102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.268",
+      "lon": "-74.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belen",
+      "en": "Belen",
+      "slug": "belen-pe160112"
+    },
+    "code": {
+      "id": "PE160112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.852",
+      "lon": "-73.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fernando Lores",
+      "en": "Fernando Lores",
+      "slug": "fernando-lores-pe160103"
+    },
+    "code": {
+      "id": "PE160103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.259",
+      "lon": "-73.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Indiana",
+      "en": "Indiana",
+      "slug": "indiana-pe160104"
+    },
+    "code": {
+      "id": "PE160104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.888",
+      "lon": "-72.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iquitos",
+      "en": "Iquitos",
+      "slug": "iquitos-pe160101"
+    },
+    "code": {
+      "id": "PE160101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.786",
+      "lon": "-73.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Las Amazonas",
+      "en": "Las Amazonas",
+      "slug": "las-amazonas-pe160105"
+    },
+    "code": {
+      "id": "PE160105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.604",
+      "lon": "-72.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mazan",
+      "en": "Mazan",
+      "slug": "mazan-pe160106"
+    },
+    "code": {
+      "id": "PE160106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.96",
+      "lon": "-73.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Napo",
+      "en": "Napo",
+      "slug": "napo-pe160107"
+    },
+    "code": {
+      "id": "PE160107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.05",
+      "lon": "-74.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Punchana",
+      "en": "Punchana",
+      "slug": "punchana-pe160108"
+    },
+    "code": {
+      "id": "PE160108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.511",
+      "lon": "-73.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan Bautista",
+      "en": "San Juan Bautista",
+      "slug": "san-juan-bautista-pe160113"
+    },
+    "code": {
+      "id": "PE160113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.09",
+      "lon": "-73.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Torres Causana",
+      "en": "Torres Causana",
+      "slug": "torres-causana-pe160110"
+    },
+    "code": {
+      "id": "PE160110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1601",
+      "level": 2,
+      "name": {
+        "local": "Maynas",
+        "en": "Maynas",
+        "slug": "maynas-pe1601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1601",
+        "level": 2,
+        "name": {
+          "local": "Maynas",
+          "en": "Maynas",
+          "slug": "maynas-pe1601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.309",
+      "lon": "-74.934"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

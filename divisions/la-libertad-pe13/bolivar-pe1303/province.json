@@ -1,0 +1,47 @@
+{
+  "id": "PE1303",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Bolivar",
+    "en": "Bolivar",
+    "slug": "bolivar-pe1303"
+  },
+  "code": {
+    "id": "PE1303",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.308",
+    "lon": "-77.733"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PE220902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alberto Leveau",
+      "en": "Alberto Leveau",
+      "slug": "alberto-leveau-pe220902"
+    },
+    "code": {
+      "id": "PE220902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.692",
+      "lon": "-76.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cacatachi",
+      "en": "Cacatachi",
+      "slug": "cacatachi-pe220903"
+    },
+    "code": {
+      "id": "PE220903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.46",
+      "lon": "-76.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chazuta",
+      "en": "Chazuta",
+      "slug": "chazuta-pe220904"
+    },
+    "code": {
+      "id": "PE220904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.637",
+      "lon": "-75.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chipurana",
+      "en": "Chipurana",
+      "slug": "chipurana-pe220905"
+    },
+    "code": {
+      "id": "PE220905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.449",
+      "lon": "-75.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Porvenir",
+      "en": "El Porvenir",
+      "slug": "el-porvenir-pe220906"
+    },
+    "code": {
+      "id": "PE220906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.257",
+      "lon": "-75.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huimbayoc",
+      "en": "Huimbayoc",
+      "slug": "huimbayoc-pe220907"
+    },
+    "code": {
+      "id": "PE220907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.599",
+      "lon": "-75.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220908",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juan Guerra",
+      "en": "Juan Guerra",
+      "slug": "juan-guerra-pe220908"
+    },
+    "code": {
+      "id": "PE220908",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.619",
+      "lon": "-76.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220909",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Banda de Shilcayo",
+      "en": "La Banda de Shilcayo",
+      "slug": "la-banda-de-shilcayo-pe220909"
+    },
+    "code": {
+      "id": "PE220909",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.468",
+      "lon": "-76.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220910",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morales",
+      "en": "Morales",
+      "slug": "morales-pe220910"
+    },
+    "code": {
+      "id": "PE220910",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.499",
+      "lon": "-76.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220911",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Papaplaya",
+      "en": "Papaplaya",
+      "slug": "papaplaya-pe220911"
+    },
+    "code": {
+      "id": "PE220911",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.265",
+      "lon": "-75.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220912",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-pe220912"
+    },
+    "code": {
+      "id": "PE220912",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.397",
+      "lon": "-76.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220913",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sauce",
+      "en": "Sauce",
+      "slug": "sauce-pe220913"
+    },
+    "code": {
+      "id": "PE220913",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.709",
+      "lon": "-76.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220914",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shapaja",
+      "en": "Shapaja",
+      "slug": "shapaja-pe220914"
+    },
+    "code": {
+      "id": "PE220914",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.579",
+      "lon": "-76.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarapoto",
+      "en": "Tarapoto",
+      "slug": "tarapoto-pe220901"
+    },
+    "code": {
+      "id": "PE220901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2209",
+      "level": 2,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2209",
+        "level": 2,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.491",
+      "lon": "-76.368"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

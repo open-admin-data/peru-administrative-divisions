@@ -1,0 +1,613 @@
+[
+  {
+    "id": "PE0802",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Acomayo",
+      "en": "Acomayo",
+      "slug": "acomayo-pe0802"
+    },
+    "code": {
+      "id": "PE0802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.925",
+      "lon": "-71.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0803",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Anta",
+      "en": "Anta",
+      "slug": "anta-pe0803"
+    },
+    "code": {
+      "id": "PE0803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.499",
+      "lon": "-72.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0804",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Calca",
+      "en": "Calca",
+      "slug": "calca-pe0804"
+    },
+    "code": {
+      "id": "PE0804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.041",
+      "lon": "-72.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0805",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Canas",
+      "en": "Canas",
+      "slug": "canas-pe0805"
+    },
+    "code": {
+      "id": "PE0805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.371",
+      "lon": "-71.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0806",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Canchis",
+      "en": "Canchis",
+      "slug": "canchis-pe0806"
+    },
+    "code": {
+      "id": "PE0806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.099",
+      "lon": "-71.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0807",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chumbivilcas",
+      "en": "Chumbivilcas",
+      "slug": "chumbivilcas-pe0807"
+    },
+    "code": {
+      "id": "PE0807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.412",
+      "lon": "-71.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0801",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe0801"
+    },
+    "code": {
+      "id": "PE0801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.539",
+      "lon": "-71.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0808",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Espinar",
+      "en": "Espinar",
+      "slug": "espinar-pe0808"
+    },
+    "code": {
+      "id": "PE0808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.994",
+      "lon": "-71.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0809",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Convencion",
+      "en": "La Convencion",
+      "slug": "la-convencion-pe0809"
+    },
+    "code": {
+      "id": "PE0809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.336",
+      "lon": "-72.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0810",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paruro",
+      "en": "Paruro",
+      "slug": "paruro-pe0810"
+    },
+    "code": {
+      "id": "PE0810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.936",
+      "lon": "-71.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0811",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paucartambo",
+      "en": "Paucartambo",
+      "slug": "paucartambo-pe0811"
+    },
+    "code": {
+      "id": "PE0811",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.17",
+      "lon": "-71.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0812",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Quispicanchi",
+      "en": "Quispicanchi",
+      "slug": "quispicanchi-pe0812"
+    },
+    "code": {
+      "id": "PE0812",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.517",
+      "lon": "-70.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0813",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Urubamba",
+      "en": "Urubamba",
+      "slug": "urubamba-pe0813"
+    },
+    "code": {
+      "id": "PE0813",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.268",
+      "lon": "-72.3"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

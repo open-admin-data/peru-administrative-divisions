@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "PE060402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anguia",
+      "en": "Anguia",
+      "slug": "anguia-pe060402"
+    },
+    "code": {
+      "id": "PE060402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.336",
+      "lon": "-78.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chadin",
+      "en": "Chadin",
+      "slug": "chadin-pe060403"
+    },
+    "code": {
+      "id": "PE060403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.434",
+      "lon": "-78.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060419",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chalamarca",
+      "en": "Chalamarca",
+      "slug": "chalamarca-pe060419"
+    },
+    "code": {
+      "id": "PE060419",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.523",
+      "lon": "-78.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chiguirip",
+      "en": "Chiguirip",
+      "slug": "chiguirip-pe060404"
+    },
+    "code": {
+      "id": "PE060404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.425",
+      "lon": "-78.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chimban",
+      "en": "Chimban",
+      "slug": "chimban-pe060405"
+    },
+    "code": {
+      "id": "PE060405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.297",
+      "lon": "-78.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Choropampa",
+      "en": "Choropampa",
+      "slug": "choropampa-pe060406"
+    },
+    "code": {
+      "id": "PE060406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.372",
+      "lon": "-78.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chota",
+      "en": "Chota",
+      "slug": "chota-pe060401"
+    },
+    "code": {
+      "id": "PE060401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.57",
+      "lon": "-78.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochabamba",
+      "en": "Cochabamba",
+      "slug": "cochabamba-pe060407"
+    },
+    "code": {
+      "id": "PE060407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.495",
+      "lon": "-78.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Conchan",
+      "en": "Conchan",
+      "slug": "conchan-pe060408"
+    },
+    "code": {
+      "id": "PE060408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.485",
+      "lon": "-78.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huambos",
+      "en": "Huambos",
+      "slug": "huambos-pe060409"
+    },
+    "code": {
+      "id": "PE060409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.431",
+      "lon": "-78.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lajas",
+      "en": "Lajas",
+      "slug": "lajas-pe060410"
+    },
+    "code": {
+      "id": "PE060410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.567",
+      "lon": "-78.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060411",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llama",
+      "en": "Llama",
+      "slug": "llama-pe060411"
+    },
+    "code": {
+      "id": "PE060411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.538",
+      "lon": "-79.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060412",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miracosta",
+      "en": "Miracosta",
+      "slug": "miracosta-pe060412"
+    },
+    "code": {
+      "id": "PE060412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.408",
+      "lon": "-79.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060413",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paccha",
+      "en": "Paccha",
+      "slug": "paccha-pe060413"
+    },
+    "code": {
+      "id": "PE060413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.535",
+      "lon": "-78.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060414",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pion",
+      "en": "Pion",
+      "slug": "pion-pe060414"
+    },
+    "code": {
+      "id": "PE060414",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.172",
+      "lon": "-78.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060415",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Querocoto",
+      "en": "Querocoto",
+      "slug": "querocoto-pe060415"
+    },
+    "code": {
+      "id": "PE060415",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.357",
+      "lon": "-79.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060416",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Licupis",
+      "en": "San Juan de Licupis",
+      "slug": "san-juan-de-licupis-pe060416"
+    },
+    "code": {
+      "id": "PE060416",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.477",
+      "lon": "-79.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060417",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tacabamba",
+      "en": "Tacabamba",
+      "slug": "tacabamba-pe060417"
+    },
+    "code": {
+      "id": "PE060417",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.394",
+      "lon": "-78.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060418",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tocmoche",
+      "en": "Tocmoche",
+      "slug": "tocmoche-pe060418"
+    },
+    "code": {
+      "id": "PE060418",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0604",
+      "level": 2,
+      "name": {
+        "local": "Chota",
+        "en": "Chota",
+        "slug": "chota-pe0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0604",
+        "level": 2,
+        "name": {
+          "local": "Chota",
+          "en": "Chota",
+          "slug": "chota-pe0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.47",
+      "lon": "-79.361"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

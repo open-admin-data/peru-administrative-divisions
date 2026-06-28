@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE130902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chugay",
+      "en": "Chugay",
+      "slug": "chugay-pe130902"
+    },
+    "code": {
+      "id": "PE130902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.811",
+      "lon": "-77.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochorco",
+      "en": "Cochorco",
+      "slug": "cochorco-pe130903"
+    },
+    "code": {
+      "id": "PE130903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.818",
+      "lon": "-77.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curgos",
+      "en": "Curgos",
+      "slug": "curgos-pe130904"
+    },
+    "code": {
+      "id": "PE130904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.847",
+      "lon": "-77.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamachuco",
+      "en": "Huamachuco",
+      "slug": "huamachuco-pe130901"
+    },
+    "code": {
+      "id": "PE130901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.826",
+      "lon": "-78.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcabal",
+      "en": "Marcabal",
+      "slug": "marcabal-pe130905"
+    },
+    "code": {
+      "id": "PE130905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.672",
+      "lon": "-77.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sanagoran",
+      "en": "Sanagoran",
+      "slug": "sanagoran-pe130906"
+    },
+    "code": {
+      "id": "PE130906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.797",
+      "lon": "-78.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarin",
+      "en": "Sarin",
+      "slug": "sarin-pe130907"
+    },
+    "code": {
+      "id": "PE130907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.919",
+      "lon": "-77.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130908",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sartimbamba",
+      "en": "Sartimbamba",
+      "slug": "sartimbamba-pe130908"
+    },
+    "code": {
+      "id": "PE130908",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1309",
+      "level": 2,
+      "name": {
+        "local": "Sanchez Carrion",
+        "en": "Sanchez Carrion",
+        "slug": "sanchez-carrion-pe1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1309",
+        "level": 2,
+        "name": {
+          "local": "Sanchez Carrion",
+          "en": "Sanchez Carrion",
+          "slug": "sanchez-carrion-pe1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.623",
+      "lon": "-77.771"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

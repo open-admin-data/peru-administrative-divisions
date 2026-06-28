@@ -1,0 +1,34 @@
+{
+  "id": "PE13",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Libertad",
+    "en": "La Libertad",
+    "slug": "la-libertad-pe13"
+  },
+  "code": {
+    "id": "PE13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 12,
+    "district": 83
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.956",
+    "lon": "-78.329"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/la-libertad-pe13/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

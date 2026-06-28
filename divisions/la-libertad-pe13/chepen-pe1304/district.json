@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE130401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chepen",
+      "en": "Chepen",
+      "slug": "chepen-pe130401"
+    },
+    "code": {
+      "id": "PE130401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1304",
+      "level": 2,
+      "name": {
+        "local": "Chepen",
+        "en": "Chepen",
+        "slug": "chepen-pe1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1304",
+        "level": 2,
+        "name": {
+          "local": "Chepen",
+          "en": "Chepen",
+          "slug": "chepen-pe1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.232",
+      "lon": "-79.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacanga",
+      "en": "Pacanga",
+      "slug": "pacanga-pe130402"
+    },
+    "code": {
+      "id": "PE130402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1304",
+      "level": 2,
+      "name": {
+        "local": "Chepen",
+        "en": "Chepen",
+        "slug": "chepen-pe1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1304",
+        "level": 2,
+        "name": {
+          "local": "Chepen",
+          "en": "Chepen",
+          "slug": "chepen-pe1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.081",
+      "lon": "-79.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-pe130403"
+    },
+    "code": {
+      "id": "PE130403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1304",
+      "level": 2,
+      "name": {
+        "local": "Chepen",
+        "en": "Chepen",
+        "slug": "chepen-pe1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1304",
+        "level": 2,
+        "name": {
+          "local": "Chepen",
+          "en": "Chepen",
+          "slug": "chepen-pe1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.181",
+      "lon": "-79.605"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "id": "PE2002",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ayabaca",
+      "en": "Ayabaca",
+      "slug": "ayabaca-pe2002"
+    },
+    "code": {
+      "id": "PE2002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.698",
+      "lon": "-79.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2003",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancabamba",
+      "en": "Huancabamba",
+      "slug": "huancabamba-pe2003"
+    },
+    "code": {
+      "id": "PE2003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.401",
+      "lon": "-79.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2004",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Morropon",
+      "en": "Morropon",
+      "slug": "morropon-pe2004"
+    },
+    "code": {
+      "id": "PE2004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.271",
+      "lon": "-80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2005",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paita",
+      "en": "Paita",
+      "slug": "paita-pe2005"
+    },
+    "code": {
+      "id": "PE2005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.08",
+      "lon": "-80.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2001",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe2001"
+    },
+    "code": {
+      "id": "PE2001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.19",
+      "lon": "-80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2008",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sechura",
+      "en": "Sechura",
+      "slug": "sechura-pe2008"
+    },
+    "code": {
+      "id": "PE2008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.861",
+      "lon": "-80.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2006",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sullana",
+      "en": "Sullana",
+      "slug": "sullana-pe2006"
+    },
+    "code": {
+      "id": "PE2006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.688",
+      "lon": "-80.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2007",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Talara",
+      "en": "Talara",
+      "slug": "talara-pe2007"
+    },
+    "code": {
+      "id": "PE2007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.452",
+      "lon": "-81.066"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

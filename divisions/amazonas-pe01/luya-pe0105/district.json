@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "PE010502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Camporredondo",
+      "en": "Camporredondo",
+      "slug": "camporredondo-pe010502"
+    },
+    "code": {
+      "id": "PE010502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.178",
+      "lon": "-78.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cocabamba",
+      "en": "Cocabamba",
+      "slug": "cocabamba-pe010503"
+    },
+    "code": {
+      "id": "PE010503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.632",
+      "lon": "-78.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colcamar",
+      "en": "Colcamar",
+      "slug": "colcamar-pe010504"
+    },
+    "code": {
+      "id": "PE010504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.319",
+      "lon": "-77.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Conila",
+      "en": "Conila",
+      "slug": "conila-pe010505"
+    },
+    "code": {
+      "id": "PE010505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.117",
+      "lon": "-78.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inguilpata",
+      "en": "Inguilpata",
+      "slug": "inguilpata-pe010506"
+    },
+    "code": {
+      "id": "PE010506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.255",
+      "lon": "-78.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lamud",
+      "en": "Lamud",
+      "slug": "lamud-pe010501"
+    },
+    "code": {
+      "id": "PE010501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.111",
+      "lon": "-77.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Longuita",
+      "en": "Longuita",
+      "slug": "longuita-pe010507"
+    },
+    "code": {
+      "id": "PE010507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.403",
+      "lon": "-78.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lonya Chico",
+      "en": "Lonya Chico",
+      "slug": "lonya-chico-pe010508"
+    },
+    "code": {
+      "id": "PE010508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.207",
+      "lon": "-78.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luya",
+      "en": "Luya",
+      "slug": "luya-pe010509"
+    },
+    "code": {
+      "id": "PE010509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.166",
+      "lon": "-78.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luya Viejo",
+      "en": "Luya Viejo",
+      "slug": "luya-viejo-pe010510"
+    },
+    "code": {
+      "id": "PE010510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.111",
+      "lon": "-78.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maria",
+      "en": "Maria",
+      "slug": "maria-pe010511"
+    },
+    "code": {
+      "id": "PE010511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.497",
+      "lon": "-77.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010512",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocalli",
+      "en": "Ocalli",
+      "slug": "ocalli-pe010512"
+    },
+    "code": {
+      "id": "PE010512",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.204",
+      "lon": "-78.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010513",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocumal",
+      "en": "Ocumal",
+      "slug": "ocumal-pe010513"
+    },
+    "code": {
+      "id": "PE010513",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.354",
+      "lon": "-78.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010514",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pisuquia",
+      "en": "Pisuquia",
+      "slug": "pisuquia-pe010514"
+    },
+    "code": {
+      "id": "PE010514",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.47",
+      "lon": "-78.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010515",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Providencia",
+      "en": "Providencia",
+      "slug": "providencia-pe010515"
+    },
+    "code": {
+      "id": "PE010515",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.316",
+      "lon": "-78.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010516",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Cristobal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-pe010516"
+    },
+    "code": {
+      "id": "PE010516",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.078",
+      "lon": "-77.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010517",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco del Yeso",
+      "en": "San Francisco del Yeso",
+      "slug": "san-francisco-del-yeso-pe010517"
+    },
+    "code": {
+      "id": "PE010517",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.65",
+      "lon": "-77.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010518",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jeronimo",
+      "en": "San Jeronimo",
+      "slug": "san-jeronimo-pe010518"
+    },
+    "code": {
+      "id": "PE010518",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.003",
+      "lon": "-78.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010519",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Lopecancha",
+      "en": "San Juan de Lopecancha",
+      "slug": "san-juan-de-lopecancha-pe010519"
+    },
+    "code": {
+      "id": "PE010519",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.48",
+      "lon": "-77.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010520",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Catalina",
+      "en": "Santa Catalina",
+      "slug": "santa-catalina-pe010520"
+    },
+    "code": {
+      "id": "PE010520",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.073",
+      "lon": "-78.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010521",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Tomas",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-pe010521"
+    },
+    "code": {
+      "id": "PE010521",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.575",
+      "lon": "-77.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010522",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tingo",
+      "en": "Tingo",
+      "slug": "tingo-pe010522"
+    },
+    "code": {
+      "id": "PE010522",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.39",
+      "lon": "-77.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010523",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trita",
+      "en": "Trita",
+      "slug": "trita-pe010523"
+    },
+    "code": {
+      "id": "PE010523",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0105",
+      "level": 2,
+      "name": {
+        "local": "Luya",
+        "en": "Luya",
+        "slug": "luya-pe0105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0105",
+        "level": 2,
+        "name": {
+          "local": "Luya",
+          "en": "Luya",
+          "slug": "luya-pe0105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.156",
+      "lon": "-77.981"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

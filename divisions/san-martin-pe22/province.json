@@ -1,0 +1,472 @@
+[
+  {
+    "id": "PE2202",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bellavista",
+      "en": "Bellavista",
+      "slug": "bellavista-pe2202"
+    },
+    "code": {
+      "id": "PE2202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.552",
+      "lon": "-76.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2203",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "El Dorado",
+      "en": "El Dorado",
+      "slug": "el-dorado-pe2203"
+    },
+    "code": {
+      "id": "PE2203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.538",
+      "lon": "-76.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2204",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huallaga",
+      "en": "Huallaga",
+      "slug": "huallaga-pe2204"
+    },
+    "code": {
+      "id": "PE2204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.751",
+      "lon": "-76.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2205",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lamas",
+      "en": "Lamas",
+      "slug": "lamas-pe2205"
+    },
+    "code": {
+      "id": "PE2205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.324",
+      "lon": "-76.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2206",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Caceres",
+      "en": "Mariscal Caceres",
+      "slug": "mariscal-caceres-pe2206"
+    },
+    "code": {
+      "id": "PE2206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.224",
+      "lon": "-77.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2201",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Moyobamba",
+      "en": "Moyobamba",
+      "slug": "moyobamba-pe2201"
+    },
+    "code": {
+      "id": "PE2201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.91",
+      "lon": "-76.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2207",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Picota",
+      "en": "Picota",
+      "slug": "picota-pe2207"
+    },
+    "code": {
+      "id": "PE2207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.941",
+      "lon": "-76.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2208",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Rioja",
+      "en": "Rioja",
+      "slug": "rioja-pe2208"
+    },
+    "code": {
+      "id": "PE2208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.821",
+      "lon": "-77.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2209",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe2209"
+    },
+    "code": {
+      "id": "PE2209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.437",
+      "lon": "-75.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2210",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tocache",
+      "en": "Tocache",
+      "slug": "tocache-pe2210"
+    },
+    "code": {
+      "id": "PE2210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.241",
+      "lon": "-76.568"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

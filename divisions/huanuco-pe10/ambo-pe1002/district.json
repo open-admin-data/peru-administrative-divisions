@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE100201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ambo",
+      "en": "Ambo",
+      "slug": "ambo-pe100201"
+    },
+    "code": {
+      "id": "PE100201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.153",
+      "lon": "-76.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cayna",
+      "en": "Cayna",
+      "slug": "cayna-pe100202"
+    },
+    "code": {
+      "id": "PE100202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.211",
+      "lon": "-76.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colpas",
+      "en": "Colpas",
+      "slug": "colpas-pe100203"
+    },
+    "code": {
+      "id": "PE100203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.235",
+      "lon": "-76.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Conchamarca",
+      "en": "Conchamarca",
+      "slug": "conchamarca-pe100204"
+    },
+    "code": {
+      "id": "PE100204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.051",
+      "lon": "-76.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacar",
+      "en": "Huacar",
+      "slug": "huacar-pe100205"
+    },
+    "code": {
+      "id": "PE100205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.204",
+      "lon": "-76.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-pe100206"
+    },
+    "code": {
+      "id": "PE100206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.334",
+      "lon": "-76.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-pe100207"
+    },
+    "code": {
+      "id": "PE100207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.338",
+      "lon": "-76.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomay Kichwa",
+      "en": "Tomay Kichwa",
+      "slug": "tomay-kichwa-pe100208"
+    },
+    "code": {
+      "id": "PE100208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1002",
+      "level": 2,
+      "name": {
+        "local": "Ambo",
+        "en": "Ambo",
+        "slug": "ambo-pe1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1002",
+        "level": 2,
+        "name": {
+          "local": "Ambo",
+          "en": "Ambo",
+          "slug": "ambo-pe1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.063",
+      "lon": "-76.191"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

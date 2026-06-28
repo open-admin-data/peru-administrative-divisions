@@ -1,0 +1,485 @@
+# Arequipa — Peru Administrative Divisions
+
+> 8 provinces, 109 districts
+> Code: PE04
+> Coordinates: -15.959, -72.444
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Arequipa
+
+Code: PE0401, Coordinates: -16.361, -71.565
+Districts: 29
+
+#### Alto Selva Alegre
+
+Code: PE040102, Coordinates: -16.338, -71.498
+
+#### Arequipa
+
+Code: PE040101, Coordinates: -16.404, -71.534
+
+#### Cayma
+
+Code: PE040103, Coordinates: -16.279, -71.46
+
+#### Cerro Colorado
+
+Code: PE040104, Coordinates: -16.298, -71.574
+
+#### Characato
+
+Code: PE040105, Coordinates: -16.449, -71.359
+
+#### Chiguata
+
+Code: PE040106, Coordinates: -16.37, -71.358
+
+#### Jacobo Hunter
+
+Code: PE040107, Coordinates: -16.459, -71.569
+
+#### Jose Luis Bustamante y Rivero
+
+Code: PE040129, Coordinates: -16.433, -71.528
+
+#### La Joya
+
+Code: PE040108, Coordinates: -16.589, -71.806
+
+#### Mariano Melgar
+
+Code: PE040109, Coordinates: -16.366, -71.453
+
+#### Miraflores
+
+Code: PE040110, Coordinates: -16.35, -71.462
+
+#### Mollebaya
+
+Code: PE040111, Coordinates: -16.506, -71.474
+
+#### Paucarpata
+
+Code: PE040112, Coordinates: -16.421, -71.475
+
+#### Pocsi
+
+Code: PE040113, Coordinates: -16.493, -71.342
+
+#### Polobaya
+
+Code: PE040114, Coordinates: -16.624, -71.355
+
+#### Quequeña (Quequena)
+
+Code: PE040115, Coordinates: -16.544, -71.448
+
+#### Sabandia
+
+Code: PE040116, Coordinates: -16.452, -71.46
+
+#### Sachaca
+
+Code: PE040117, Coordinates: -16.426, -71.576
+
+#### San Juan de Siguas
+
+Code: PE040118, Coordinates: -16.412, -72.166
+
+#### San Juan de Tarucani
+
+Code: PE040119, Coordinates: -16.21, -71.094
+
+#### Santa Isabel de Siguas
+
+Code: PE040120, Coordinates: -16.267, -72.069
+
+#### Santa Rita de Siguas
+
+Code: PE040121, Coordinates: -16.508, -72.135
+
+#### Socabaya
+
+Code: PE040122, Coordinates: -16.471, -71.538
+
+#### Tiabaya
+
+Code: PE040123, Coordinates: -16.464, -71.605
+
+#### Uchumayo
+
+Code: PE040124, Coordinates: -16.462, -71.694
+
+#### Vitor
+
+Code: PE040125, Coordinates: -16.471, -71.963
+
+#### Yanahuara
+
+Code: PE040126, Coordinates: -16.388, -71.542
+
+#### Yarabamba
+
+Code: PE040127, Coordinates: -16.63, -71.547
+
+#### Yura
+
+Code: PE040128, Coordinates: -16.16, -71.614
+
+### Camana
+
+Code: PE0402, Coordinates: -16.401, -72.946
+Districts: 8
+
+#### Camana
+
+Code: PE040201, Coordinates: -16.632, -72.713
+
+#### Jose Maria Quimper
+
+Code: PE040202, Coordinates: -16.595, -72.734
+
+#### Mariano Nicolas Valcarcel
+
+Code: PE040203, Coordinates: -16.056, -73.117
+
+#### Mariscal Caceres
+
+Code: PE040204, Coordinates: -16.476, -72.865
+
+#### Nicolas de Pierola
+
+Code: PE040205, Coordinates: -16.474, -72.624
+
+#### Ocoña (Ocona)
+
+Code: PE040206, Coordinates: -16.266, -73.002
+
+#### Quilca
+
+Code: PE040207, Coordinates: -16.693, -72.341
+
+#### Samuel Pastor
+
+Code: PE040208, Coordinates: -16.598, -72.667
+
+### Caraveli
+
+Code: PE0403, Coordinates: -15.752, -73.858
+Districts: 13
+
+#### Acari
+
+Code: PE040302, Coordinates: -15.39, -74.558
+
+#### Atico
+
+Code: PE040303, Coordinates: -16.07, -73.555
+
+#### Atiquipa
+
+Code: PE040304, Coordinates: -15.665, -74.276
+
+#### Bella Union
+
+Code: PE040305, Coordinates: -15.377, -74.764
+
+#### Cahuacho
+
+Code: PE040306, Coordinates: -15.553, -73.428
+
+#### Caraveli
+
+Code: PE040301, Coordinates: -15.864, -73.327
+
+#### Chala
+
+Code: PE040307, Coordinates: -15.776, -74.191
+
+#### Chaparra
+
+Code: PE040308, Coordinates: -15.831, -73.961
+
+#### Huanuhuanu
+
+Code: PE040309, Coordinates: -15.548, -74.151
+
+#### Jaqui
+
+Code: PE040310, Coordinates: -15.445, -74.393
+
+#### Lomas
+
+Code: PE040311, Coordinates: -15.362, -74.951
+
+#### Quicacha
+
+Code: PE040312, Coordinates: -15.561, -73.745
+
+#### Yauca
+
+Code: PE040313, Coordinates: -15.636, -74.442
+
+### Castilla
+
+Code: PE0404, Coordinates: -15.634, -72.421
+Districts: 14
+
+#### Andagua
+
+Code: PE040402, Coordinates: -15.493, -72.413
+
+#### Aplao
+
+Code: PE040401, Coordinates: -16.017, -72.531
+
+#### Ayo
+
+Code: PE040403, Coordinates: -15.634, -72.293
+
+#### Chachas
+
+Code: PE040404, Coordinates: -15.19, -72.14
+
+#### Chilcaymarca
+
+Code: PE040405, Coordinates: -15.345, -72.378
+
+#### Choco
+
+Code: PE040406, Coordinates: -15.424, -72.081
+
+#### Huancarqui
+
+Code: PE040407, Coordinates: -16.013, -72.366
+
+#### Machaguay
+
+Code: PE040408, Coordinates: -15.619, -72.461
+
+#### Orcopampa
+
+Code: PE040409, Coordinates: -15.136, -72.285
+
+#### Pampacolca
+
+Code: PE040410, Coordinates: -15.677, -72.623
+
+#### Tipan
+
+Code: PE040411, Coordinates: -15.745, -72.497
+
+#### Uñon (Unon)
+
+Code: PE040412, Coordinates: -15.742, -72.362
+
+#### Uraca
+
+Code: PE040413, Coordinates: -16.26, -72.512
+
+#### Viraco
+
+Code: PE040414, Coordinates: -15.62, -72.573
+
+### Caylloma
+
+Code: PE0405, Coordinates: -15.701, -71.568
+Districts: 20
+
+#### Achoma
+
+Code: PE040502, Coordinates: -15.814, -71.727
+
+#### Cabanaconde
+
+Code: PE040503, Coordinates: -15.689, -71.953
+
+#### Callalli
+
+Code: PE040504, Coordinates: -15.49, -71.232
+
+#### Caylloma
+
+Code: PE040505, Coordinates: -15.103, -71.807
+
+#### Chivay
+
+Code: PE040501, Coordinates: -15.642, -71.573
+
+#### Coporaque
+
+Code: PE040506, Coordinates: -15.589, -71.631
+
+#### Huambo
+
+Code: PE040507, Coordinates: -15.784, -72.149
+
+#### Huanca
+
+Code: PE040508, Coordinates: -16.022, -71.819
+
+#### Ichupampa
+
+Code: PE040509, Coordinates: -15.586, -71.701
+
+#### Lari
+
+Code: PE040510, Coordinates: -15.499, -71.75
+
+#### Lluta
+
+Code: PE040511, Coordinates: -15.966, -72.052
+
+#### Maca
+
+Code: PE040512, Coordinates: -15.738, -71.799
+
+#### Madrigal
+
+Code: PE040513, Coordinates: -15.54, -71.86
+
+#### Majes
+
+Code: PE040520, Coordinates: -16.324, -72.288
+
+#### San Antonio de Chuca
+
+Code: PE040514, Coordinates: -15.802, -71.096
+
+#### Sibayo
+
+Code: PE040515, Coordinates: -15.35, -71.578
+
+#### Tapay
+
+Code: PE040516, Coordinates: -15.424, -71.928
+
+#### Tisco
+
+Code: PE040517, Coordinates: -15.208, -71.363
+
+#### Tuti
+
+Code: PE040518, Coordinates: -15.481, -71.597
+
+#### Yanque
+
+Code: PE040519, Coordinates: -15.802, -71.472
+
+### Condesuyos
+
+Code: PE0406, Coordinates: -15.547, -72.867
+Districts: 8
+
+#### Andaray
+
+Code: PE040602, Coordinates: -15.788, -72.816
+
+#### Cayarani
+
+Code: PE040603, Coordinates: -15.026, -72.361
+
+#### Chichas
+
+Code: PE040604, Coordinates: -15.522, -72.968
+
+#### Chuquibamba
+
+Code: PE040601, Coordinates: -16.037, -72.8
+
+#### Iray
+
+Code: PE040605, Coordinates: -15.915, -72.594
+
+#### Rio Grande
+
+Code: PE040606, Coordinates: -15.842, -73.178
+
+#### Salamanca
+
+Code: PE040607, Coordinates: -15.412, -72.72
+
+#### Yanaquihua
+
+Code: PE040608, Coordinates: -15.692, -73.017
+
+### Islay
+
+Code: PE0407, Coordinates: -16.98, -71.756
+Districts: 6
+
+#### Cocachacra
+
+Code: PE040702, Coordinates: -16.902, -71.56
+
+#### Dean Valdivia
+
+Code: PE040703, Coordinates: -17.101, -71.832
+
+#### Islay
+
+Code: PE040704, Coordinates: -16.895, -72.103
+
+#### Mejia
+
+Code: PE040705, Coordinates: -17.042, -71.891
+
+#### Mollendo
+
+Code: PE040701, Coordinates: -16.871, -71.939
+
+#### Punta de Bombon
+
+Code: PE040706, Coordinates: -17.171, -71.603
+
+### La Union
+
+Code: PE0408, Coordinates: -15.108, -72.753
+Districts: 11
+
+#### Alca
+
+Code: PE040802, Coordinates: -15.16, -72.728
+
+#### Charcana
+
+Code: PE040803, Coordinates: -15.203, -73.05
+
+#### Cotahuasi
+
+Code: PE040801, Coordinates: -15.293, -72.849
+
+#### Huaynacotas
+
+Code: PE040804, Coordinates: -14.924, -72.778
+
+#### Pampamarca
+
+Code: PE040805, Coordinates: -14.995, -72.921
+
+#### Puyca
+
+Code: PE040806, Coordinates: -14.942, -72.535
+
+#### Quechualla
+
+Code: PE040807, Coordinates: -15.289, -73.088
+
+#### Sayla
+
+Code: PE040808, Coordinates: -15.333, -73.239
+
+#### Tauria
+
+Code: PE040809, Coordinates: -15.411, -73.177
+
+#### Tomepampa
+
+Code: PE040810, Coordinates: -15.202, -72.8
+
+#### Toro
+
+Code: PE040811, Coordinates: -15.397, -73.019
+

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE211302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anapia",
+      "en": "Anapia",
+      "slug": "anapia-pe211302"
+    },
+    "code": {
+      "id": "PE211302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.299",
+      "lon": "-68.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Copani",
+      "en": "Copani",
+      "slug": "copani-pe211303"
+    },
+    "code": {
+      "id": "PE211303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.38",
+      "lon": "-69.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cuturapi",
+      "en": "Cuturapi",
+      "slug": "cuturapi-pe211304"
+    },
+    "code": {
+      "id": "PE211304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.294",
+      "lon": "-69.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ollaraya",
+      "en": "Ollaraya",
+      "slug": "ollaraya-pe211305"
+    },
+    "code": {
+      "id": "PE211305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.234",
+      "lon": "-68.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tinicachi",
+      "en": "Tinicachi",
+      "slug": "tinicachi-pe211306"
+    },
+    "code": {
+      "id": "PE211306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.198",
+      "lon": "-68.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Unicachi",
+      "en": "Unicachi",
+      "slug": "unicachi-pe211307"
+    },
+    "code": {
+      "id": "PE211307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.222",
+      "lon": "-68.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yunguyo",
+      "en": "Yunguyo",
+      "slug": "yunguyo-pe211301"
+    },
+    "code": {
+      "id": "PE211301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2113",
+      "level": 2,
+      "name": {
+        "local": "Yunguyo",
+        "en": "Yunguyo",
+        "slug": "yunguyo-pe2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2113",
+        "level": 2,
+        "name": {
+          "local": "Yunguyo",
+          "en": "Yunguyo",
+          "slug": "yunguyo-pe2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.278",
+      "lon": "-69.12"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0303",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Antabamba",
+    "en": "Antabamba",
+    "slug": "antabamba-pe0303"
+  },
+  "code": {
+    "id": "PE0303",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE03",
+    "level": 1,
+    "name": {
+      "local": "Apurimac",
+      "en": "Apurimac",
+      "slug": "apurimac-pe03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.434",
+    "lon": "-72.678"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,14 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE2102,Azangaro,Azangaro,azangaro-pe2102,PE2102,15,-14.836,-70.174
+PE2103,Carabaya,Carabaya,carabaya-pe2103,PE2103,10,-13.816,-70.218
+PE2104,Chucuito,Chucuito,chucuito-pe2104,PE2104,7,-16.675,-69.284
+PE2105,El Collao,El Collao,el-collao-pe2105,PE2105,5,-16.626,-69.756
+PE2106,Huancane,Huancane,huancane-pe2106,PE2106,8,-15.15,-69.551
+PE2107,Lampa,Lampa,lampa-pe2107,PE2107,10,-15.382,-70.648
+PE2108,Melgar,Melgar,melgar-pe2108,PE2108,9,-14.635,-70.75
+PE2109,Moho,Moho,moho-pe2109,PE2109,4,-15.35,-69.402
+PE2101,Puno,Puno,puno-pe2101,PE2101,15,-16.067,-70.047
+PE2110,San Antonio de Putina,San Antonio de Putina,san-antonio-de-putina-pe2110,PE2110,5,-14.708,-69.549
+PE2111,San Roman,San Roman,san-roman-pe2111,PE2111,5,-15.674,-70.329
+PE2112,Sandia,Sandia,sandia-pe2112,PE2112,10,-13.833,-69.334
+PE2113,Yunguyo,Yunguyo,yunguyo-pe2113,PE2113,7,-16.305,-69.118

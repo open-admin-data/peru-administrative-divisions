@@ -1,0 +1,47 @@
+{
+  "id": "PE0408",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "La Union",
+    "en": "La Union",
+    "slug": "la-union-pe0408"
+  },
+  "code": {
+    "id": "PE0408",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE04",
+    "level": 1,
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.108",
+    "lon": "-72.753"
+  },
+  "metadata": {},
+  "source": {}
+}

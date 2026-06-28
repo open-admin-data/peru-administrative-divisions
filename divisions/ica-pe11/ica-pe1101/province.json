@@ -1,0 +1,47 @@
+{
+  "id": "PE1101",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Ica",
+    "en": "Ica",
+    "slug": "ica-pe1101"
+  },
+  "code": {
+    "id": "PE1101",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE11",
+    "level": 1,
+    "name": {
+      "local": "Ica",
+      "en": "Ica",
+      "slug": "ica-pe11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.336",
+    "lon": "-75.612"
+  },
+  "metadata": {},
+  "source": {}
+}

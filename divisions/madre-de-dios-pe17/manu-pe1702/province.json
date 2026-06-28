@@ -1,0 +1,47 @@
+{
+  "id": "PE1702",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Manu",
+    "en": "Manu",
+    "slug": "manu-pe1702"
+  },
+  "code": {
+    "id": "PE1702",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE17",
+    "level": 1,
+    "name": {
+      "local": "Madre de Dios",
+      "en": "Madre de Dios",
+      "slug": "madre-de-dios-pe17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.293",
+    "lon": "-71.156"
+  },
+  "metadata": {},
+  "source": {}
+}

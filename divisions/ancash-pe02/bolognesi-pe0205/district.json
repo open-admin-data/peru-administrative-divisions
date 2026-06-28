@@ -1,0 +1,812 @@
+[
+  {
+    "id": "PE020502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abelardo Pardo Lezameta",
+      "en": "Abelardo Pardo Lezameta",
+      "slug": "abelardo-pardo-lezameta-pe020502"
+    },
+    "code": {
+      "id": "PE020502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.313",
+      "lon": "-77.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Antonio Raymondi",
+      "en": "Antonio Raymondi",
+      "slug": "antonio-raymondi-pe020503"
+    },
+    "code": {
+      "id": "PE020503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.204",
+      "lon": "-77.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aquia",
+      "en": "Aquia",
+      "slug": "aquia-pe020504"
+    },
+    "code": {
+      "id": "PE020504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.964",
+      "lon": "-77.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cajacay",
+      "en": "Cajacay",
+      "slug": "cajacay-pe020505"
+    },
+    "code": {
+      "id": "PE020505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.206",
+      "lon": "-77.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canis",
+      "en": "Canis",
+      "slug": "canis-pe020506"
+    },
+    "code": {
+      "id": "PE020506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.334",
+      "lon": "-77.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chiquian",
+      "en": "Chiquian",
+      "slug": "chiquian-pe020501"
+    },
+    "code": {
+      "id": "PE020501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.189",
+      "lon": "-77.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colquioc",
+      "en": "Colquioc",
+      "slug": "colquioc-pe020507"
+    },
+    "code": {
+      "id": "PE020507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.299",
+      "lon": "-77.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huallanca",
+      "en": "Huallanca",
+      "slug": "huallanca-pe020508"
+    },
+    "code": {
+      "id": "PE020508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.911",
+      "lon": "-76.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huasta",
+      "en": "Huasta",
+      "slug": "huasta-pe020509"
+    },
+    "code": {
+      "id": "PE020509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.091",
+      "lon": "-77.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllacayan",
+      "en": "Huayllacayan",
+      "slug": "huayllacayan-pe020510"
+    },
+    "code": {
+      "id": "PE020510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.248",
+      "lon": "-77.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Primavera",
+      "en": "La Primavera",
+      "slug": "la-primavera-pe020511"
+    },
+    "code": {
+      "id": "PE020511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.304",
+      "lon": "-77.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020512",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mangas",
+      "en": "Mangas",
+      "slug": "mangas-pe020512"
+    },
+    "code": {
+      "id": "PE020512",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.374",
+      "lon": "-77.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020513",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacllon",
+      "en": "Pacllon",
+      "slug": "pacllon-pe020513"
+    },
+    "code": {
+      "id": "PE020513",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.241",
+      "lon": "-77.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020514",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel de Corpanqui",
+      "en": "San Miguel de Corpanqui",
+      "slug": "san-miguel-de-corpanqui-pe020514"
+    },
+    "code": {
+      "id": "PE020514",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.293",
+      "lon": "-77.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020515",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ticllos",
+      "en": "Ticllos",
+      "slug": "ticllos-pe020515"
+    },
+    "code": {
+      "id": "PE020515",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0205",
+      "level": 2,
+      "name": {
+        "local": "Bolognesi",
+        "en": "Bolognesi",
+        "slug": "bolognesi-pe0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0205",
+        "level": 2,
+        "name": {
+          "local": "Bolognesi",
+          "en": "Bolognesi",
+          "slug": "bolognesi-pe0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.235",
+      "lon": "-77.223"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

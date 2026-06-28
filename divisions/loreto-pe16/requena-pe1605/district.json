@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE160502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Tapiche",
+      "en": "Alto Tapiche",
+      "slug": "alto-tapiche-pe160502"
+    },
+    "code": {
+      "id": "PE160502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.74",
+      "lon": "-74.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capelo",
+      "en": "Capelo",
+      "slug": "capelo-pe160503"
+    },
+    "code": {
+      "id": "PE160503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.379",
+      "lon": "-74.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Emilio San Martin",
+      "en": "Emilio San Martin",
+      "slug": "emilio-san-martin-pe160504"
+    },
+    "code": {
+      "id": "PE160504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.274",
+      "lon": "-74.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jenaro Herrera",
+      "en": "Jenaro Herrera",
+      "slug": "jenaro-herrera-pe160510"
+    },
+    "code": {
+      "id": "PE160510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.988",
+      "lon": "-73.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maquia",
+      "en": "Maquia",
+      "slug": "maquia-pe160505"
+    },
+    "code": {
+      "id": "PE160505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.429",
+      "lon": "-74.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puinahua",
+      "en": "Puinahua",
+      "slug": "puinahua-pe160506"
+    },
+    "code": {
+      "id": "PE160506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.602",
+      "lon": "-74.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Requena",
+      "en": "Requena",
+      "slug": "requena-pe160501"
+    },
+    "code": {
+      "id": "PE160501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.365",
+      "lon": "-73.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saquena",
+      "en": "Saquena",
+      "slug": "saquena-pe160507"
+    },
+    "code": {
+      "id": "PE160507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.774",
+      "lon": "-73.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soplin",
+      "en": "Soplin",
+      "slug": "soplin-pe160508"
+    },
+    "code": {
+      "id": "PE160508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.267",
+      "lon": "-73.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tapiche",
+      "en": "Tapiche",
+      "slug": "tapiche-pe160509"
+    },
+    "code": {
+      "id": "PE160509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.03",
+      "lon": "-73.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yaquerana",
+      "en": "Yaquerana",
+      "slug": "yaquerana-pe160511"
+    },
+    "code": {
+      "id": "PE160511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1605",
+      "level": 2,
+      "name": {
+        "local": "Requena",
+        "en": "Requena",
+        "slug": "requena-pe1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1605",
+        "level": 2,
+        "name": {
+          "local": "Requena",
+          "en": "Requena",
+          "slug": "requena-pe1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.042",
+      "lon": "-73.411"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

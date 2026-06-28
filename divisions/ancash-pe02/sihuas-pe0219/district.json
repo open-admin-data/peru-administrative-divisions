@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE021902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acobamba",
+      "en": "Acobamba",
+      "slug": "acobamba-pe021902"
+    },
+    "code": {
+      "id": "PE021902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.296",
+      "lon": "-77.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alfonso Ugarte",
+      "en": "Alfonso Ugarte",
+      "slug": "alfonso-ugarte-pe021903"
+    },
+    "code": {
+      "id": "PE021903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.473",
+      "lon": "-77.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cashapampa",
+      "en": "Cashapampa",
+      "slug": "cashapampa-pe021904"
+    },
+    "code": {
+      "id": "PE021904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.584",
+      "lon": "-77.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chingalpo",
+      "en": "Chingalpo",
+      "slug": "chingalpo-pe021905"
+    },
+    "code": {
+      "id": "PE021905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.367",
+      "lon": "-77.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllabamba",
+      "en": "Huayllabamba",
+      "slug": "huayllabamba-pe021906"
+    },
+    "code": {
+      "id": "PE021906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.502",
+      "lon": "-77.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quiches",
+      "en": "Quiches",
+      "slug": "quiches-pe021907"
+    },
+    "code": {
+      "id": "PE021907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.394",
+      "lon": "-77.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021908",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ragash",
+      "en": "Ragash",
+      "slug": "ragash-pe021908"
+    },
+    "code": {
+      "id": "PE021908",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.464",
+      "lon": "-77.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021909",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-pe021909"
+    },
+    "code": {
+      "id": "PE021909",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.669",
+      "lon": "-77.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021910",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sicsibamba",
+      "en": "Sicsibamba",
+      "slug": "sicsibamba-pe021910"
+    },
+    "code": {
+      "id": "PE021910",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.637",
+      "lon": "-77.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sihuas",
+      "en": "Sihuas",
+      "slug": "sihuas-pe021901"
+    },
+    "code": {
+      "id": "PE021901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0219",
+      "level": 2,
+      "name": {
+        "local": "Sihuas",
+        "en": "Sihuas",
+        "slug": "sihuas-pe0219"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0219",
+        "level": 2,
+        "name": {
+          "local": "Sihuas",
+          "en": "Sihuas",
+          "slug": "sihuas-pe0219"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.541",
+      "lon": "-77.613"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

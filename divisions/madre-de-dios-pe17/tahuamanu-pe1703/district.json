@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE170302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iberia",
+      "en": "Iberia",
+      "slug": "iberia-pe170302"
+    },
+    "code": {
+      "id": "PE170302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1703",
+      "level": 2,
+      "name": {
+        "local": "Tahuamanu",
+        "en": "Tahuamanu",
+        "slug": "tahuamanu-pe1703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1703",
+        "level": 2,
+        "name": {
+          "local": "Tahuamanu",
+          "en": "Tahuamanu",
+          "slug": "tahuamanu-pe1703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.444",
+      "lon": "-69.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iñapari",
+      "en": "Inapari",
+      "slug": "inapari-pe170301"
+    },
+    "code": {
+      "id": "PE170301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1703",
+      "level": 2,
+      "name": {
+        "local": "Tahuamanu",
+        "en": "Tahuamanu",
+        "slug": "tahuamanu-pe1703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1703",
+        "level": 2,
+        "name": {
+          "local": "Tahuamanu",
+          "en": "Tahuamanu",
+          "slug": "tahuamanu-pe1703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.69",
+      "lon": "-70.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tahuamanu",
+      "en": "Tahuamanu",
+      "slug": "tahuamanu-pe170303"
+    },
+    "code": {
+      "id": "PE170303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1703",
+      "level": 2,
+      "name": {
+        "local": "Tahuamanu",
+        "en": "Tahuamanu",
+        "slug": "tahuamanu-pe1703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1703",
+        "level": 2,
+        "name": {
+          "local": "Tahuamanu",
+          "en": "Tahuamanu",
+          "slug": "tahuamanu-pe1703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.63",
+      "lon": "-69.959"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

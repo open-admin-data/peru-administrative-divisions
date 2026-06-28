@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE030506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Challhuahuacho",
+      "en": "Challhuahuacho",
+      "slug": "challhuahuacho-pe030506"
+    },
+    "code": {
+      "id": "PE030506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0305",
+      "level": 2,
+      "name": {
+        "local": "Cotabambas",
+        "en": "Cotabambas",
+        "slug": "cotabambas-pe0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0305",
+        "level": 2,
+        "name": {
+          "local": "Cotabambas",
+          "en": "Cotabambas",
+          "slug": "cotabambas-pe0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.178",
+      "lon": "-72.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cotabambas",
+      "en": "Cotabambas",
+      "slug": "cotabambas-pe030502"
+    },
+    "code": {
+      "id": "PE030502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0305",
+      "level": 2,
+      "name": {
+        "local": "Cotabambas",
+        "en": "Cotabambas",
+        "slug": "cotabambas-pe0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0305",
+        "level": 2,
+        "name": {
+          "local": "Cotabambas",
+          "en": "Cotabambas",
+          "slug": "cotabambas-pe0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.76",
+      "lon": "-72.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coyllurqui",
+      "en": "Coyllurqui",
+      "slug": "coyllurqui-pe030503"
+    },
+    "code": {
+      "id": "PE030503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0305",
+      "level": 2,
+      "name": {
+        "local": "Cotabambas",
+        "en": "Cotabambas",
+        "slug": "cotabambas-pe0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0305",
+        "level": 2,
+        "name": {
+          "local": "Cotabambas",
+          "en": "Cotabambas",
+          "slug": "cotabambas-pe0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.923",
+      "lon": "-72.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Haquira",
+      "en": "Haquira",
+      "slug": "haquira-pe030504"
+    },
+    "code": {
+      "id": "PE030504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0305",
+      "level": 2,
+      "name": {
+        "local": "Cotabambas",
+        "en": "Cotabambas",
+        "slug": "cotabambas-pe0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0305",
+        "level": 2,
+        "name": {
+          "local": "Cotabambas",
+          "en": "Cotabambas",
+          "slug": "cotabambas-pe0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.275",
+      "lon": "-72.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mara",
+      "en": "Mara",
+      "slug": "mara-pe030505"
+    },
+    "code": {
+      "id": "PE030505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0305",
+      "level": 2,
+      "name": {
+        "local": "Cotabambas",
+        "en": "Cotabambas",
+        "slug": "cotabambas-pe0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0305",
+        "level": 2,
+        "name": {
+          "local": "Cotabambas",
+          "en": "Cotabambas",
+          "slug": "cotabambas-pe0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.017",
+      "lon": "-72.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambobamba",
+      "en": "Tambobamba",
+      "slug": "tambobamba-pe030501"
+    },
+    "code": {
+      "id": "PE030501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0305",
+      "level": 2,
+      "name": {
+        "local": "Cotabambas",
+        "en": "Cotabambas",
+        "slug": "cotabambas-pe0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0305",
+        "level": 2,
+        "name": {
+          "local": "Cotabambas",
+          "en": "Cotabambas",
+          "slug": "cotabambas-pe0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.899",
+      "lon": "-72.204"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

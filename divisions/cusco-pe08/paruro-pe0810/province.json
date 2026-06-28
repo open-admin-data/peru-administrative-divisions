@@ -1,0 +1,47 @@
+{
+  "id": "PE0810",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Paruro",
+    "en": "Paruro",
+    "slug": "paruro-pe0810"
+  },
+  "code": {
+    "id": "PE0810",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.936",
+    "lon": "-71.917"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PE2104",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chucuito",
+    "en": "Chucuito",
+    "slug": "chucuito-pe2104"
+  },
+  "code": {
+    "id": "PE2104",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE21",
+    "level": 1,
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.675",
+    "lon": "-69.284"
+  },
+  "metadata": {},
+  "source": {}
+}

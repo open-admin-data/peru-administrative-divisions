@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE081202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andahuaylillas",
+      "en": "Andahuaylillas",
+      "slug": "andahuaylillas-pe081202"
+    },
+    "code": {
+      "id": "PE081202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.659",
+      "lon": "-71.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Camanti",
+      "en": "Camanti",
+      "slug": "camanti-pe081203"
+    },
+    "code": {
+      "id": "PE081203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.365",
+      "lon": "-70.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ccarhuayo",
+      "en": "Ccarhuayo",
+      "slug": "ccarhuayo-pe081204"
+    },
+    "code": {
+      "id": "PE081204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.551",
+      "lon": "-71.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ccatca",
+      "en": "Ccatca",
+      "slug": "ccatca-pe081205"
+    },
+    "code": {
+      "id": "PE081205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.588",
+      "lon": "-71.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cusipata",
+      "en": "Cusipata",
+      "slug": "cusipata-pe081206"
+    },
+    "code": {
+      "id": "PE081206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.889",
+      "lon": "-71.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaro",
+      "en": "Huaro",
+      "slug": "huaro-pe081207"
+    },
+    "code": {
+      "id": "PE081207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.752",
+      "lon": "-71.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lucre",
+      "en": "Lucre",
+      "slug": "lucre-pe081208"
+    },
+    "code": {
+      "id": "PE081208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.632",
+      "lon": "-71.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcapata",
+      "en": "Marcapata",
+      "slug": "marcapata-pe081209"
+    },
+    "code": {
+      "id": "PE081209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.633",
+      "lon": "-70.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocongate",
+      "en": "Ocongate",
+      "slug": "ocongate-pe081210"
+    },
+    "code": {
+      "id": "PE081210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.684",
+      "lon": "-71.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081211",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oropesa",
+      "en": "Oropesa",
+      "slug": "oropesa-pe081211"
+    },
+    "code": {
+      "id": "PE081211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.569",
+      "lon": "-71.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081212",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quiquijana",
+      "en": "Quiquijana",
+      "slug": "quiquijana-pe081212"
+    },
+    "code": {
+      "id": "PE081212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.803",
+      "lon": "-71.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urcos",
+      "en": "Urcos",
+      "slug": "urcos-pe081201"
+    },
+    "code": {
+      "id": "PE081201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0812",
+      "level": 2,
+      "name": {
+        "local": "Quispicanchi",
+        "en": "Quispicanchi",
+        "slug": "quispicanchi-pe0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0812",
+        "level": 2,
+        "name": {
+          "local": "Quispicanchi",
+          "en": "Quispicanchi",
+          "slug": "quispicanchi-pe0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.678",
+      "lon": "-71.588"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

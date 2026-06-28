@@ -1,0 +1,331 @@
+[
+  {
+    "id": "PE0102",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bagua",
+      "en": "Bagua",
+      "slug": "bagua-pe0102"
+    },
+    "code": {
+      "id": "PE0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.117",
+      "lon": "-78.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0103",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bongara",
+      "en": "Bongara",
+      "slug": "bongara-pe0103"
+    },
+    "code": {
+      "id": "PE0103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.632",
+      "lon": "-77.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0101",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chachapoyas",
+      "en": "Chachapoyas",
+      "slug": "chachapoyas-pe0101"
+    },
+    "code": {
+      "id": "PE0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.465",
+      "lon": "-77.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0104",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Condorcanqui",
+      "en": "Condorcanqui",
+      "slug": "condorcanqui-pe0104"
+    },
+    "code": {
+      "id": "PE0104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.2",
+      "lon": "-78.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0105",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Luya",
+      "en": "Luya",
+      "slug": "luya-pe0105"
+    },
+    "code": {
+      "id": "PE0105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 23
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.324",
+      "lon": "-78.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0106",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Rodriguez de Mendoza",
+      "en": "Rodriguez de Mendoza",
+      "slug": "rodriguez-de-mendoza-pe0106"
+    },
+    "code": {
+      "id": "PE0106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.364",
+      "lon": "-77.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0107",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Utcubamba",
+      "en": "Utcubamba",
+      "slug": "utcubamba-pe0107"
+    },
+    "code": {
+      "id": "PE0107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.759",
+      "lon": "-78.392"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

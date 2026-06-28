@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE131002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Angasmarca",
+      "en": "Angasmarca",
+      "slug": "angasmarca-pe131002"
+    },
+    "code": {
+      "id": "PE131002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.145",
+      "lon": "-78.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cachicadan",
+      "en": "Cachicadan",
+      "slug": "cachicadan-pe131003"
+    },
+    "code": {
+      "id": "PE131003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.012",
+      "lon": "-78.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mollebamba",
+      "en": "Mollebamba",
+      "slug": "mollebamba-pe131004"
+    },
+    "code": {
+      "id": "PE131004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.118",
+      "lon": "-77.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mollepata",
+      "en": "Mollepata",
+      "slug": "mollepata-pe131005"
+    },
+    "code": {
+      "id": "PE131005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.142",
+      "lon": "-77.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quiruvilca",
+      "en": "Quiruvilca",
+      "slug": "quiruvilca-pe131006"
+    },
+    "code": {
+      "id": "PE131006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.045",
+      "lon": "-78.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz de Chuca",
+      "en": "Santa Cruz de Chuca",
+      "slug": "santa-cruz-de-chuca-pe131007"
+    },
+    "code": {
+      "id": "PE131007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.186",
+      "lon": "-78.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Chuco",
+      "en": "Santiago de Chuco",
+      "slug": "santiago-de-chuco-pe131001"
+    },
+    "code": {
+      "id": "PE131001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.38",
+      "lon": "-78.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131008",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sitabamba",
+      "en": "Sitabamba",
+      "slug": "sitabamba-pe131008"
+    },
+    "code": {
+      "id": "PE131008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1310",
+      "level": 2,
+      "name": {
+        "local": "Santiago de Chuco",
+        "en": "Santiago de Chuco",
+        "slug": "santiago-de-chuco-pe1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1310",
+        "level": 2,
+        "name": {
+          "local": "Santiago de Chuco",
+          "en": "Santiago de Chuco",
+          "slug": "santiago-de-chuco-pe1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.02",
+      "lon": "-77.805"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

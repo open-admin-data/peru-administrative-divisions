@@ -1,0 +1,47 @@
+{
+  "id": "PE0204",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Asuncion",
+    "en": "Asuncion",
+    "slug": "asuncion-pe0204"
+  },
+  "code": {
+    "id": "PE0204",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.19",
+    "lon": "-77.4"
+  },
+  "metadata": {},
+  "source": {}
+}

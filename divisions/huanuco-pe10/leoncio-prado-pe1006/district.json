@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE100608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Castillo Grande",
+      "en": "Castillo Grande",
+      "slug": "castillo-grande-pe100608"
+    },
+    "code": {
+      "id": "PE100608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.217",
+      "lon": "-76.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Daniel Alomia Robles",
+      "en": "Daniel Alomia Robles",
+      "slug": "daniel-alomia-robles-pe100602"
+    },
+    "code": {
+      "id": "PE100602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.39",
+      "lon": "-75.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Hermilio Valdizan",
+      "en": "Hermilio Valdizan",
+      "slug": "hermilio-valdizan-pe100603"
+    },
+    "code": {
+      "id": "PE100603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.139",
+      "lon": "-75.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Crespo y Castillo",
+      "en": "Jose Crespo y Castillo",
+      "slug": "jose-crespo-y-castillo-pe100604"
+    },
+    "code": {
+      "id": "PE100604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.851",
+      "lon": "-76.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luyando",
+      "en": "Luyando",
+      "slug": "luyando-pe100605"
+    },
+    "code": {
+      "id": "PE100605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.241",
+      "lon": "-75.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariano Damaso Beraun",
+      "en": "Mariano Damaso Beraun",
+      "slug": "mariano-damaso-beraun-pe100606"
+    },
+    "code": {
+      "id": "PE100606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.395",
+      "lon": "-76.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucayacu",
+      "en": "Pucayacu",
+      "slug": "pucayacu-pe100607"
+    },
+    "code": {
+      "id": "PE100607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.574",
+      "lon": "-76.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-pe100609"
+    },
+    "code": {
+      "id": "PE100609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.082",
+      "lon": "-75.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rupa-Rupa",
+      "en": "Rupa-Rupa",
+      "slug": "rupa-rupa-pe100601"
+    },
+    "code": {
+      "id": "PE100601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.199",
+      "lon": "-76.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Domingo de Anda",
+      "en": "Santo Domingo de Anda",
+      "slug": "santo-domingo-de-anda-pe100610"
+    },
+    "code": {
+      "id": "PE100610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1006",
+      "level": 2,
+      "name": {
+        "local": "Leoncio Prado",
+        "en": "Leoncio Prado",
+        "slug": "leoncio-prado-pe1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1006",
+        "level": 2,
+        "name": {
+          "local": "Leoncio Prado",
+          "en": "Leoncio Prado",
+          "slug": "leoncio-prado-pe1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.97",
+      "lon": "-75.959"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

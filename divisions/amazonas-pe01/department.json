@@ -1,0 +1,34 @@
+{
+  "id": "PE01",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Amazonas",
+    "en": "Amazonas",
+    "slug": "amazonas-pe01"
+  },
+  "code": {
+    "id": "PE01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 7,
+    "district": 84
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.987",
+    "lon": "-78.219"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/amazonas-pe01/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

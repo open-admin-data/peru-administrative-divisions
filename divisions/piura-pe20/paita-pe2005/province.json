@@ -1,0 +1,47 @@
+{
+  "id": "PE2005",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Paita",
+    "en": "Paita",
+    "slug": "paita-pe2005"
+  },
+  "code": {
+    "id": "PE2005",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE20",
+    "level": 1,
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.08",
+    "lon": "-80.968"
+  },
+  "metadata": {},
+  "source": {}
+}

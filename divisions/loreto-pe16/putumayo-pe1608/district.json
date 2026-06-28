@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE160801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-pe160801"
+    },
+    "code": {
+      "id": "PE160801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1608",
+      "level": 2,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-pe1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1608",
+        "level": 2,
+        "name": {
+          "local": "Putumayo",
+          "en": "Putumayo",
+          "slug": "putumayo-pe1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.303",
+      "lon": "-73.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rosa Panduro",
+      "en": "Rosa Panduro",
+      "slug": "rosa-panduro-pe160802"
+    },
+    "code": {
+      "id": "PE160802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1608",
+      "level": 2,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-pe1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1608",
+        "level": 2,
+        "name": {
+          "local": "Putumayo",
+          "en": "Putumayo",
+          "slug": "putumayo-pe1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.61",
+      "lon": "-73.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Teniente Manuel Clavero",
+      "en": "Teniente Manuel Clavero",
+      "slug": "teniente-manuel-clavero-pe160803"
+    },
+    "code": {
+      "id": "PE160803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1608",
+      "level": 2,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-pe1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1608",
+        "level": 2,
+        "name": {
+          "local": "Putumayo",
+          "en": "Putumayo",
+          "slug": "putumayo-pe1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.745",
+      "lon": "-74.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yaguas",
+      "en": "Yaguas",
+      "slug": "yaguas-pe160804"
+    },
+    "code": {
+      "id": "PE160804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1608",
+      "level": 2,
+      "name": {
+        "local": "Putumayo",
+        "en": "Putumayo",
+        "slug": "putumayo-pe1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1608",
+        "level": 2,
+        "name": {
+          "local": "Putumayo",
+          "en": "Putumayo",
+          "slug": "putumayo-pe1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.816",
+      "lon": "-71.101"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

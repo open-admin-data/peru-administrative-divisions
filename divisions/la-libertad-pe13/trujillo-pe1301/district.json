@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE130102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Porvenir",
+      "en": "El Porvenir",
+      "slug": "el-porvenir-pe130102"
+    },
+    "code": {
+      "id": "PE130102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.052",
+      "lon": "-79.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Florencia de Mora",
+      "en": "Florencia de Mora",
+      "slug": "florencia-de-mora-pe130103"
+    },
+    "code": {
+      "id": "PE130103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.081",
+      "lon": "-79.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanchaco",
+      "en": "Huanchaco",
+      "slug": "huanchaco-pe130104"
+    },
+    "code": {
+      "id": "PE130104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.013",
+      "lon": "-79.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Esperanza",
+      "en": "La Esperanza",
+      "slug": "la-esperanza-pe130105"
+    },
+    "code": {
+      "id": "PE130105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.063",
+      "lon": "-79.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laredo",
+      "en": "Laredo",
+      "slug": "laredo-pe130106"
+    },
+    "code": {
+      "id": "PE130106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.088",
+      "lon": "-78.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moche",
+      "en": "Moche",
+      "slug": "moche-pe130107"
+    },
+    "code": {
+      "id": "PE130107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.163",
+      "lon": "-79.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poroto",
+      "en": "Poroto",
+      "slug": "poroto-pe130108"
+    },
+    "code": {
+      "id": "PE130108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.027",
+      "lon": "-78.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salaverry",
+      "en": "Salaverry",
+      "slug": "salaverry-pe130109"
+    },
+    "code": {
+      "id": "PE130109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.269",
+      "lon": "-78.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Simbal",
+      "en": "Simbal",
+      "slug": "simbal-pe130110"
+    },
+    "code": {
+      "id": "PE130110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.908",
+      "lon": "-78.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-pe130101"
+    },
+    "code": {
+      "id": "PE130101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.118",
+      "lon": "-79.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Victor Larco Herrera",
+      "en": "Victor Larco Herrera",
+      "slug": "victor-larco-herrera-pe130111"
+    },
+    "code": {
+      "id": "PE130111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1301",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-pe1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1301",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-pe1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.139",
+      "lon": "-79.045"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

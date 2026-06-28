@@ -1,0 +1,34 @@
+{
+  "id": "PE20",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Piura",
+    "en": "Piura",
+    "slug": "piura-pe20"
+  },
+  "code": {
+    "id": "PE20",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 8,
+    "district": 65
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.227",
+    "lon": "-80.267"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/piura-pe20/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

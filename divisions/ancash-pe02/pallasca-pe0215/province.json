@@ -1,0 +1,47 @@
+{
+  "id": "PE0215",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Pallasca",
+    "en": "Pallasca",
+    "slug": "pallasca-pe0215"
+  },
+  "code": {
+    "id": "PE0215",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.372",
+    "lon": "-77.958"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE060202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cachachi",
+      "en": "Cachachi",
+      "slug": "cachachi-pe060202"
+    },
+    "code": {
+      "id": "PE060202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0602",
+      "level": 2,
+      "name": {
+        "local": "Cajabamba",
+        "en": "Cajabamba",
+        "slug": "cajabamba-pe0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0602",
+        "level": 2,
+        "name": {
+          "local": "Cajabamba",
+          "en": "Cajabamba",
+          "slug": "cajabamba-pe0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.568",
+      "lon": "-78.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cajabamba",
+      "en": "Cajabamba",
+      "slug": "cajabamba-pe060201"
+    },
+    "code": {
+      "id": "PE060201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0602",
+      "level": 2,
+      "name": {
+        "local": "Cajabamba",
+        "en": "Cajabamba",
+        "slug": "cajabamba-pe0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0602",
+        "level": 2,
+        "name": {
+          "local": "Cajabamba",
+          "en": "Cajabamba",
+          "slug": "cajabamba-pe0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.631",
+      "lon": "-78.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Condebamba",
+      "en": "Condebamba",
+      "slug": "condebamba-pe060203"
+    },
+    "code": {
+      "id": "PE060203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0602",
+      "level": 2,
+      "name": {
+        "local": "Cajabamba",
+        "en": "Cajabamba",
+        "slug": "cajabamba-pe0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0602",
+        "level": 2,
+        "name": {
+          "local": "Cajabamba",
+          "en": "Cajabamba",
+          "slug": "cajabamba-pe0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.532",
+      "lon": "-78.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sitacocha",
+      "en": "Sitacocha",
+      "slug": "sitacocha-pe060204"
+    },
+    "code": {
+      "id": "PE060204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0602",
+      "level": 2,
+      "name": {
+        "local": "Cajabamba",
+        "en": "Cajabamba",
+        "slug": "cajabamba-pe0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0602",
+        "level": 2,
+        "name": {
+          "local": "Cajabamba",
+          "en": "Cajabamba",
+          "slug": "cajabamba-pe0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.492",
+      "lon": "-77.9"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

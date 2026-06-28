@@ -1,0 +1,47 @@
+{
+  "id": "PE0807",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chumbivilcas",
+    "en": "Chumbivilcas",
+    "slug": "chumbivilcas-pe0807"
+  },
+  "code": {
+    "id": "PE0807",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.412",
+    "lon": "-71.926"
+  },
+  "metadata": {},
+  "source": {}
+}

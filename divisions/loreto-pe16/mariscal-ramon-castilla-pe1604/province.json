@@ -1,0 +1,47 @@
+{
+  "id": "PE1604",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Mariscal Ramon Castilla",
+    "en": "Mariscal Ramon Castilla",
+    "slug": "mariscal-ramon-castilla-pe1604"
+  },
+  "code": {
+    "id": "PE1604",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE16",
+    "level": 1,
+    "name": {
+      "local": "Loreto",
+      "en": "Loreto",
+      "slug": "loreto-pe16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.972",
+    "lon": "-71.226"
+  },
+  "metadata": {},
+  "source": {}
+}

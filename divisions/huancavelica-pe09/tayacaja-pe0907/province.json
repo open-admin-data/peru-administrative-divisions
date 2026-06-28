@@ -1,0 +1,47 @@
+{
+  "id": "PE0907",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tayacaja",
+    "en": "Tayacaja",
+    "slug": "tayacaja-pe0907"
+  },
+  "code": {
+    "id": "PE0907",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE09",
+    "level": 1,
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.26",
+    "lon": "-74.747"
+  },
+  "metadata": {},
+  "source": {}
+}

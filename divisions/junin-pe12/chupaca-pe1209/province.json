@@ -1,0 +1,47 @@
+{
+  "id": "PE1209",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chupaca",
+    "en": "Chupaca",
+    "slug": "chupaca-pe1209"
+  },
+  "code": {
+    "id": "PE1209",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE12",
+    "level": 1,
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.21",
+    "lon": "-75.456"
+  },
+  "metadata": {},
+  "source": {}
+}

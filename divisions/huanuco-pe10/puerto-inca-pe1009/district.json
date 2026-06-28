@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE100902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Codo del Pozuzo",
+      "en": "Codo del Pozuzo",
+      "slug": "codo-del-pozuzo-pe100902"
+    },
+    "code": {
+      "id": "PE100902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1009",
+      "level": 2,
+      "name": {
+        "local": "Puerto Inca",
+        "en": "Puerto Inca",
+        "slug": "puerto-inca-pe1009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1009",
+        "level": 2,
+        "name": {
+          "local": "Puerto Inca",
+          "en": "Puerto Inca",
+          "slug": "puerto-inca-pe1009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.64",
+      "lon": "-75.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Honoria",
+      "en": "Honoria",
+      "slug": "honoria-pe100903"
+    },
+    "code": {
+      "id": "PE100903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1009",
+      "level": 2,
+      "name": {
+        "local": "Puerto Inca",
+        "en": "Puerto Inca",
+        "slug": "puerto-inca-pe1009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1009",
+        "level": 2,
+        "name": {
+          "local": "Puerto Inca",
+          "en": "Puerto Inca",
+          "slug": "puerto-inca-pe1009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.715",
+      "lon": "-74.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puerto Inca",
+      "en": "Puerto Inca",
+      "slug": "puerto-inca-pe100901"
+    },
+    "code": {
+      "id": "PE100901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1009",
+      "level": 2,
+      "name": {
+        "local": "Puerto Inca",
+        "en": "Puerto Inca",
+        "slug": "puerto-inca-pe1009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1009",
+        "level": 2,
+        "name": {
+          "local": "Puerto Inca",
+          "en": "Puerto Inca",
+          "slug": "puerto-inca-pe1009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.289",
+      "lon": "-74.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tournavista",
+      "en": "Tournavista",
+      "slug": "tournavista-pe100904"
+    },
+    "code": {
+      "id": "PE100904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1009",
+      "level": 2,
+      "name": {
+        "local": "Puerto Inca",
+        "en": "Puerto Inca",
+        "slug": "puerto-inca-pe1009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1009",
+        "level": 2,
+        "name": {
+          "local": "Puerto Inca",
+          "en": "Puerto Inca",
+          "slug": "puerto-inca-pe1009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.024",
+      "lon": "-74.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yuyapichis",
+      "en": "Yuyapichis",
+      "slug": "yuyapichis-pe100905"
+    },
+    "code": {
+      "id": "PE100905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1009",
+      "level": 2,
+      "name": {
+        "local": "Puerto Inca",
+        "en": "Puerto Inca",
+        "slug": "puerto-inca-pe1009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1009",
+        "level": 2,
+        "name": {
+          "local": "Puerto Inca",
+          "en": "Puerto Inca",
+          "slug": "puerto-inca-pe1009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.627",
+      "lon": "-74.998"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

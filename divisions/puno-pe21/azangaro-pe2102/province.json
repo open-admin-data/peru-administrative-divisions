@@ -1,0 +1,47 @@
+{
+  "id": "PE2102",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Azangaro",
+    "en": "Azangaro",
+    "slug": "azangaro-pe2102"
+  },
+  "code": {
+    "id": "PE2102",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE21",
+    "level": 1,
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.836",
+    "lon": "-70.174"
+  },
+  "metadata": {},
+  "source": {}
+}

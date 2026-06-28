@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE061202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Bernardino",
+      "en": "San Bernardino",
+      "slug": "san-bernardino-pe061202"
+    },
+    "code": {
+      "id": "PE061202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0612",
+      "level": 2,
+      "name": {
+        "local": "San Pablo",
+        "en": "San Pablo",
+        "slug": "san-pablo-pe0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0612",
+        "level": 2,
+        "name": {
+          "local": "San Pablo",
+          "en": "San Pablo",
+          "slug": "san-pablo-pe0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.165",
+      "lon": "-78.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-pe061203"
+    },
+    "code": {
+      "id": "PE061203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0612",
+      "level": 2,
+      "name": {
+        "local": "San Pablo",
+        "en": "San Pablo",
+        "slug": "san-pablo-pe0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0612",
+        "level": 2,
+        "name": {
+          "local": "San Pablo",
+          "en": "San Pablo",
+          "slug": "san-pablo-pe0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.155",
+      "lon": "-78.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-pe061201"
+    },
+    "code": {
+      "id": "PE061201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0612",
+      "level": 2,
+      "name": {
+        "local": "San Pablo",
+        "en": "San Pablo",
+        "slug": "san-pablo-pe0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0612",
+        "level": 2,
+        "name": {
+          "local": "San Pablo",
+          "en": "San Pablo",
+          "slug": "san-pablo-pe0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.082",
+      "lon": "-78.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tumbaden",
+      "en": "Tumbaden",
+      "slug": "tumbaden-pe061204"
+    },
+    "code": {
+      "id": "PE061204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0612",
+      "level": 2,
+      "name": {
+        "local": "San Pablo",
+        "en": "San Pablo",
+        "slug": "san-pablo-pe0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0612",
+        "level": 2,
+        "name": {
+          "local": "San Pablo",
+          "en": "San Pablo",
+          "slug": "san-pablo-pe0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.967",
+      "lon": "-78.665"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

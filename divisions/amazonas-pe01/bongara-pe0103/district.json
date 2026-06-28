@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE010302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chisquilla",
+      "en": "Chisquilla",
+      "slug": "chisquilla-pe010302"
+    },
+    "code": {
+      "id": "PE010302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.902",
+      "lon": "-77.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Churuja",
+      "en": "Churuja",
+      "slug": "churuja-pe010303"
+    },
+    "code": {
+      "id": "PE010303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.01",
+      "lon": "-77.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Corosha",
+      "en": "Corosha",
+      "slug": "corosha-pe010304"
+    },
+    "code": {
+      "id": "PE010304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.823",
+      "lon": "-77.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cuispes",
+      "en": "Cuispes",
+      "slug": "cuispes-pe010305"
+    },
+    "code": {
+      "id": "PE010305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.909",
+      "lon": "-77.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Florida",
+      "en": "Florida",
+      "slug": "florida-pe010306"
+    },
+    "code": {
+      "id": "PE010306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.815",
+      "lon": "-77.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jazan",
+      "en": "Jazan",
+      "slug": "jazan-pe010307"
+    },
+    "code": {
+      "id": "PE010307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.941",
+      "lon": "-78.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jumbilla",
+      "en": "Jumbilla",
+      "slug": "jumbilla-pe010301"
+    },
+    "code": {
+      "id": "PE010301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.974",
+      "lon": "-77.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Recta",
+      "en": "Recta",
+      "slug": "recta-pe010308"
+    },
+    "code": {
+      "id": "PE010308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.937",
+      "lon": "-77.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-pe010309"
+    },
+    "code": {
+      "id": "PE010309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.007",
+      "lon": "-77.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shipasbamba",
+      "en": "Shipasbamba",
+      "slug": "shipasbamba-pe010310"
+    },
+    "code": {
+      "id": "PE010310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.884",
+      "lon": "-78.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Valera",
+      "en": "Valera",
+      "slug": "valera-pe010311"
+    },
+    "code": {
+      "id": "PE010311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.078",
+      "lon": "-77.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010312",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yambrasbamba",
+      "en": "Yambrasbamba",
+      "slug": "yambrasbamba-pe010312"
+    },
+    "code": {
+      "id": "PE010312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0103",
+      "level": 2,
+      "name": {
+        "local": "Bongara",
+        "en": "Bongara",
+        "slug": "bongara-pe0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0103",
+        "level": 2,
+        "name": {
+          "local": "Bongara",
+          "en": "Bongara",
+          "slug": "bongara-pe0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.471",
+      "lon": "-77.848"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

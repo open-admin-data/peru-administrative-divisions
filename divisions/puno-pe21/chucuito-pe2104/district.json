@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE210402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Desaguadero",
+      "en": "Desaguadero",
+      "slug": "desaguadero-pe210402"
+    },
+    "code": {
+      "id": "PE210402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.613",
+      "lon": "-69.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacullani",
+      "en": "Huacullani",
+      "slug": "huacullani-pe210403"
+    },
+    "code": {
+      "id": "PE210403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.596",
+      "lon": "-69.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juli",
+      "en": "Juli",
+      "slug": "juli-pe210401"
+    },
+    "code": {
+      "id": "PE210401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.336",
+      "lon": "-69.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kelluyo",
+      "en": "Kelluyo",
+      "slug": "kelluyo-pe210404"
+    },
+    "code": {
+      "id": "PE210404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.717",
+      "lon": "-69.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pisacoma",
+      "en": "Pisacoma",
+      "slug": "pisacoma-pe210405"
+    },
+    "code": {
+      "id": "PE210405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.948",
+      "lon": "-69.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomata",
+      "en": "Pomata",
+      "slug": "pomata-pe210406"
+    },
+    "code": {
+      "id": "PE210406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.363",
+      "lon": "-69.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zepita",
+      "en": "Zepita",
+      "slug": "zepita-pe210407"
+    },
+    "code": {
+      "id": "PE210407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2104",
+      "level": 2,
+      "name": {
+        "local": "Chucuito",
+        "en": "Chucuito",
+        "slug": "chucuito-pe2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2104",
+        "level": 2,
+        "name": {
+          "local": "Chucuito",
+          "en": "Chucuito",
+          "slug": "chucuito-pe2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.499",
+      "lon": "-69.189"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

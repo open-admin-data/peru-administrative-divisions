@@ -1,0 +1,47 @@
+{
+  "id": "PE1803",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Ilo",
+    "en": "Ilo",
+    "slug": "ilo-pe1803"
+  },
+  "code": {
+    "id": "PE1803",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE18",
+    "level": 1,
+    "name": {
+      "local": "Moquegua",
+      "en": "Moquegua",
+      "slug": "moquegua-pe18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.537",
+    "lon": "-71.209"
+  },
+  "metadata": {},
+  "source": {}
+}

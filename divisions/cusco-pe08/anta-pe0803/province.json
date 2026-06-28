@@ -1,0 +1,47 @@
+{
+  "id": "PE0803",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Anta",
+    "en": "Anta",
+    "slug": "anta-pe0803"
+  },
+  "code": {
+    "id": "PE0803",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.499",
+    "lon": "-72.381"
+  },
+  "metadata": {},
+  "source": {}
+}

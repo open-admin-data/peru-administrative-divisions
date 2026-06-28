@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE050902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Belen",
+      "en": "Belen",
+      "slug": "belen-pe050902"
+    },
+    "code": {
+      "id": "PE050902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.799",
+      "lon": "-73.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chalcos",
+      "en": "Chalcos",
+      "slug": "chalcos-pe050903"
+    },
+    "code": {
+      "id": "PE050903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.856",
+      "lon": "-73.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilcayoc",
+      "en": "Chilcayoc",
+      "slug": "chilcayoc-pe050904"
+    },
+    "code": {
+      "id": "PE050904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.889",
+      "lon": "-73.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacaña",
+      "en": "Huacana",
+      "slug": "huacana-pe050905"
+    },
+    "code": {
+      "id": "PE050905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.216",
+      "lon": "-73.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morcolla",
+      "en": "Morcolla",
+      "slug": "morcolla-pe050906"
+    },
+    "code": {
+      "id": "PE050906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.168",
+      "lon": "-73.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paico",
+      "en": "Paico",
+      "slug": "paico-pe050907"
+    },
+    "code": {
+      "id": "PE050907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.016",
+      "lon": "-73.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Querobamba",
+      "en": "Querobamba",
+      "slug": "querobamba-pe050901"
+    },
+    "code": {
+      "id": "PE050901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.99",
+      "lon": "-73.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050908",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Larcay",
+      "en": "San Pedro de Larcay",
+      "slug": "san-pedro-de-larcay-pe050908"
+    },
+    "code": {
+      "id": "PE050908",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.28",
+      "lon": "-73.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050909",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Salvador de Quije",
+      "en": "San Salvador de Quije",
+      "slug": "san-salvador-de-quije-pe050909"
+    },
+    "code": {
+      "id": "PE050909",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.991",
+      "lon": "-73.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050910",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Paucaray",
+      "en": "Santiago de Paucaray",
+      "slug": "santiago-de-paucaray-pe050910"
+    },
+    "code": {
+      "id": "PE050910",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.085",
+      "lon": "-73.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050911",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soras",
+      "en": "Soras",
+      "slug": "soras-pe050911"
+    },
+    "code": {
+      "id": "PE050911",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0509",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-pe0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0509",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-pe0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.214",
+      "lon": "-73.675"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

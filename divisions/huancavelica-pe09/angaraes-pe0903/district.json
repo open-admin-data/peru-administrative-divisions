@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE090302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anchonga",
+      "en": "Anchonga",
+      "slug": "anchonga-pe090302"
+    },
+    "code": {
+      "id": "PE090302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.884",
+      "lon": "-74.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Callanmarca",
+      "en": "Callanmarca",
+      "slug": "callanmarca-pe090303"
+    },
+    "code": {
+      "id": "PE090303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.882",
+      "lon": "-74.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ccochaccasa",
+      "en": "Ccochaccasa",
+      "slug": "ccochaccasa-pe090304"
+    },
+    "code": {
+      "id": "PE090304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.927",
+      "lon": "-74.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chincho",
+      "en": "Chincho",
+      "slug": "chincho-pe090305"
+    },
+    "code": {
+      "id": "PE090305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.981",
+      "lon": "-74.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Congalla",
+      "en": "Congalla",
+      "slug": "congalla-pe090306"
+    },
+    "code": {
+      "id": "PE090306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.978",
+      "lon": "-74.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanca-Huanca",
+      "en": "Huanca-Huanca",
+      "slug": "huanca-huanca-pe090307"
+    },
+    "code": {
+      "id": "PE090307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.975",
+      "lon": "-74.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllay Grande",
+      "en": "Huayllay Grande",
+      "slug": "huayllay-grande-pe090308"
+    },
+    "code": {
+      "id": "PE090308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.921",
+      "lon": "-74.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Julcamarca",
+      "en": "Julcamarca",
+      "slug": "julcamarca-pe090309"
+    },
+    "code": {
+      "id": "PE090309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.004",
+      "lon": "-74.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lircay",
+      "en": "Lircay",
+      "slug": "lircay-pe090301"
+    },
+    "code": {
+      "id": "PE090301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.115",
+      "lon": "-74.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio de Antaparco",
+      "en": "San Antonio de Antaparco",
+      "slug": "san-antonio-de-antaparco-pe090310"
+    },
+    "code": {
+      "id": "PE090310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.068",
+      "lon": "-74.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Tomas de Pata",
+      "en": "Santo Tomas de Pata",
+      "slug": "santo-tomas-de-pata-pe090311"
+    },
+    "code": {
+      "id": "PE090311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.138",
+      "lon": "-74.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090312",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Secclla",
+      "en": "Secclla",
+      "slug": "secclla-pe090312"
+    },
+    "code": {
+      "id": "PE090312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0903",
+      "level": 2,
+      "name": {
+        "local": "Angaraes",
+        "en": "Angaraes",
+        "slug": "angaraes-pe0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0903",
+        "level": 2,
+        "name": {
+          "local": "Angaraes",
+          "en": "Angaraes",
+          "slug": "angaraes-pe0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.083",
+      "lon": "-74.555"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PE08",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cusco",
+    "en": "Cusco",
+    "slug": "cusco-pe08"
+  },
+  "code": {
+    "id": "PE08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 13,
+    "district": 112
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.335",
+    "lon": "-71.856"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/cusco-pe08/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

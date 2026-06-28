@@ -1,0 +1,47 @@
+{
+  "id": "PE1608",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Putumayo",
+    "en": "Putumayo",
+    "slug": "putumayo-pe1608"
+  },
+  "code": {
+    "id": "PE1608",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE16",
+    "level": 1,
+    "name": {
+      "local": "Loreto",
+      "en": "Loreto",
+      "slug": "loreto-pe16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.731",
+    "lon": "-73.657"
+  },
+  "metadata": {},
+  "source": {}
+}

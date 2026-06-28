@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE130201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ascope",
+      "en": "Ascope",
+      "slug": "ascope-pe130201"
+    },
+    "code": {
+      "id": "PE130201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.636",
+      "lon": "-79.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Casa Grande",
+      "en": "Casa Grande",
+      "slug": "casa-grande-pe130208"
+    },
+    "code": {
+      "id": "PE130208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.586",
+      "lon": "-79.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chicama",
+      "en": "Chicama",
+      "slug": "chicama-pe130202"
+    },
+    "code": {
+      "id": "PE130202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.781",
+      "lon": "-79.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chocope",
+      "en": "Chocope",
+      "slug": "chocope-pe130203"
+    },
+    "code": {
+      "id": "PE130203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.785",
+      "lon": "-79.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Magdalena de Cao",
+      "en": "Magdalena de Cao",
+      "slug": "magdalena-de-cao-pe130204"
+    },
+    "code": {
+      "id": "PE130204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.869",
+      "lon": "-79.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paijan",
+      "en": "Paijan",
+      "slug": "paijan-pe130205"
+    },
+    "code": {
+      "id": "PE130205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.738",
+      "lon": "-79.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Razuri",
+      "en": "Razuri",
+      "slug": "razuri-pe130206"
+    },
+    "code": {
+      "id": "PE130206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.687",
+      "lon": "-79.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Cao",
+      "en": "Santiago de Cao",
+      "slug": "santiago-de-cao-pe130207"
+    },
+    "code": {
+      "id": "PE130207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1302",
+      "level": 2,
+      "name": {
+        "local": "Ascope",
+        "en": "Ascope",
+        "slug": "ascope-pe1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1302",
+        "level": 2,
+        "name": {
+          "local": "Ascope",
+          "en": "Ascope",
+          "slug": "ascope-pe1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.919",
+      "lon": "-79.222"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

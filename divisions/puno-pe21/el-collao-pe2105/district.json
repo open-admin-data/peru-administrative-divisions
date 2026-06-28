@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE210502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capazo",
+      "en": "Capazo",
+      "slug": "capazo-pe210502"
+    },
+    "code": {
+      "id": "PE210502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2105",
+      "level": 2,
+      "name": {
+        "local": "El Collao",
+        "en": "El Collao",
+        "slug": "el-collao-pe2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2105",
+        "level": 2,
+        "name": {
+          "local": "El Collao",
+          "en": "El Collao",
+          "slug": "el-collao-pe2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.098",
+      "lon": "-69.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Conduriri",
+      "en": "Conduriri",
+      "slug": "conduriri-pe210505"
+    },
+    "code": {
+      "id": "PE210505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2105",
+      "level": 2,
+      "name": {
+        "local": "El Collao",
+        "en": "El Collao",
+        "slug": "el-collao-pe2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2105",
+        "level": 2,
+        "name": {
+          "local": "El Collao",
+          "en": "El Collao",
+          "slug": "el-collao-pe2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.568",
+      "lon": "-69.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilave",
+      "en": "Ilave",
+      "slug": "ilave-pe210501"
+    },
+    "code": {
+      "id": "PE210501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2105",
+      "level": 2,
+      "name": {
+        "local": "El Collao",
+        "en": "El Collao",
+        "slug": "el-collao-pe2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2105",
+        "level": 2,
+        "name": {
+          "local": "El Collao",
+          "en": "El Collao",
+          "slug": "el-collao-pe2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.235",
+      "lon": "-69.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pilcuyo",
+      "en": "Pilcuyo",
+      "slug": "pilcuyo-pe210503"
+    },
+    "code": {
+      "id": "PE210503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2105",
+      "level": 2,
+      "name": {
+        "local": "El Collao",
+        "en": "El Collao",
+        "slug": "el-collao-pe2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2105",
+        "level": 2,
+        "name": {
+          "local": "El Collao",
+          "en": "El Collao",
+          "slug": "el-collao-pe2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.09",
+      "lon": "-69.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe210504"
+    },
+    "code": {
+      "id": "PE210504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2105",
+      "level": 2,
+      "name": {
+        "local": "El Collao",
+        "en": "El Collao",
+        "slug": "el-collao-pe2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2105",
+        "level": 2,
+        "name": {
+          "local": "El Collao",
+          "en": "El Collao",
+          "slug": "el-collao-pe2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.852",
+      "lon": "-69.823"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

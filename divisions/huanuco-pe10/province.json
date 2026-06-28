@@ -1,0 +1,519 @@
+[
+  {
+    "id": "PE1002",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ambo",
+      "en": "Ambo",
+      "slug": "ambo-pe1002"
+    },
+    "code": {
+      "id": "PE1002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.223",
+      "lon": "-76.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1003",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Dos de Mayo",
+      "en": "Dos de Mayo",
+      "slug": "dos-de-mayo-pe1003"
+    },
+    "code": {
+      "id": "PE1003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.7",
+      "lon": "-76.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1004",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huacaybamba",
+      "en": "Huacaybamba",
+      "slug": "huacaybamba-pe1004"
+    },
+    "code": {
+      "id": "PE1004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.003",
+      "lon": "-76.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1005",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huamalies",
+      "en": "Huamalies",
+      "slug": "huamalies-pe1005"
+    },
+    "code": {
+      "id": "PE1005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.407",
+      "lon": "-76.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1001",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huanuco",
+      "en": "Huanuco",
+      "slug": "huanuco-pe1001"
+    },
+    "code": {
+      "id": "PE1001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.851",
+      "lon": "-76.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1010",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lauricocha",
+      "en": "Lauricocha",
+      "slug": "lauricocha-pe1010"
+    },
+    "code": {
+      "id": "PE1010",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.173",
+      "lon": "-76.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1006",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Leoncio Prado",
+      "en": "Leoncio Prado",
+      "slug": "leoncio-prado-pe1006"
+    },
+    "code": {
+      "id": "PE1006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.961",
+      "lon": "-76.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1007",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Marañon",
+      "en": "Maranon",
+      "slug": "maranon-pe1007"
+    },
+    "code": {
+      "id": "PE1007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.733",
+      "lon": "-76.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1008",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pachitea",
+      "en": "Pachitea",
+      "slug": "pachitea-pe1008"
+    },
+    "code": {
+      "id": "PE1008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.94",
+      "lon": "-75.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1009",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Puerto Inca",
+      "en": "Puerto Inca",
+      "slug": "puerto-inca-pe1009"
+    },
+    "code": {
+      "id": "PE1009",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.27",
+      "lon": "-74.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1011",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yarowilca",
+      "en": "Yarowilca",
+      "slug": "yarowilca-pe1011"
+    },
+    "code": {
+      "id": "PE1011",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.813",
+      "lon": "-76.608"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

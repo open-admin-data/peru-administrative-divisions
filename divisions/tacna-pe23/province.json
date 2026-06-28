@@ -1,0 +1,190 @@
+[
+  {
+    "id": "PE2302",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Candarave",
+      "en": "Candarave",
+      "slug": "candarave-pe2302"
+    },
+    "code": {
+      "id": "PE2302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.115",
+      "lon": "-70.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2303",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jorge Basadre",
+      "en": "Jorge Basadre",
+      "slug": "jorge-basadre-pe2303"
+    },
+    "code": {
+      "id": "PE2303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.585",
+      "lon": "-70.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2301",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe2301"
+    },
+    "code": {
+      "id": "PE2301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.872",
+      "lon": "-70.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2304",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tarata",
+      "en": "Tarata",
+      "slug": "tarata-pe2304"
+    },
+    "code": {
+      "id": "PE2304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.406",
+      "lon": "-69.942"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

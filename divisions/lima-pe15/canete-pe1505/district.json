@@ -1,0 +1,866 @@
+[
+  {
+    "id": "PE150502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asia",
+      "en": "Asia",
+      "slug": "asia-pe150502"
+    },
+    "code": {
+      "id": "PE150502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.804",
+      "lon": "-76.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calango",
+      "en": "Calango",
+      "slug": "calango-pe150503"
+    },
+    "code": {
+      "id": "PE150503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.466",
+      "lon": "-76.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cerro Azul",
+      "en": "Cerro Azul",
+      "slug": "cerro-azul-pe150504"
+    },
+    "code": {
+      "id": "PE150504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.967",
+      "lon": "-76.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilca",
+      "en": "Chilca",
+      "slug": "chilca-pe150505"
+    },
+    "code": {
+      "id": "PE150505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.419",
+      "lon": "-76.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coayllo",
+      "en": "Coayllo",
+      "slug": "coayllo-pe150506"
+    },
+    "code": {
+      "id": "PE150506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.652",
+      "lon": "-76.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Imperial",
+      "en": "Imperial",
+      "slug": "imperial-pe150507"
+    },
+    "code": {
+      "id": "PE150507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.041",
+      "lon": "-76.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lunahuana",
+      "en": "Lunahuana",
+      "slug": "lunahuana-pe150508"
+    },
+    "code": {
+      "id": "PE150508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.012",
+      "lon": "-76.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mala",
+      "en": "Mala",
+      "slug": "mala-pe150509"
+    },
+    "code": {
+      "id": "PE150509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.655",
+      "lon": "-76.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nuevo Imperial",
+      "en": "Nuevo Imperial",
+      "slug": "nuevo-imperial-pe150510"
+    },
+    "code": {
+      "id": "PE150510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.945",
+      "lon": "-76.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacaran",
+      "en": "Pacaran",
+      "slug": "pacaran-pe150511"
+    },
+    "code": {
+      "id": "PE150511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.895",
+      "lon": "-76.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150512",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quilmana",
+      "en": "Quilmana",
+      "slug": "quilmana-pe150512"
+    },
+    "code": {
+      "id": "PE150512",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.868",
+      "lon": "-76.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150513",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-pe150513"
+    },
+    "code": {
+      "id": "PE150513",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.616",
+      "lon": "-76.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150514",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-pe150514"
+    },
+    "code": {
+      "id": "PE150514",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.049",
+      "lon": "-76.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Vicente de Cañete",
+      "en": "San Vicente de Canete",
+      "slug": "san-vicente-de-canete-pe150501"
+    },
+    "code": {
+      "id": "PE150501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.19",
+      "lon": "-76.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150515",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz de Flores",
+      "en": "Santa Cruz de Flores",
+      "slug": "santa-cruz-de-flores-pe150515"
+    },
+    "code": {
+      "id": "PE150515",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.562",
+      "lon": "-76.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150516",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zuñiga",
+      "en": "Zuniga",
+      "slug": "zuniga-pe150516"
+    },
+    "code": {
+      "id": "PE150516",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1505",
+      "level": 2,
+      "name": {
+        "local": "Cañete",
+        "en": "Canete",
+        "slug": "canete-pe1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1505",
+        "level": 2,
+        "name": {
+          "local": "Cañete",
+          "en": "Canete",
+          "slug": "canete-pe1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.839",
+      "lon": "-76.02"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

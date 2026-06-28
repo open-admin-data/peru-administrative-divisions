@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE150602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atavillos Alto",
+      "en": "Atavillos Alto",
+      "slug": "atavillos-alto-pe150602"
+    },
+    "code": {
+      "id": "PE150602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.278",
+      "lon": "-76.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atavillos Bajo",
+      "en": "Atavillos Bajo",
+      "slug": "atavillos-bajo-pe150603"
+    },
+    "code": {
+      "id": "PE150603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.348",
+      "lon": "-76.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aucallama",
+      "en": "Aucallama",
+      "slug": "aucallama-pe150604"
+    },
+    "code": {
+      "id": "PE150604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.526",
+      "lon": "-77.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chancay",
+      "en": "Chancay",
+      "slug": "chancay-pe150605"
+    },
+    "code": {
+      "id": "PE150605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.5",
+      "lon": "-77.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaral",
+      "en": "Huaral",
+      "slug": "huaral-pe150601"
+    },
+    "code": {
+      "id": "PE150601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.405",
+      "lon": "-77.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ihuari",
+      "en": "Ihuari",
+      "slug": "ihuari-pe150606"
+    },
+    "code": {
+      "id": "PE150606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.213",
+      "lon": "-76.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lampian",
+      "en": "Lampian",
+      "slug": "lampian-pe150607"
+    },
+    "code": {
+      "id": "PE150607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.242",
+      "lon": "-76.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacaraos",
+      "en": "Pacaraos",
+      "slug": "pacaraos-pe150608"
+    },
+    "code": {
+      "id": "PE150608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.14",
+      "lon": "-76.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel de Acos",
+      "en": "San Miguel de Acos",
+      "slug": "san-miguel-de-acos-pe150609"
+    },
+    "code": {
+      "id": "PE150609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.294",
+      "lon": "-76.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz de Andamarca",
+      "en": "Santa Cruz de Andamarca",
+      "slug": "santa-cruz-de-andamarca-pe150610"
+    },
+    "code": {
+      "id": "PE150610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.139",
+      "lon": "-76.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sumbilca",
+      "en": "Sumbilca",
+      "slug": "sumbilca-pe150611"
+    },
+    "code": {
+      "id": "PE150611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.394",
+      "lon": "-76.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150612",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Veintisiete de Noviembre",
+      "en": "Veintisiete de Noviembre",
+      "slug": "veintisiete-de-noviembre-pe150612"
+    },
+    "code": {
+      "id": "PE150612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1506",
+      "level": 2,
+      "name": {
+        "local": "Huaral",
+        "en": "Huaral",
+        "slug": "huaral-pe1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1506",
+        "level": 2,
+        "name": {
+          "local": "Huaral",
+          "en": "Huaral",
+          "slug": "huaral-pe1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.155",
+      "lon": "-76.774"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

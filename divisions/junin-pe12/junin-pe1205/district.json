@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE120502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carhuamayo",
+      "en": "Carhuamayo",
+      "slug": "carhuamayo-pe120502"
+    },
+    "code": {
+      "id": "PE120502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1205",
+      "level": 2,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1205",
+        "level": 2,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.913",
+      "lon": "-76.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe120501"
+    },
+    "code": {
+      "id": "PE120501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1205",
+      "level": 2,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1205",
+        "level": 2,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.167",
+      "lon": "-75.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ondores",
+      "en": "Ondores",
+      "slug": "ondores-pe120503"
+    },
+    "code": {
+      "id": "PE120503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1205",
+      "level": 2,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1205",
+        "level": 2,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.065",
+      "lon": "-76.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ulcumayo",
+      "en": "Ulcumayo",
+      "slug": "ulcumayo-pe120504"
+    },
+    "code": {
+      "id": "PE120504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1205",
+      "level": 2,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1205",
+        "level": 2,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.936",
+      "lon": "-75.73"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

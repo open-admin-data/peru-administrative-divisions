@@ -1,0 +1,47 @@
+{
+  "id": "PE0613",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Santa Cruz",
+    "en": "Santa Cruz",
+    "slug": "santa-cruz-pe0613"
+  },
+  "code": {
+    "id": "PE0613",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE06",
+    "level": 1,
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.689",
+    "lon": "-78.985"
+  },
+  "metadata": {},
+  "source": {}
+}

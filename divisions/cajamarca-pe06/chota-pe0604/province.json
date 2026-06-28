@@ -1,0 +1,47 @@
+{
+  "id": "PE0604",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chota",
+    "en": "Chota",
+    "slug": "chota-pe0604"
+  },
+  "code": {
+    "id": "PE0604",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE06",
+    "level": 1,
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.383",
+    "lon": "-79.18"
+  },
+  "metadata": {},
+  "source": {}
+}

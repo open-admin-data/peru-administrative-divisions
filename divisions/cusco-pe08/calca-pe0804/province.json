@@ -1,0 +1,47 @@
+{
+  "id": "PE0804",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Calca",
+    "en": "Calca",
+    "slug": "calca-pe0804"
+  },
+  "code": {
+    "id": "PE0804",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.041",
+    "lon": "-72.038"
+  },
+  "metadata": {},
+  "source": {}
+}

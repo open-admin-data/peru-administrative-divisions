@@ -1,0 +1,400 @@
+# Huanuco — Peru Administrative Divisions
+
+> 11 provinces, 84 districts
+> Code: PE10
+> Coordinates: -9.397, -76.303
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Ambo
+
+Code: PE1002, Coordinates: -10.223, -76.242
+Districts: 8
+
+#### Ambo
+
+Code: PE100201, Coordinates: -10.153, -76.134
+
+#### Cayna
+
+Code: PE100202, Coordinates: -10.211, -76.382
+
+#### Colpas
+
+Code: PE100203, Coordinates: -10.235, -76.477
+
+#### Conchamarca
+
+Code: PE100204, Coordinates: -10.051, -76.144
+
+#### Huacar
+
+Code: PE100205, Coordinates: -10.204, -76.277
+
+#### San Francisco
+
+Code: PE100206, Coordinates: -10.334, -76.285
+
+#### San Rafael
+
+Code: PE100207, Coordinates: -10.338, -76.148
+
+#### Tomay Kichwa
+
+Code: PE100208, Coordinates: -10.063, -76.191
+
+### Dos de Mayo
+
+Code: PE1003, Coordinates: -9.7, -76.832
+Districts: 9
+
+#### Chuquis
+
+Code: PE100307, Coordinates: -9.654, -76.629
+
+#### La Union
+
+Code: PE100301, Coordinates: -9.907, -76.787
+
+#### Marias
+
+Code: PE100311, Coordinates: -9.548, -76.468
+
+#### Pachas
+
+Code: PE100313, Coordinates: -9.705, -76.85
+
+#### Quivilla
+
+Code: PE100316, Coordinates: -9.579, -76.706
+
+#### Ripan
+
+Code: PE100317, Coordinates: -9.8, -76.841
+
+#### Shunqui
+
+Code: PE100321, Coordinates: -9.75, -76.812
+
+#### Sillapata
+
+Code: PE100322, Coordinates: -9.799, -76.771
+
+#### Yanas
+
+Code: PE100323, Coordinates: -9.704, -76.739
+
+### Huacaybamba
+
+Code: PE1004, Coordinates: -9.003, -76.842
+Districts: 4
+
+#### Canchabamba
+
+Code: PE100402, Coordinates: -8.855, -77.108
+
+#### Cochabamba
+
+Code: PE100403, Coordinates: -9.112, -76.591
+
+#### Huacaybamba
+
+Code: PE100401, Coordinates: -8.954, -76.805
+
+#### Pinra
+
+Code: PE100404, Coordinates: -8.923, -77.012
+
+### Huamalies
+
+Code: PE1005, Coordinates: -9.407, -76.625
+Districts: 11
+
+#### Arancay
+
+Code: PE100502, Coordinates: -9.123, -76.751
+
+#### Chavin de Pariarca
+
+Code: PE100503, Coordinates: -9.426, -76.757
+
+#### Jacas Grande
+
+Code: PE100504, Coordinates: -9.515, -76.671
+
+#### Jircan
+
+Code: PE100505, Coordinates: -9.216, -76.638
+
+#### Llata
+
+Code: PE100501, Coordinates: -9.638, -76.944
+
+#### Miraflores
+
+Code: PE100506, Coordinates: -9.439, -76.894
+
+#### Monzon
+
+Code: PE100507, Coordinates: -9.341, -76.396
+
+#### Punchao
+
+Code: PE100508, Coordinates: -9.431, -76.853
+
+#### Puños (Punos)
+
+Code: PE100509, Coordinates: -9.492, -76.9
+
+#### Singa
+
+Code: PE100510, Coordinates: -9.354, -76.837
+
+#### Tantamayo
+
+Code: PE100511, Coordinates: -9.373, -76.666
+
+### Huanuco
+
+Code: PE1001, Coordinates: -9.851, -76.283
+Districts: 13
+
+#### Amarilis
+
+Code: PE100102, Coordinates: -9.951, -76.18
+
+#### Chinchao
+
+Code: PE100103, Coordinates: -9.653, -76.147
+
+#### Churubamba
+
+Code: PE100104, Coordinates: -9.701, -76.261
+
+#### Huanuco
+
+Code: PE100101, Coordinates: -9.88, -76.234
+
+#### Margos
+
+Code: PE100105, Coordinates: -10.078, -76.549
+
+#### Pillco Marca
+
+Code: PE100111, Coordinates: -10.046, -76.27
+
+#### Quisqui (Kichki)
+
+Code: PE100106, Coordinates: -9.869, -76.422
+
+#### San Francisco de Cayran
+
+Code: PE100107, Coordinates: -9.998, -76.327
+
+#### San Pablo de Pillao
+
+Code: PE100113, Coordinates: -9.696, -75.954
+
+#### San Pedro de Chaulan
+
+Code: PE100108, Coordinates: -10.093, -76.411
+
+#### Santa Maria del Valle
+
+Code: PE100109, Coordinates: -9.788, -76.361
+
+#### Yacus
+
+Code: PE100112, Coordinates: -9.947, -76.516
+
+#### Yarumayo
+
+Code: PE100110, Coordinates: -9.962, -76.451
+
+### Lauricocha
+
+Code: PE1010, Coordinates: -10.173, -76.722
+Districts: 7
+
+#### Baños (Banos)
+
+Code: PE101002, Coordinates: -10.11, -76.798
+
+#### Jesus
+
+Code: PE101001, Coordinates: -10.213, -76.75
+
+#### Jivia
+
+Code: PE101003, Coordinates: -10.034, -76.659
+
+#### Queropalca
+
+Code: PE101004, Coordinates: -10.192, -76.862
+
+#### Rondos
+
+Code: PE101005, Coordinates: -9.959, -76.712
+
+#### San Francisco de Asis
+
+Code: PE101006, Coordinates: -9.977, -76.629
+
+#### San Miguel de Cauri
+
+Code: PE101007, Coordinates: -10.288, -76.631
+
+### Leoncio Prado
+
+Code: PE1006, Coordinates: -8.961, -76.062
+Districts: 10
+
+#### Castillo Grande
+
+Code: PE100608, Coordinates: -9.217, -76.027
+
+#### Daniel Alomia Robles
+
+Code: PE100602, Coordinates: -9.39, -75.744
+
+#### Hermilio Valdizan
+
+Code: PE100603, Coordinates: -9.139, -75.883
+
+#### Jose Crespo y Castillo
+
+Code: PE100604, Coordinates: -8.851, -76.074
+
+#### Luyando
+
+Code: PE100605, Coordinates: -9.241, -75.968
+
+#### Mariano Damaso Beraun
+
+Code: PE100606, Coordinates: -9.395, -76.025
+
+#### Pucayacu
+
+Code: PE100607, Coordinates: -8.574, -76.095
+
+#### Pueblo Nuevo
+
+Code: PE100609, Coordinates: -9.082, -75.965
+
+#### Rupa-Rupa
+
+Code: PE100601, Coordinates: -9.199, -76.131
+
+#### Santo Domingo de Anda
+
+Code: PE100610, Coordinates: -8.97, -75.959
+
+### Marañon (Maranon)
+
+Code: PE1007, Coordinates: -8.733, -76.741
+Districts: 5
+
+#### Cholon
+
+Code: PE100702, Coordinates: -8.647, -76.745
+
+#### Huacrachuco
+
+Code: PE100701, Coordinates: -8.606, -77.173
+
+#### La Morada
+
+Code: PE100704, Coordinates: -8.842, -76.314
+
+#### San Buenaventura
+
+Code: PE100703, Coordinates: -8.776, -77.17
+
+#### Santa Rosa de Alto Yanajanca
+
+Code: PE100705, Coordinates: -8.776, -76.511
+
+### Pachitea
+
+Code: PE1008, Coordinates: -9.94, -75.894
+Districts: 4
+
+#### Chaglla
+
+Code: PE100802, Coordinates: -9.709, -75.772
+
+#### Molino
+
+Code: PE100803, Coordinates: -9.999, -76.057
+
+#### Panao
+
+Code: PE100801, Coordinates: -10.16, -75.88
+
+#### Umari
+
+Code: PE100804, Coordinates: -9.873, -76.026
+
+### Puerto Inca
+
+Code: PE1009, Coordinates: -9.27, -74.931
+Districts: 5
+
+#### Codo del Pozuzo
+
+Code: PE100902, Coordinates: -9.64, -75.48
+
+#### Honoria
+
+Code: PE100903, Coordinates: -8.715, -74.687
+
+#### Puerto Inca
+
+Code: PE100901, Coordinates: -9.289, -74.945
+
+#### Tournavista
+
+Code: PE100904, Coordinates: -9.024, -74.922
+
+#### Yuyapichis
+
+Code: PE100905, Coordinates: -9.627, -74.998
+
+### Yarowilca
+
+Code: PE1011, Coordinates: -9.813, -76.608
+Districts: 8
+
+#### Aparicio Pomares
+
+Code: PE101104, Coordinates: -9.723, -76.566
+
+#### Cahuac
+
+Code: PE101102, Coordinates: -9.867, -76.651
+
+#### Chacabamba
+
+Code: PE101103, Coordinates: -9.901, -76.631
+
+#### Chavinillo
+
+Code: PE101101, Coordinates: -9.808, -76.543
+
+#### Choras
+
+Code: PE101108, Coordinates: -9.914, -76.572
+
+#### Jacas Chico
+
+Code: PE101105, Coordinates: -9.875, -76.51
+
+#### Obas
+
+Code: PE101106, Coordinates: -9.836, -76.687
+
+#### Pampamarca
+
+Code: PE101107, Coordinates: -9.768, -76.716
+

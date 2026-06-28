@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE030602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anco-Huallo",
+      "en": "Anco-Huallo",
+      "slug": "anco-huallo-pe030602"
+    },
+    "code": {
+      "id": "PE030602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.547",
+      "lon": "-73.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chincheros",
+      "en": "Chincheros",
+      "slug": "chincheros-pe030601"
+    },
+    "code": {
+      "id": "PE030601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.519",
+      "lon": "-73.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cocharcas",
+      "en": "Cocharcas",
+      "slug": "cocharcas-pe030603"
+    },
+    "code": {
+      "id": "PE030603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.619",
+      "lon": "-73.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Porvenir",
+      "en": "El Porvenir",
+      "slug": "el-porvenir-pe030610"
+    },
+    "code": {
+      "id": "PE030610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.389",
+      "lon": "-73.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaccana",
+      "en": "Huaccana",
+      "slug": "huaccana-pe030604"
+    },
+    "code": {
+      "id": "PE030604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.338",
+      "lon": "-73.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Los Chankas",
+      "en": "Los Chankas",
+      "slug": "los-chankas-pe030611"
+    },
+    "code": {
+      "id": "PE030611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.39",
+      "lon": "-73.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocobamba",
+      "en": "Ocobamba",
+      "slug": "ocobamba-pe030605"
+    },
+    "code": {
+      "id": "PE030605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.5",
+      "lon": "-73.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ongoy",
+      "en": "Ongoy",
+      "slug": "ongoy-pe030606"
+    },
+    "code": {
+      "id": "PE030606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.414",
+      "lon": "-73.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ranracancha",
+      "en": "Ranracancha",
+      "slug": "ranracancha-pe030608"
+    },
+    "code": {
+      "id": "PE030608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.551",
+      "lon": "-73.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rocchacc",
+      "en": "Rocchacc",
+      "slug": "rocchacc-pe030609"
+    },
+    "code": {
+      "id": "PE030609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.458",
+      "lon": "-73.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uranmarca",
+      "en": "Uranmarca",
+      "slug": "uranmarca-pe030607"
+    },
+    "code": {
+      "id": "PE030607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0306",
+      "level": 2,
+      "name": {
+        "local": "Chincheros",
+        "en": "Chincheros",
+        "slug": "chincheros-pe0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0306",
+        "level": 2,
+        "name": {
+          "local": "Chincheros",
+          "en": "Chincheros",
+          "slug": "chincheros-pe0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.665",
+      "lon": "-73.657"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE2501",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Coronel Portillo",
+    "en": "Coronel Portillo",
+    "slug": "coronel-portillo-pe2501"
+  },
+  "code": {
+    "id": "PE2501",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE25",
+    "level": 1,
+    "name": {
+      "local": "Ucayali",
+      "en": "Ucayali",
+      "slug": "ucayali-pe25"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.678",
+    "lon": "-73.896"
+  },
+  "metadata": {},
+  "source": {}
+}

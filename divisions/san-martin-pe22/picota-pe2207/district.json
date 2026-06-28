@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE220702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-pe220702"
+    },
+    "code": {
+      "id": "PE220702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.747",
+      "lon": "-76.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caspisapa",
+      "en": "Caspisapa",
+      "slug": "caspisapa-pe220703"
+    },
+    "code": {
+      "id": "PE220703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.917",
+      "lon": "-76.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Picota",
+      "en": "Picota",
+      "slug": "picota-pe220701"
+    },
+    "code": {
+      "id": "PE220701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.97",
+      "lon": "-76.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pilluana",
+      "en": "Pilluana",
+      "slug": "pilluana-pe220704"
+    },
+    "code": {
+      "id": "PE220704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.761",
+      "lon": "-76.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucacaca",
+      "en": "Pucacaca",
+      "slug": "pucacaca-pe220705"
+    },
+    "code": {
+      "id": "PE220705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.825",
+      "lon": "-76.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Cristobal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-pe220706"
+    },
+    "code": {
+      "id": "PE220706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.975",
+      "lon": "-76.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Hilarion",
+      "en": "San Hilarion",
+      "slug": "san-hilarion-pe220707"
+    },
+    "code": {
+      "id": "PE220707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.935",
+      "lon": "-76.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shamboyacu",
+      "en": "Shamboyacu",
+      "slug": "shamboyacu-pe220708"
+    },
+    "code": {
+      "id": "PE220708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.056",
+      "lon": "-76.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220709",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tingo de Ponasa",
+      "en": "Tingo de Ponasa",
+      "slug": "tingo-de-ponasa-pe220709"
+    },
+    "code": {
+      "id": "PE220709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.983",
+      "lon": "-76.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220710",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tres Unidos",
+      "en": "Tres Unidos",
+      "slug": "tres-unidos-pe220710"
+    },
+    "code": {
+      "id": "PE220710",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2207",
+      "level": 2,
+      "name": {
+        "local": "Picota",
+        "en": "Picota",
+        "slug": "picota-pe2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2207",
+        "level": 2,
+        "name": {
+          "local": "Picota",
+          "en": "Picota",
+          "slug": "picota-pe2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.81",
+      "lon": "-76.146"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

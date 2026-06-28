@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE160301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nauta",
+      "en": "Nauta",
+      "slug": "nauta-pe160301"
+    },
+    "code": {
+      "id": "PE160301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1603",
+      "level": 2,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe1603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1603",
+        "level": 2,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe1603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.423",
+      "lon": "-74.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parinari",
+      "en": "Parinari",
+      "slug": "parinari-pe160302"
+    },
+    "code": {
+      "id": "PE160302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1603",
+      "level": 2,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe1603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1603",
+        "level": 2,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe1603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.833",
+      "lon": "-74.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tigre",
+      "en": "Tigre",
+      "slug": "tigre-pe160303"
+    },
+    "code": {
+      "id": "PE160303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1603",
+      "level": 2,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe1603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1603",
+        "level": 2,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe1603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.055",
+      "lon": "-75.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Trompeteros",
+      "en": "Trompeteros",
+      "slug": "trompeteros-pe160304"
+    },
+    "code": {
+      "id": "PE160304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1603",
+      "level": 2,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe1603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1603",
+        "level": 2,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe1603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.1",
+      "lon": "-75.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urarinas",
+      "en": "Urarinas",
+      "slug": "urarinas-pe160305"
+    },
+    "code": {
+      "id": "PE160305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1603",
+      "level": 2,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe1603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1603",
+        "level": 2,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe1603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.291",
+      "lon": "-75.447"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

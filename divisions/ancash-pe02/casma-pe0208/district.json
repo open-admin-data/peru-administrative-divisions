@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE020802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buena Vista Alta",
+      "en": "Buena Vista Alta",
+      "slug": "buena-vista-alta-pe020802"
+    },
+    "code": {
+      "id": "PE020802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0208",
+      "level": 2,
+      "name": {
+        "local": "Casma",
+        "en": "Casma",
+        "slug": "casma-pe0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0208",
+        "level": 2,
+        "name": {
+          "local": "Casma",
+          "en": "Casma",
+          "slug": "casma-pe0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.373",
+      "lon": "-78.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Casma",
+      "en": "Casma",
+      "slug": "casma-pe020801"
+    },
+    "code": {
+      "id": "PE020801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0208",
+      "level": 2,
+      "name": {
+        "local": "Casma",
+        "en": "Casma",
+        "slug": "casma-pe0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0208",
+        "level": 2,
+        "name": {
+          "local": "Casma",
+          "en": "Casma",
+          "slug": "casma-pe0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.498",
+      "lon": "-78.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Comandante Noel",
+      "en": "Comandante Noel",
+      "slug": "comandante-noel-pe020803"
+    },
+    "code": {
+      "id": "PE020803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0208",
+      "level": 2,
+      "name": {
+        "local": "Casma",
+        "en": "Casma",
+        "slug": "casma-pe0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0208",
+        "level": 2,
+        "name": {
+          "local": "Casma",
+          "en": "Casma",
+          "slug": "casma-pe0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.509",
+      "lon": "-78.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yautan",
+      "en": "Yautan",
+      "slug": "yautan-pe020804"
+    },
+    "code": {
+      "id": "PE020804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0208",
+      "level": 2,
+      "name": {
+        "local": "Casma",
+        "en": "Casma",
+        "slug": "casma-pe0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0208",
+        "level": 2,
+        "name": {
+          "local": "Casma",
+          "en": "Casma",
+          "slug": "casma-pe0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.508",
+      "lon": "-78.04"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

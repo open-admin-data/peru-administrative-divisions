@@ -1,0 +1,34 @@
+{
+  "id": "PE02",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ancash",
+    "en": "Ancash",
+    "slug": "ancash-pe02"
+  },
+  "code": {
+    "id": "PE02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 20,
+    "district": 166
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.418",
+    "lon": "-77.674"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/ancash-pe02/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

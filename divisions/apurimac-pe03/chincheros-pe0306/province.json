@@ -1,0 +1,47 @@
+{
+  "id": "PE0306",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chincheros",
+    "en": "Chincheros",
+    "slug": "chincheros-pe0306"
+  },
+  "code": {
+    "id": "PE0306",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE03",
+    "level": 1,
+    "name": {
+      "local": "Apurimac",
+      "en": "Apurimac",
+      "slug": "apurimac-pe03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.454",
+    "lon": "-73.649"
+  },
+  "metadata": {},
+  "source": {}
+}

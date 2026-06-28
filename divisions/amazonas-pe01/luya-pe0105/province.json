@@ -1,0 +1,47 @@
+{
+  "id": "PE0105",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Luya",
+    "en": "Luya",
+    "slug": "luya-pe0105"
+  },
+  "code": {
+    "id": "PE0105",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE01",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.324",
+    "lon": "-78.133"
+  },
+  "metadata": {},
+  "source": {}
+}

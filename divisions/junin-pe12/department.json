@@ -1,0 +1,34 @@
+{
+  "id": "PE12",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Junin",
+    "en": "Junin",
+    "slug": "junin-pe12"
+  },
+  "code": {
+    "id": "PE12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 9,
+    "district": 123
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.669",
+    "lon": "-74.906"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/junin-pe12/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE220402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Saposoa",
+      "en": "Alto Saposoa",
+      "slug": "alto-saposoa-pe220402"
+    },
+    "code": {
+      "id": "PE220402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2204",
+      "level": 2,
+      "name": {
+        "local": "Huallaga",
+        "en": "Huallaga",
+        "slug": "huallaga-pe2204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2204",
+        "level": 2,
+        "name": {
+          "local": "Huallaga",
+          "en": "Huallaga",
+          "slug": "huallaga-pe2204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.592",
+      "lon": "-76.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Eslabon",
+      "en": "El Eslabon",
+      "slug": "el-eslabon-pe220403"
+    },
+    "code": {
+      "id": "PE220403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2204",
+      "level": 2,
+      "name": {
+        "local": "Huallaga",
+        "en": "Huallaga",
+        "slug": "huallaga-pe2204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2204",
+        "level": 2,
+        "name": {
+          "local": "Huallaga",
+          "en": "Huallaga",
+          "slug": "huallaga-pe2204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.982",
+      "lon": "-76.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Piscoyacu",
+      "en": "Piscoyacu",
+      "slug": "piscoyacu-pe220404"
+    },
+    "code": {
+      "id": "PE220404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2204",
+      "level": 2,
+      "name": {
+        "local": "Huallaga",
+        "en": "Huallaga",
+        "slug": "huallaga-pe2204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2204",
+        "level": 2,
+        "name": {
+          "local": "Huallaga",
+          "en": "Huallaga",
+          "slug": "huallaga-pe2204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.017",
+      "lon": "-76.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sacanche",
+      "en": "Sacanche",
+      "slug": "sacanche-pe220405"
+    },
+    "code": {
+      "id": "PE220405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2204",
+      "level": 2,
+      "name": {
+        "local": "Huallaga",
+        "en": "Huallaga",
+        "slug": "huallaga-pe2204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2204",
+        "level": 2,
+        "name": {
+          "local": "Huallaga",
+          "en": "Huallaga",
+          "slug": "huallaga-pe2204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.103",
+      "lon": "-76.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saposoa",
+      "en": "Saposoa",
+      "slug": "saposoa-pe220401"
+    },
+    "code": {
+      "id": "PE220401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2204",
+      "level": 2,
+      "name": {
+        "local": "Huallaga",
+        "en": "Huallaga",
+        "slug": "huallaga-pe2204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2204",
+        "level": 2,
+        "name": {
+          "local": "Huallaga",
+          "en": "Huallaga",
+          "slug": "huallaga-pe2204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.862",
+      "lon": "-76.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tingo de Saposoa",
+      "en": "Tingo de Saposoa",
+      "slug": "tingo-de-saposoa-pe220406"
+    },
+    "code": {
+      "id": "PE220406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2204",
+      "level": 2,
+      "name": {
+        "local": "Huallaga",
+        "en": "Huallaga",
+        "slug": "huallaga-pe2204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2204",
+        "level": 2,
+        "name": {
+          "local": "Huallaga",
+          "en": "Huallaga",
+          "slug": "huallaga-pe2204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.068",
+      "lon": "-76.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

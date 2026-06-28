@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PE030701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuquibambilla",
+      "en": "Chuquibambilla",
+      "slug": "chuquibambilla-pe030701"
+    },
+    "code": {
+      "id": "PE030701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.104",
+      "lon": "-72.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030714",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curasco",
+      "en": "Curasco",
+      "slug": "curasco-pe030714"
+    },
+    "code": {
+      "id": "PE030714",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.104",
+      "lon": "-72.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curpahuasi",
+      "en": "Curpahuasi",
+      "slug": "curpahuasi-pe030702"
+    },
+    "code": {
+      "id": "PE030702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.966",
+      "lon": "-72.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gamarra",
+      "en": "Gamarra",
+      "slug": "gamarra-pe030703"
+    },
+    "code": {
+      "id": "PE030703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.848",
+      "lon": "-72.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllati",
+      "en": "Huayllati",
+      "slug": "huayllati-pe030704"
+    },
+    "code": {
+      "id": "PE030704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.957",
+      "lon": "-72.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mamara",
+      "en": "Mamara",
+      "slug": "mamara-pe030705"
+    },
+    "code": {
+      "id": "PE030705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.214",
+      "lon": "-72.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Micaela Bastidas",
+      "en": "Micaela Bastidas",
+      "slug": "micaela-bastidas-pe030706"
+    },
+    "code": {
+      "id": "PE030706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.135",
+      "lon": "-72.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pataypampa",
+      "en": "Pataypampa",
+      "slug": "pataypampa-pe030707"
+    },
+    "code": {
+      "id": "PE030707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.222",
+      "lon": "-72.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Progreso",
+      "en": "Progreso",
+      "slug": "progreso-pe030708"
+    },
+    "code": {
+      "id": "PE030708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.104",
+      "lon": "-72.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030709",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-pe030709"
+    },
+    "code": {
+      "id": "PE030709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.179",
+      "lon": "-72.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030710",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe030710"
+    },
+    "code": {
+      "id": "PE030710",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.122",
+      "lon": "-72.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030711",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Turpay",
+      "en": "Turpay",
+      "slug": "turpay-pe030711"
+    },
+    "code": {
+      "id": "PE030711",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.221",
+      "lon": "-72.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030712",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilcabamba",
+      "en": "Vilcabamba",
+      "slug": "vilcabamba-pe030712"
+    },
+    "code": {
+      "id": "PE030712",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.078",
+      "lon": "-72.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030713",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Virundo",
+      "en": "Virundo",
+      "slug": "virundo-pe030713"
+    },
+    "code": {
+      "id": "PE030713",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0307",
+      "level": 2,
+      "name": {
+        "local": "Grau",
+        "en": "Grau",
+        "slug": "grau-pe0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0307",
+        "level": 2,
+        "name": {
+          "local": "Grau",
+          "en": "Grau",
+          "slug": "grau-pe0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.293",
+      "lon": "-72.666"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

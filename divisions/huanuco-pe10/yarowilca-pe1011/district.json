@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE101104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aparicio Pomares",
+      "en": "Aparicio Pomares",
+      "slug": "aparicio-pomares-pe101104"
+    },
+    "code": {
+      "id": "PE101104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.723",
+      "lon": "-76.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cahuac",
+      "en": "Cahuac",
+      "slug": "cahuac-pe101102"
+    },
+    "code": {
+      "id": "PE101102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.867",
+      "lon": "-76.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chacabamba",
+      "en": "Chacabamba",
+      "slug": "chacabamba-pe101103"
+    },
+    "code": {
+      "id": "PE101103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.901",
+      "lon": "-76.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chavinillo",
+      "en": "Chavinillo",
+      "slug": "chavinillo-pe101101"
+    },
+    "code": {
+      "id": "PE101101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.808",
+      "lon": "-76.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Choras",
+      "en": "Choras",
+      "slug": "choras-pe101108"
+    },
+    "code": {
+      "id": "PE101108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.914",
+      "lon": "-76.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jacas Chico",
+      "en": "Jacas Chico",
+      "slug": "jacas-chico-pe101105"
+    },
+    "code": {
+      "id": "PE101105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.875",
+      "lon": "-76.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Obas",
+      "en": "Obas",
+      "slug": "obas-pe101106"
+    },
+    "code": {
+      "id": "PE101106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.836",
+      "lon": "-76.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampamarca",
+      "en": "Pampamarca",
+      "slug": "pampamarca-pe101107"
+    },
+    "code": {
+      "id": "PE101107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1011",
+      "level": 2,
+      "name": {
+        "local": "Yarowilca",
+        "en": "Yarowilca",
+        "slug": "yarowilca-pe1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1011",
+        "level": 2,
+        "name": {
+          "local": "Yarowilca",
+          "en": "Yarowilca",
+          "slug": "yarowilca-pe1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.768",
+      "lon": "-76.716"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

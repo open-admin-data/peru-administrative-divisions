@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE081102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caicay",
+      "en": "Caicay",
+      "slug": "caicay-pe081102"
+    },
+    "code": {
+      "id": "PE081102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0811",
+      "level": 2,
+      "name": {
+        "local": "Paucartambo",
+        "en": "Paucartambo",
+        "slug": "paucartambo-pe0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0811",
+        "level": 2,
+        "name": {
+          "local": "Paucartambo",
+          "en": "Paucartambo",
+          "slug": "paucartambo-pe0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.549",
+      "lon": "-71.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Challabamba",
+      "en": "Challabamba",
+      "slug": "challabamba-pe081103"
+    },
+    "code": {
+      "id": "PE081103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0811",
+      "level": 2,
+      "name": {
+        "local": "Paucartambo",
+        "en": "Paucartambo",
+        "slug": "paucartambo-pe0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0811",
+        "level": 2,
+        "name": {
+          "local": "Paucartambo",
+          "en": "Paucartambo",
+          "slug": "paucartambo-pe0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.121",
+      "lon": "-71.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colquepata",
+      "en": "Colquepata",
+      "slug": "colquepata-pe081104"
+    },
+    "code": {
+      "id": "PE081104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0811",
+      "level": 2,
+      "name": {
+        "local": "Paucartambo",
+        "en": "Paucartambo",
+        "slug": "paucartambo-pe0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0811",
+        "level": 2,
+        "name": {
+          "local": "Paucartambo",
+          "en": "Paucartambo",
+          "slug": "paucartambo-pe0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.425",
+      "lon": "-71.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancarani",
+      "en": "Huancarani",
+      "slug": "huancarani-pe081105"
+    },
+    "code": {
+      "id": "PE081105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0811",
+      "level": 2,
+      "name": {
+        "local": "Paucartambo",
+        "en": "Paucartambo",
+        "slug": "paucartambo-pe0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0811",
+        "level": 2,
+        "name": {
+          "local": "Paucartambo",
+          "en": "Paucartambo",
+          "slug": "paucartambo-pe0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.513",
+      "lon": "-71.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kosñipata",
+      "en": "Kosnipata",
+      "slug": "kosnipata-pe081106"
+    },
+    "code": {
+      "id": "PE081106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0811",
+      "level": 2,
+      "name": {
+        "local": "Paucartambo",
+        "en": "Paucartambo",
+        "slug": "paucartambo-pe0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0811",
+        "level": 2,
+        "name": {
+          "local": "Paucartambo",
+          "en": "Paucartambo",
+          "slug": "paucartambo-pe0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.113",
+      "lon": "-71.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucartambo",
+      "en": "Paucartambo",
+      "slug": "paucartambo-pe081101"
+    },
+    "code": {
+      "id": "PE081101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0811",
+      "level": 2,
+      "name": {
+        "local": "Paucartambo",
+        "en": "Paucartambo",
+        "slug": "paucartambo-pe0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0811",
+        "level": 2,
+        "name": {
+          "local": "Paucartambo",
+          "en": "Paucartambo",
+          "slug": "paucartambo-pe0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.308",
+      "lon": "-71.49"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

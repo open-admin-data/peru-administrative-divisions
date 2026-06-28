@@ -1,0 +1,47 @@
+{
+  "id": "PE1204",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Jauja",
+    "en": "Jauja",
+    "slug": "jauja-pe1204"
+  },
+  "code": {
+    "id": "PE1204",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE12",
+    "level": 1,
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.659",
+    "lon": "-75.477"
+  },
+  "metadata": {},
+  "source": {}
+}

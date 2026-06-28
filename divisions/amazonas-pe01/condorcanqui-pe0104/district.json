@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE010402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Cenepa",
+      "en": "El Cenepa",
+      "slug": "el-cenepa-pe010402"
+    },
+    "code": {
+      "id": "PE010402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0104",
+      "level": 2,
+      "name": {
+        "local": "Condorcanqui",
+        "en": "Condorcanqui",
+        "slug": "condorcanqui-pe0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0104",
+        "level": 2,
+        "name": {
+          "local": "Condorcanqui",
+          "en": "Condorcanqui",
+          "slug": "condorcanqui-pe0104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.051",
+      "lon": "-78.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nieva",
+      "en": "Nieva",
+      "slug": "nieva-pe010401"
+    },
+    "code": {
+      "id": "PE010401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0104",
+      "level": 2,
+      "name": {
+        "local": "Condorcanqui",
+        "en": "Condorcanqui",
+        "slug": "condorcanqui-pe0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0104",
+        "level": 2,
+        "name": {
+          "local": "Condorcanqui",
+          "en": "Condorcanqui",
+          "slug": "condorcanqui-pe0104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.899",
+      "lon": "-77.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rio Santiago",
+      "en": "Rio Santiago",
+      "slug": "rio-santiago-pe010403"
+    },
+    "code": {
+      "id": "PE010403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0104",
+      "level": 2,
+      "name": {
+        "local": "Condorcanqui",
+        "en": "Condorcanqui",
+        "slug": "condorcanqui-pe0104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0104",
+        "level": 2,
+        "name": {
+          "local": "Condorcanqui",
+          "en": "Condorcanqui",
+          "slug": "condorcanqui-pe0104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.754",
+      "lon": "-77.918"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

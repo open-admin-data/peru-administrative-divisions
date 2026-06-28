@@ -1,0 +1,942 @@
+[
+  {
+    "id": "PE0202",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Aija",
+      "en": "Aija",
+      "slug": "aija-pe0202"
+    },
+    "code": {
+      "id": "PE0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.768",
+      "lon": "-77.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0203",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Antonio Raymondi",
+      "en": "Antonio Raymondi",
+      "slug": "antonio-raymondi-pe0203"
+    },
+    "code": {
+      "id": "PE0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.136",
+      "lon": "-77.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0204",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Asuncion",
+      "en": "Asuncion",
+      "slug": "asuncion-pe0204"
+    },
+    "code": {
+      "id": "PE0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.19",
+      "lon": "-77.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0205",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bolognesi",
+      "en": "Bolognesi",
+      "slug": "bolognesi-pe0205"
+    },
+    "code": {
+      "id": "PE0205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.093",
+      "lon": "-77.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0206",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Carhuaz",
+      "en": "Carhuaz",
+      "slug": "carhuaz-pe0206"
+    },
+    "code": {
+      "id": "PE0206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.267",
+      "lon": "-77.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0207",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Carlos Fermin Fitzcarrald",
+      "en": "Carlos Fermin Fitzcarrald",
+      "slug": "carlos-fermin-fitzcarrald-pe0207"
+    },
+    "code": {
+      "id": "PE0207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.052",
+      "lon": "-77.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0208",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Casma",
+      "en": "Casma",
+      "slug": "casma-pe0208"
+    },
+    "code": {
+      "id": "PE0208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.498",
+      "lon": "-78.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0209",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Corongo",
+      "en": "Corongo",
+      "slug": "corongo-pe0209"
+    },
+    "code": {
+      "id": "PE0209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.563",
+      "lon": "-77.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0201",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaraz",
+      "en": "Huaraz",
+      "slug": "huaraz-pe0201"
+    },
+    "code": {
+      "id": "PE0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.574",
+      "lon": "-77.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0210",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huari",
+      "en": "Huari",
+      "slug": "huari-pe0210"
+    },
+    "code": {
+      "id": "PE0210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.456",
+      "lon": "-77.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0211",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huarmey",
+      "en": "Huarmey",
+      "slug": "huarmey-pe0211"
+    },
+    "code": {
+      "id": "PE0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.151",
+      "lon": "-77.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0212",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaylas",
+      "en": "Huaylas",
+      "slug": "huaylas-pe0212"
+    },
+    "code": {
+      "id": "PE0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.958",
+      "lon": "-77.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0213",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Luzuriaga",
+      "en": "Mariscal Luzuriaga",
+      "slug": "mariscal-luzuriaga-pe0213"
+    },
+    "code": {
+      "id": "PE0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.856",
+      "lon": "-77.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0214",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ocros",
+      "en": "Ocros",
+      "slug": "ocros-pe0214"
+    },
+    "code": {
+      "id": "PE0214",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.52",
+      "lon": "-77.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0215",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pallasca",
+      "en": "Pallasca",
+      "slug": "pallasca-pe0215"
+    },
+    "code": {
+      "id": "PE0215",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.372",
+      "lon": "-77.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0216",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pomabamba",
+      "en": "Pomabamba",
+      "slug": "pomabamba-pe0216"
+    },
+    "code": {
+      "id": "PE0216",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.715",
+      "lon": "-77.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0217",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Recuay",
+      "en": "Recuay",
+      "slug": "recuay-pe0217"
+    },
+    "code": {
+      "id": "PE0217",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.949",
+      "lon": "-77.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0218",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santa",
+      "en": "Santa",
+      "slug": "santa-pe0218"
+    },
+    "code": {
+      "id": "PE0218",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.004",
+      "lon": "-78.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0219",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sihuas",
+      "en": "Sihuas",
+      "slug": "sihuas-pe0219"
+    },
+    "code": {
+      "id": "PE0219",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.497",
+      "lon": "-77.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0220",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yungay",
+      "en": "Yungay",
+      "slug": "yungay-pe0220"
+    },
+    "code": {
+      "id": "PE0220",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.174",
+      "lon": "-77.685"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

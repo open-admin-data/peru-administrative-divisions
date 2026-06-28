@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "PE010102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asuncion",
+      "en": "Asuncion",
+      "slug": "asuncion-pe010102"
+    },
+    "code": {
+      "id": "PE010102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.995",
+      "lon": "-77.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balsas",
+      "en": "Balsas",
+      "slug": "balsas-pe010103"
+    },
+    "code": {
+      "id": "PE010103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.802",
+      "lon": "-77.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chachapoyas",
+      "en": "Chachapoyas",
+      "slug": "chachapoyas-pe010101"
+    },
+    "code": {
+      "id": "PE010101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.238",
+      "lon": "-77.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cheto",
+      "en": "Cheto",
+      "slug": "cheto-pe010104"
+    },
+    "code": {
+      "id": "PE010104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.293",
+      "lon": "-77.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chiliquin",
+      "en": "Chiliquin",
+      "slug": "chiliquin-pe010105"
+    },
+    "code": {
+      "id": "PE010105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.08",
+      "lon": "-77.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuquibamba",
+      "en": "Chuquibamba",
+      "slug": "chuquibamba-pe010106"
+    },
+    "code": {
+      "id": "PE010106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.927",
+      "lon": "-77.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Granada",
+      "en": "Granada",
+      "slug": "granada-pe010107"
+    },
+    "code": {
+      "id": "PE010107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.097",
+      "lon": "-77.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancas",
+      "en": "Huancas",
+      "slug": "huancas-pe010108"
+    },
+    "code": {
+      "id": "PE010108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.156",
+      "lon": "-77.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Jalca",
+      "en": "La Jalca",
+      "slug": "la-jalca-pe010109"
+    },
+    "code": {
+      "id": "PE010109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.492",
+      "lon": "-77.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leimebamba",
+      "en": "Leimebamba",
+      "slug": "leimebamba-pe010110"
+    },
+    "code": {
+      "id": "PE010110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.806",
+      "lon": "-77.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Levanto",
+      "en": "Levanto",
+      "slug": "levanto-pe010111"
+    },
+    "code": {
+      "id": "PE010111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.317",
+      "lon": "-77.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-pe010112"
+    },
+    "code": {
+      "id": "PE010112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.417",
+      "lon": "-77.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariscal Castilla",
+      "en": "Mariscal Castilla",
+      "slug": "mariscal-castilla-pe010113"
+    },
+    "code": {
+      "id": "PE010113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.582",
+      "lon": "-77.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molinopampa",
+      "en": "Molinopampa",
+      "slug": "molinopampa-pe010114"
+    },
+    "code": {
+      "id": "PE010114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.218",
+      "lon": "-77.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010115",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Montevideo",
+      "en": "Montevideo",
+      "slug": "montevideo-pe010115"
+    },
+    "code": {
+      "id": "PE010115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.628",
+      "lon": "-77.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010116",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olleros",
+      "en": "Olleros",
+      "slug": "olleros-pe010116"
+    },
+    "code": {
+      "id": "PE010116",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.003",
+      "lon": "-77.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010117",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quinjalca",
+      "en": "Quinjalca",
+      "slug": "quinjalca-pe010117"
+    },
+    "code": {
+      "id": "PE010117",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.099",
+      "lon": "-77.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010118",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco de Daguas",
+      "en": "San Francisco de Daguas",
+      "slug": "san-francisco-de-daguas-pe010118"
+    },
+    "code": {
+      "id": "PE010118",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.236",
+      "lon": "-77.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010119",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Isidro de Maino",
+      "en": "San Isidro de Maino",
+      "slug": "san-isidro-de-maino-pe010119"
+    },
+    "code": {
+      "id": "PE010119",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.349",
+      "lon": "-77.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010120",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soloco",
+      "en": "Soloco",
+      "slug": "soloco-pe010120"
+    },
+    "code": {
+      "id": "PE010120",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.309",
+      "lon": "-77.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010121",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sonche",
+      "en": "Sonche",
+      "slug": "sonche-pe010121"
+    },
+    "code": {
+      "id": "PE010121",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0101",
+      "level": 2,
+      "name": {
+        "local": "Chachapoyas",
+        "en": "Chachapoyas",
+        "slug": "chachapoyas-pe0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0101",
+        "level": 2,
+        "name": {
+          "local": "Chachapoyas",
+          "en": "Chachapoyas",
+          "slug": "chachapoyas-pe0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.174",
+      "lon": "-77.788"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

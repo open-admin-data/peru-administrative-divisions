@@ -1,0 +1,110 @@
+[
+  {
+    "id": "PE020402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acochaca",
+      "en": "Acochaca",
+      "slug": "acochaca-pe020402"
+    },
+    "code": {
+      "id": "PE020402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0204",
+      "level": 2,
+      "name": {
+        "local": "Asuncion",
+        "en": "Asuncion",
+        "slug": "asuncion-pe0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0204",
+        "level": 2,
+        "name": {
+          "local": "Asuncion",
+          "en": "Asuncion",
+          "slug": "asuncion-pe0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.104",
+      "lon": "-77.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chacas",
+      "en": "Chacas",
+      "slug": "chacas-pe020401"
+    },
+    "code": {
+      "id": "PE020401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0204",
+      "level": 2,
+      "name": {
+        "local": "Asuncion",
+        "en": "Asuncion",
+        "slug": "asuncion-pe0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0204",
+        "level": 2,
+        "name": {
+          "local": "Asuncion",
+          "en": "Asuncion",
+          "slug": "asuncion-pe0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.215",
+      "lon": "-77.39"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

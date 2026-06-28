@@ -1,0 +1,47 @@
+{
+  "id": "PE2208",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Rioja",
+    "en": "Rioja",
+    "slug": "rioja-pe2208"
+  },
+  "code": {
+    "id": "PE2208",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE22",
+    "level": 1,
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.821",
+    "lon": "-77.508"
+  },
+  "metadata": {},
+  "source": {}
+}

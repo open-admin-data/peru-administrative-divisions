@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PE061102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bolivar",
+      "en": "Bolivar",
+      "slug": "bolivar-pe061102"
+    },
+    "code": {
+      "id": "PE061102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.977",
+      "lon": "-79.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calquis",
+      "en": "Calquis",
+      "slug": "calquis-pe061103"
+    },
+    "code": {
+      "id": "PE061103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.918",
+      "lon": "-78.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Catilluc",
+      "en": "Catilluc",
+      "slug": "catilluc-pe061104"
+    },
+    "code": {
+      "id": "PE061104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.811",
+      "lon": "-78.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Prado",
+      "en": "El Prado",
+      "slug": "el-prado-pe061105"
+    },
+    "code": {
+      "id": "PE061105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.045",
+      "lon": "-79.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Florida",
+      "en": "La Florida",
+      "slug": "la-florida-pe061106"
+    },
+    "code": {
+      "id": "PE061106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.861",
+      "lon": "-79.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llapa",
+      "en": "Llapa",
+      "slug": "llapa-pe061107"
+    },
+    "code": {
+      "id": "PE061107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.907",
+      "lon": "-78.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nanchoc",
+      "en": "Nanchoc",
+      "slug": "nanchoc-pe061108"
+    },
+    "code": {
+      "id": "PE061108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.001",
+      "lon": "-79.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Niepos",
+      "en": "Niepos",
+      "slug": "niepos-pe061109"
+    },
+    "code": {
+      "id": "PE061109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.935",
+      "lon": "-79.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Gregorio",
+      "en": "San Gregorio",
+      "slug": "san-gregorio-pe061110"
+    },
+    "code": {
+      "id": "PE061110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.102",
+      "lon": "-79.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pe061101"
+    },
+    "code": {
+      "id": "PE061101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.07",
+      "lon": "-78.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Silvestre de Cochan",
+      "en": "San Silvestre de Cochan",
+      "slug": "san-silvestre-de-cochan-pe061111"
+    },
+    "code": {
+      "id": "PE061111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.943",
+      "lon": "-78.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tongod",
+      "en": "Tongod",
+      "slug": "tongod-pe061112"
+    },
+    "code": {
+      "id": "PE061112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.789",
+      "lon": "-78.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Union Agua Blanca",
+      "en": "Union Agua Blanca",
+      "slug": "union-agua-blanca-pe061113"
+    },
+    "code": {
+      "id": "PE061113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0611",
+      "level": 2,
+      "name": {
+        "local": "San Miguel",
+        "en": "San Miguel",
+        "slug": "san-miguel-pe0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0611",
+        "level": 2,
+        "name": {
+          "local": "San Miguel",
+          "en": "San Miguel",
+          "slug": "san-miguel-pe0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.114",
+      "lon": "-79.045"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

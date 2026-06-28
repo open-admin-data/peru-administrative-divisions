@@ -1,0 +1,47 @@
+{
+  "id": "PE2301",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tacna",
+    "en": "Tacna",
+    "slug": "tacna-pe2301"
+  },
+  "code": {
+    "id": "PE2301",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE23",
+    "level": 1,
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.872",
+    "lon": "-70.295"
+  },
+  "metadata": {},
+  "source": {}
+}

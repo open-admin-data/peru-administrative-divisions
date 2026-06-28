@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE120902",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ahuac",
+      "en": "Ahuac",
+      "slug": "ahuac-pe120902"
+    },
+    "code": {
+      "id": "PE120902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.09",
+      "lon": "-75.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120903",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chongos Bajo",
+      "en": "Chongos Bajo",
+      "slug": "chongos-bajo-pe120903"
+    },
+    "code": {
+      "id": "PE120903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.181",
+      "lon": "-75.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120901",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chupaca",
+      "en": "Chupaca",
+      "slug": "chupaca-pe120901"
+    },
+    "code": {
+      "id": "PE120901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.074",
+      "lon": "-75.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120904",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huachac",
+      "en": "Huachac",
+      "slug": "huachac-pe120904"
+    },
+    "code": {
+      "id": "PE120904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.031",
+      "lon": "-75.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120905",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamancaca Chico",
+      "en": "Huamancaca Chico",
+      "slug": "huamancaca-chico-pe120905"
+    },
+    "code": {
+      "id": "PE120905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.078",
+      "lon": "-75.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120906",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Iscos",
+      "en": "San Juan de Iscos",
+      "slug": "san-juan-de-iscos-pe120906"
+    },
+    "code": {
+      "id": "PE120906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.115",
+      "lon": "-75.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120907",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Jarpa",
+      "en": "San Juan de Jarpa",
+      "slug": "san-juan-de-jarpa-pe120907"
+    },
+    "code": {
+      "id": "PE120907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.126",
+      "lon": "-75.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120908",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tres de Diciembre",
+      "en": "Tres de Diciembre",
+      "slug": "tres-de-diciembre-pe120908"
+    },
+    "code": {
+      "id": "PE120908",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.118",
+      "lon": "-75.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120909",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanacancha",
+      "en": "Yanacancha",
+      "slug": "yanacancha-pe120909"
+    },
+    "code": {
+      "id": "PE120909",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1209",
+      "level": 2,
+      "name": {
+        "local": "Chupaca",
+        "en": "Chupaca",
+        "slug": "chupaca-pe1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1209",
+        "level": 2,
+        "name": {
+          "local": "Chupaca",
+          "en": "Chupaca",
+          "slug": "chupaca-pe1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.256",
+      "lon": "-75.46"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

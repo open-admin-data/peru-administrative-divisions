@@ -1,0 +1,47 @@
+{
+  "id": "PE0904",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Castrovirreyna",
+    "en": "Castrovirreyna",
+    "slug": "castrovirreyna-pe0904"
+  },
+  "code": {
+    "id": "PE0904",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE09",
+    "level": 1,
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.15",
+    "lon": "-75.352"
+  },
+  "metadata": {},
+  "source": {}
+}

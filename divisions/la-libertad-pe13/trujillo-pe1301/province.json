@@ -1,0 +1,47 @@
+{
+  "id": "PE1301",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Trujillo",
+    "en": "Trujillo",
+    "slug": "trujillo-pe1301"
+  },
+  "code": {
+    "id": "PE1301",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.084",
+    "lon": "-78.923"
+  },
+  "metadata": {},
+  "source": {}
+}

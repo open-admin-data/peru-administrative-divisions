@@ -1,0 +1,47 @@
+{
+  "id": "PE1205",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Junin",
+    "en": "Junin",
+    "slug": "junin-pe1205"
+  },
+  "code": {
+    "id": "PE1205",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE12",
+    "level": 1,
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.058",
+    "lon": "-75.928"
+  },
+  "metadata": {},
+  "source": {}
+}

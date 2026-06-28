@@ -1,0 +1,47 @@
+{
+  "id": "PE1201",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huancayo",
+    "en": "Huancayo",
+    "slug": "huancayo-pe1201"
+  },
+  "code": {
+    "id": "PE1201",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE12",
+    "level": 1,
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.172",
+    "lon": "-75.161"
+  },
+  "metadata": {},
+  "source": {}
+}

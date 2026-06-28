@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE080302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ancahuasi",
+      "en": "Ancahuasi",
+      "slug": "ancahuasi-pe080302"
+    },
+    "code": {
+      "id": "PE080302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.455",
+      "lon": "-72.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anta",
+      "en": "Anta",
+      "slug": "anta-pe080301"
+    },
+    "code": {
+      "id": "PE080301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.485",
+      "lon": "-72.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cachimayo",
+      "en": "Cachimayo",
+      "slug": "cachimayo-pe080303"
+    },
+    "code": {
+      "id": "PE080303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.466",
+      "lon": "-72.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chinchaypujio",
+      "en": "Chinchaypujio",
+      "slug": "chinchaypujio-pe080304"
+    },
+    "code": {
+      "id": "PE080304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.612",
+      "lon": "-72.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huarocondo",
+      "en": "Huarocondo",
+      "slug": "huarocondo-pe080305"
+    },
+    "code": {
+      "id": "PE080305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.377",
+      "lon": "-72.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Limatambo",
+      "en": "Limatambo",
+      "slug": "limatambo-pe080306"
+    },
+    "code": {
+      "id": "PE080306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.483",
+      "lon": "-72.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mollepata",
+      "en": "Mollepata",
+      "slug": "mollepata-pe080307"
+    },
+    "code": {
+      "id": "PE080307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.448",
+      "lon": "-72.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pucyura",
+      "en": "Pucyura",
+      "slug": "pucyura-pe080308"
+    },
+    "code": {
+      "id": "PE080308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.482",
+      "lon": "-72.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zurite",
+      "en": "Zurite",
+      "slug": "zurite-pe080309"
+    },
+    "code": {
+      "id": "PE080309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0803",
+      "level": 2,
+      "name": {
+        "local": "Anta",
+        "en": "Anta",
+        "slug": "anta-pe0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0803",
+        "level": 2,
+        "name": {
+          "local": "Anta",
+          "en": "Anta",
+          "slug": "anta-pe0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.469",
+      "lon": "-72.235"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

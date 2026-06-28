@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE080502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Checca",
+      "en": "Checca",
+      "slug": "checca-pe080502"
+    },
+    "code": {
+      "id": "PE080502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.502",
+      "lon": "-71.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kunturkanki",
+      "en": "Kunturkanki",
+      "slug": "kunturkanki-pe080503"
+    },
+    "code": {
+      "id": "PE080503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.527",
+      "lon": "-71.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Langui",
+      "en": "Langui",
+      "slug": "langui-pe080504"
+    },
+    "code": {
+      "id": "PE080504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.4",
+      "lon": "-71.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Layo",
+      "en": "Layo",
+      "slug": "layo-pe080505"
+    },
+    "code": {
+      "id": "PE080505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.533",
+      "lon": "-71.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampamarca",
+      "en": "Pampamarca",
+      "slug": "pampamarca-pe080506"
+    },
+    "code": {
+      "id": "PE080506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.145",
+      "lon": "-71.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quehue",
+      "en": "Quehue",
+      "slug": "quehue-pe080507"
+    },
+    "code": {
+      "id": "PE080507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.36",
+      "lon": "-71.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tupac Amaru",
+      "en": "Tupac Amaru",
+      "slug": "tupac-amaru-pe080508"
+    },
+    "code": {
+      "id": "PE080508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.15",
+      "lon": "-71.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanaoca",
+      "en": "Yanaoca",
+      "slug": "yanaoca-pe080501"
+    },
+    "code": {
+      "id": "PE080501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0805",
+      "level": 2,
+      "name": {
+        "local": "Canas",
+        "en": "Canas",
+        "slug": "canas-pe0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0805",
+        "level": 2,
+        "name": {
+          "local": "Canas",
+          "en": "Canas",
+          "slug": "canas-pe0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.269",
+      "lon": "-71.46"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

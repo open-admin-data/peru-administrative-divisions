@@ -1,0 +1,47 @@
+{
+  "id": "PE1401",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chiclayo",
+    "en": "Chiclayo",
+    "slug": "chiclayo-pe1401"
+  },
+  "code": {
+    "id": "PE1401",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE14",
+    "level": 1,
+    "name": {
+      "local": "Lambayeque",
+      "en": "Lambayeque",
+      "slug": "lambayeque-pe14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE14",
+      "level": 1,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe14"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.829",
+    "lon": "-79.575"
+  },
+  "metadata": {},
+  "source": {}
+}

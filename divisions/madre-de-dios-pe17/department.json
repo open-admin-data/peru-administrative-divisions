@@ -1,0 +1,34 @@
+{
+  "id": "PE17",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Madre de Dios",
+    "en": "Madre de Dios",
+    "slug": "madre-de-dios-pe17"
+  },
+  "code": {
+    "id": "PE17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 3,
+    "district": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.608",
+    "lon": "-70.741"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/madre-de-dios-pe17/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

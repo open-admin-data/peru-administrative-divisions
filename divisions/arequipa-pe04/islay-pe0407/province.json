@@ -1,0 +1,47 @@
+{
+  "id": "PE0407",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Islay",
+    "en": "Islay",
+    "slug": "islay-pe0407"
+  },
+  "code": {
+    "id": "PE0407",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE04",
+    "level": 1,
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.98",
+    "lon": "-71.756"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE131202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chao",
+      "en": "Chao",
+      "slug": "chao-pe131202"
+    },
+    "code": {
+      "id": "PE131202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1312",
+      "level": 2,
+      "name": {
+        "local": "Viru",
+        "en": "Viru",
+        "slug": "viru-pe1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1312",
+        "level": 2,
+        "name": {
+          "local": "Viru",
+          "en": "Viru",
+          "slug": "viru-pe1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.548",
+      "lon": "-78.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Guadalupito",
+      "en": "Guadalupito",
+      "slug": "guadalupito-pe131203"
+    },
+    "code": {
+      "id": "PE131203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1312",
+      "level": 2,
+      "name": {
+        "local": "Viru",
+        "en": "Viru",
+        "slug": "viru-pe1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1312",
+        "level": 2,
+        "name": {
+          "local": "Viru",
+          "en": "Viru",
+          "slug": "viru-pe1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.82",
+      "lon": "-78.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Viru",
+      "en": "Viru",
+      "slug": "viru-pe131201"
+    },
+    "code": {
+      "id": "PE131201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1312",
+      "level": 2,
+      "name": {
+        "local": "Viru",
+        "en": "Viru",
+        "slug": "viru-pe1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1312",
+        "level": 2,
+        "name": {
+          "local": "Viru",
+          "en": "Viru",
+          "slug": "viru-pe1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.381",
+      "lon": "-78.747"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

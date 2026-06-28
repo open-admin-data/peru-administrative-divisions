@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE020602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acopampa",
+      "en": "Acopampa",
+      "slug": "acopampa-pe020602"
+    },
+    "code": {
+      "id": "PE020602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.29",
+      "lon": "-77.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Amashca",
+      "en": "Amashca",
+      "slug": "amashca-pe020603"
+    },
+    "code": {
+      "id": "PE020603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.224",
+      "lon": "-77.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anta",
+      "en": "Anta",
+      "slug": "anta-pe020604"
+    },
+    "code": {
+      "id": "PE020604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.363",
+      "lon": "-77.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ataquero",
+      "en": "Ataquero",
+      "slug": "ataquero-pe020605"
+    },
+    "code": {
+      "id": "PE020605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.284",
+      "lon": "-77.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carhuaz",
+      "en": "Carhuaz",
+      "slug": "carhuaz-pe020601"
+    },
+    "code": {
+      "id": "PE020601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.291",
+      "lon": "-77.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcara",
+      "en": "Marcara",
+      "slug": "marcara-pe020606"
+    },
+    "code": {
+      "id": "PE020606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.297",
+      "lon": "-77.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pariahuanca",
+      "en": "Pariahuanca",
+      "slug": "pariahuanca-pe020607"
+    },
+    "code": {
+      "id": "PE020607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.357",
+      "lon": "-77.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel de Aco",
+      "en": "San Miguel de Aco",
+      "slug": "san-miguel-de-aco-pe020608"
+    },
+    "code": {
+      "id": "PE020608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.343",
+      "lon": "-77.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shilla",
+      "en": "Shilla",
+      "slug": "shilla-pe020609"
+    },
+    "code": {
+      "id": "PE020609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.167",
+      "lon": "-77.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tinco",
+      "en": "Tinco",
+      "slug": "tinco-pe020610"
+    },
+    "code": {
+      "id": "PE020610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.258",
+      "lon": "-77.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yungar",
+      "en": "Yungar",
+      "slug": "yungar-pe020611"
+    },
+    "code": {
+      "id": "PE020611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0206",
+      "level": 2,
+      "name": {
+        "local": "Carhuaz",
+        "en": "Carhuaz",
+        "slug": "carhuaz-pe0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0206",
+        "level": 2,
+        "name": {
+          "local": "Carhuaz",
+          "en": "Carhuaz",
+          "slug": "carhuaz-pe0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.407",
+      "lon": "-77.643"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

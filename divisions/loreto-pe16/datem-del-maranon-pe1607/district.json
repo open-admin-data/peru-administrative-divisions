@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE160706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andoas",
+      "en": "Andoas",
+      "slug": "andoas-pe160706"
+    },
+    "code": {
+      "id": "PE160706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1607",
+      "level": 2,
+      "name": {
+        "local": "Datem del Marañon",
+        "en": "Datem del Maranon",
+        "slug": "datem-del-maranon-pe1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1607",
+        "level": 2,
+        "name": {
+          "local": "Datem del Marañon",
+          "en": "Datem del Maranon",
+          "slug": "datem-del-maranon-pe1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.375",
+      "lon": "-76.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barranca",
+      "en": "Barranca",
+      "slug": "barranca-pe160701"
+    },
+    "code": {
+      "id": "PE160701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1607",
+      "level": 2,
+      "name": {
+        "local": "Datem del Marañon",
+        "en": "Datem del Maranon",
+        "slug": "datem-del-maranon-pe1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1607",
+        "level": 2,
+        "name": {
+          "local": "Datem del Marañon",
+          "en": "Datem del Maranon",
+          "slug": "datem-del-maranon-pe1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.965",
+      "lon": "-77.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cahuapanas",
+      "en": "Cahuapanas",
+      "slug": "cahuapanas-pe160702"
+    },
+    "code": {
+      "id": "PE160702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1607",
+      "level": 2,
+      "name": {
+        "local": "Datem del Marañon",
+        "en": "Datem del Maranon",
+        "slug": "datem-del-maranon-pe1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1607",
+        "level": 2,
+        "name": {
+          "local": "Datem del Marañon",
+          "en": "Datem del Maranon",
+          "slug": "datem-del-maranon-pe1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.297",
+      "lon": "-76.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manseriche",
+      "en": "Manseriche",
+      "slug": "manseriche-pe160703"
+    },
+    "code": {
+      "id": "PE160703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1607",
+      "level": 2,
+      "name": {
+        "local": "Datem del Marañon",
+        "en": "Datem del Maranon",
+        "slug": "datem-del-maranon-pe1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1607",
+        "level": 2,
+        "name": {
+          "local": "Datem del Marañon",
+          "en": "Datem del Maranon",
+          "slug": "datem-del-maranon-pe1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.673",
+      "lon": "-77.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morona",
+      "en": "Morona",
+      "slug": "morona-pe160704"
+    },
+    "code": {
+      "id": "PE160704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1607",
+      "level": 2,
+      "name": {
+        "local": "Datem del Marañon",
+        "en": "Datem del Maranon",
+        "slug": "datem-del-maranon-pe1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1607",
+        "level": 2,
+        "name": {
+          "local": "Datem del Marañon",
+          "en": "Datem del Maranon",
+          "slug": "datem-del-maranon-pe1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.815",
+      "lon": "-77.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pastaza",
+      "en": "Pastaza",
+      "slug": "pastaza-pe160705"
+    },
+    "code": {
+      "id": "PE160705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1607",
+      "level": 2,
+      "name": {
+        "local": "Datem del Marañon",
+        "en": "Datem del Maranon",
+        "slug": "datem-del-maranon-pe1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1607",
+        "level": 2,
+        "name": {
+          "local": "Datem del Marañon",
+          "en": "Datem del Maranon",
+          "slug": "datem-del-maranon-pe1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.059",
+      "lon": "-76.92"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

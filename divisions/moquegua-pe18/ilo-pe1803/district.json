@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE180302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Algarrobal",
+      "en": "El Algarrobal",
+      "slug": "el-algarrobal-pe180302"
+    },
+    "code": {
+      "id": "PE180302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1803",
+      "level": 2,
+      "name": {
+        "local": "Ilo",
+        "en": "Ilo",
+        "slug": "ilo-pe1803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1803",
+        "level": 2,
+        "name": {
+          "local": "Ilo",
+          "en": "Ilo",
+          "slug": "ilo-pe1803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.575",
+      "lon": "-71.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilo",
+      "en": "Ilo",
+      "slug": "ilo-pe180301"
+    },
+    "code": {
+      "id": "PE180301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1803",
+      "level": 2,
+      "name": {
+        "local": "Ilo",
+        "en": "Ilo",
+        "slug": "ilo-pe1803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1803",
+        "level": 2,
+        "name": {
+          "local": "Ilo",
+          "en": "Ilo",
+          "slug": "ilo-pe1803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.721",
+      "lon": "-71.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacocha",
+      "en": "Pacocha",
+      "slug": "pacocha-pe180303"
+    },
+    "code": {
+      "id": "PE180303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1803",
+      "level": 2,
+      "name": {
+        "local": "Ilo",
+        "en": "Ilo",
+        "slug": "ilo-pe1803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1803",
+        "level": 2,
+        "name": {
+          "local": "Ilo",
+          "en": "Ilo",
+          "slug": "ilo-pe1803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.437",
+      "lon": "-71.347"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

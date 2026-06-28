@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE240302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aguas Verdes",
+      "en": "Aguas Verdes",
+      "slug": "aguas-verdes-pe240302"
+    },
+    "code": {
+      "id": "PE240302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2403",
+      "level": 2,
+      "name": {
+        "local": "Zarumilla",
+        "en": "Zarumilla",
+        "slug": "zarumilla-pe2403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2403",
+        "level": 2,
+        "name": {
+          "local": "Zarumilla",
+          "en": "Zarumilla",
+          "slug": "zarumilla-pe2403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.496",
+      "lon": "-80.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matapalo",
+      "en": "Matapalo",
+      "slug": "matapalo-pe240303"
+    },
+    "code": {
+      "id": "PE240303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2403",
+      "level": 2,
+      "name": {
+        "local": "Zarumilla",
+        "en": "Zarumilla",
+        "slug": "zarumilla-pe2403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2403",
+        "level": 2,
+        "name": {
+          "local": "Zarumilla",
+          "en": "Zarumilla",
+          "slug": "zarumilla-pe2403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.772",
+      "lon": "-80.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Papayal",
+      "en": "Papayal",
+      "slug": "papayal-pe240304"
+    },
+    "code": {
+      "id": "PE240304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2403",
+      "level": 2,
+      "name": {
+        "local": "Zarumilla",
+        "en": "Zarumilla",
+        "slug": "zarumilla-pe2403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2403",
+        "level": 2,
+        "name": {
+          "local": "Zarumilla",
+          "en": "Zarumilla",
+          "slug": "zarumilla-pe2403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.566",
+      "lon": "-80.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zarumilla",
+      "en": "Zarumilla",
+      "slug": "zarumilla-pe240301"
+    },
+    "code": {
+      "id": "PE240301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2403",
+      "level": 2,
+      "name": {
+        "local": "Zarumilla",
+        "en": "Zarumilla",
+        "slug": "zarumilla-pe2403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2403",
+        "level": 2,
+        "name": {
+          "local": "Zarumilla",
+          "en": "Zarumilla",
+          "slug": "zarumilla-pe2403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.456",
+      "lon": "-80.3"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

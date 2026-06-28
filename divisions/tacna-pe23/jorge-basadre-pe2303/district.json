@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE230302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ilabaya",
+      "en": "Ilabaya",
+      "slug": "ilabaya-pe230302"
+    },
+    "code": {
+      "id": "PE230302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2303",
+      "level": 2,
+      "name": {
+        "local": "Jorge Basadre",
+        "en": "Jorge Basadre",
+        "slug": "jorge-basadre-pe2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2303",
+        "level": 2,
+        "name": {
+          "local": "Jorge Basadre",
+          "en": "Jorge Basadre",
+          "slug": "jorge-basadre-pe2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.384",
+      "lon": "-70.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ite",
+      "en": "Ite",
+      "slug": "ite-pe230303"
+    },
+    "code": {
+      "id": "PE230303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2303",
+      "level": 2,
+      "name": {
+        "local": "Jorge Basadre",
+        "en": "Jorge Basadre",
+        "slug": "jorge-basadre-pe2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2303",
+        "level": 2,
+        "name": {
+          "local": "Jorge Basadre",
+          "en": "Jorge Basadre",
+          "slug": "jorge-basadre-pe2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.812",
+      "lon": "-70.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Locumba",
+      "en": "Locumba",
+      "slug": "locumba-pe230301"
+    },
+    "code": {
+      "id": "PE230301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2303",
+      "level": 2,
+      "name": {
+        "local": "Jorge Basadre",
+        "en": "Jorge Basadre",
+        "slug": "jorge-basadre-pe2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2303",
+        "level": 2,
+        "name": {
+          "local": "Jorge Basadre",
+          "en": "Jorge Basadre",
+          "slug": "jorge-basadre-pe2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.608",
+      "lon": "-70.729"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

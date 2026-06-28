@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE020302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aczo",
+      "en": "Aczo",
+      "slug": "aczo-pe020302"
+    },
+    "code": {
+      "id": "PE020302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0203",
+      "level": 2,
+      "name": {
+        "local": "Antonio Raymondi",
+        "en": "Antonio Raymondi",
+        "slug": "antonio-raymondi-pe0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0203",
+        "level": 2,
+        "name": {
+          "local": "Antonio Raymondi",
+          "en": "Antonio Raymondi",
+          "slug": "antonio-raymondi-pe0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.222",
+      "lon": "-76.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaccho",
+      "en": "Chaccho",
+      "slug": "chaccho-pe020303"
+    },
+    "code": {
+      "id": "PE020303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0203",
+      "level": 2,
+      "name": {
+        "local": "Antonio Raymondi",
+        "en": "Antonio Raymondi",
+        "slug": "antonio-raymondi-pe0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0203",
+        "level": 2,
+        "name": {
+          "local": "Antonio Raymondi",
+          "en": "Antonio Raymondi",
+          "slug": "antonio-raymondi-pe0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.036",
+      "lon": "-77.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chingas",
+      "en": "Chingas",
+      "slug": "chingas-pe020304"
+    },
+    "code": {
+      "id": "PE020304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0203",
+      "level": 2,
+      "name": {
+        "local": "Antonio Raymondi",
+        "en": "Antonio Raymondi",
+        "slug": "antonio-raymondi-pe0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0203",
+        "level": 2,
+        "name": {
+          "local": "Antonio Raymondi",
+          "en": "Antonio Raymondi",
+          "slug": "antonio-raymondi-pe0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.145",
+      "lon": "-77.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llamellin",
+      "en": "Llamellin",
+      "slug": "llamellin-pe020301"
+    },
+    "code": {
+      "id": "PE020301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0203",
+      "level": 2,
+      "name": {
+        "local": "Antonio Raymondi",
+        "en": "Antonio Raymondi",
+        "slug": "antonio-raymondi-pe0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0203",
+        "level": 2,
+        "name": {
+          "local": "Antonio Raymondi",
+          "en": "Antonio Raymondi",
+          "slug": "antonio-raymondi-pe0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.071",
+      "lon": "-76.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mirgas",
+      "en": "Mirgas",
+      "slug": "mirgas-pe020305"
+    },
+    "code": {
+      "id": "PE020305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0203",
+      "level": 2,
+      "name": {
+        "local": "Antonio Raymondi",
+        "en": "Antonio Raymondi",
+        "slug": "antonio-raymondi-pe0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0203",
+        "level": 2,
+        "name": {
+          "local": "Antonio Raymondi",
+          "en": "Antonio Raymondi",
+          "slug": "antonio-raymondi-pe0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.106",
+      "lon": "-77.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Rontoy",
+      "en": "San Juan de Rontoy",
+      "slug": "san-juan-de-rontoy-pe020306"
+    },
+    "code": {
+      "id": "PE020306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0203",
+      "level": 2,
+      "name": {
+        "local": "Antonio Raymondi",
+        "en": "Antonio Raymondi",
+        "slug": "antonio-raymondi-pe0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0203",
+        "level": 2,
+        "name": {
+          "local": "Antonio Raymondi",
+          "en": "Antonio Raymondi",
+          "slug": "antonio-raymondi-pe0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.217",
+      "lon": "-77.039"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

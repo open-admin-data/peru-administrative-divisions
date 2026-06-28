@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE210602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cojata",
+      "en": "Cojata",
+      "slug": "cojata-pe210602"
+    },
+    "code": {
+      "id": "PE210602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.016",
+      "lon": "-69.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancane",
+      "en": "Huancane",
+      "slug": "huancane-pe210601"
+    },
+    "code": {
+      "id": "PE210601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.184",
+      "lon": "-69.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huatasani",
+      "en": "Huatasani",
+      "slug": "huatasani-pe210603"
+    },
+    "code": {
+      "id": "PE210603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.025",
+      "lon": "-69.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inchupalla",
+      "en": "Inchupalla",
+      "slug": "inchupalla-pe210604"
+    },
+    "code": {
+      "id": "PE210604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.004",
+      "lon": "-69.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pusi",
+      "en": "Pusi",
+      "slug": "pusi-pe210605"
+    },
+    "code": {
+      "id": "PE210605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.444",
+      "lon": "-69.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rosaspata",
+      "en": "Rosaspata",
+      "slug": "rosaspata-pe210606"
+    },
+    "code": {
+      "id": "PE210606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.22",
+      "lon": "-69.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taraco",
+      "en": "Taraco",
+      "slug": "taraco-pe210607"
+    },
+    "code": {
+      "id": "PE210607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.308",
+      "lon": "-69.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilque Chico",
+      "en": "Vilque Chico",
+      "slug": "vilque-chico-pe210608"
+    },
+    "code": {
+      "id": "PE210608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2106",
+      "level": 2,
+      "name": {
+        "local": "Huancane",
+        "en": "Huancane",
+        "slug": "huancane-pe2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2106",
+        "level": 2,
+        "name": {
+          "local": "Huancane",
+          "en": "Huancane",
+          "slug": "huancane-pe2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.157",
+      "lon": "-69.619"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0507",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Parinacochas",
+    "en": "Parinacochas",
+    "slug": "parinacochas-pe0507"
+  },
+  "code": {
+    "id": "PE0507",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE05",
+    "level": 1,
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-pe05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.069",
+    "lon": "-73.67"
+  },
+  "metadata": {},
+  "source": {}
+}

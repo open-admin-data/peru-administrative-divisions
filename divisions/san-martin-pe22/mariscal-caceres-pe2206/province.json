@@ -1,0 +1,47 @@
+{
+  "id": "PE2206",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Mariscal Caceres",
+    "en": "Mariscal Caceres",
+    "slug": "mariscal-caceres-pe2206"
+  },
+  "code": {
+    "id": "PE2206",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE22",
+    "level": 1,
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.224",
+    "lon": "-77.118"
+  },
+  "metadata": {},
+  "source": {}
+}

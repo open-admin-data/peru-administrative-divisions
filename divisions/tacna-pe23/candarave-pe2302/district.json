@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE230202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cairani",
+      "en": "Cairani",
+      "slug": "cairani-pe230202"
+    },
+    "code": {
+      "id": "PE230202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2302",
+      "level": 2,
+      "name": {
+        "local": "Candarave",
+        "en": "Candarave",
+        "slug": "candarave-pe2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2302",
+        "level": 2,
+        "name": {
+          "local": "Candarave",
+          "en": "Candarave",
+          "slug": "candarave-pe2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.195",
+      "lon": "-70.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Camilaca",
+      "en": "Camilaca",
+      "slug": "camilaca-pe230203"
+    },
+    "code": {
+      "id": "PE230203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2302",
+      "level": 2,
+      "name": {
+        "local": "Candarave",
+        "en": "Candarave",
+        "slug": "candarave-pe2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2302",
+        "level": 2,
+        "name": {
+          "local": "Candarave",
+          "en": "Candarave",
+          "slug": "candarave-pe2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.162",
+      "lon": "-70.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Candarave",
+      "en": "Candarave",
+      "slug": "candarave-pe230201"
+    },
+    "code": {
+      "id": "PE230201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2302",
+      "level": 2,
+      "name": {
+        "local": "Candarave",
+        "en": "Candarave",
+        "slug": "candarave-pe2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2302",
+        "level": 2,
+        "name": {
+          "local": "Candarave",
+          "en": "Candarave",
+          "slug": "candarave-pe2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.056",
+      "lon": "-70.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curibaya",
+      "en": "Curibaya",
+      "slug": "curibaya-pe230204"
+    },
+    "code": {
+      "id": "PE230204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2302",
+      "level": 2,
+      "name": {
+        "local": "Candarave",
+        "en": "Candarave",
+        "slug": "candarave-pe2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2302",
+        "level": 2,
+        "name": {
+          "local": "Candarave",
+          "en": "Candarave",
+          "slug": "candarave-pe2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.397",
+      "lon": "-70.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanuara",
+      "en": "Huanuara",
+      "slug": "huanuara-pe230205"
+    },
+    "code": {
+      "id": "PE230205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2302",
+      "level": 2,
+      "name": {
+        "local": "Candarave",
+        "en": "Candarave",
+        "slug": "candarave-pe2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2302",
+        "level": 2,
+        "name": {
+          "local": "Candarave",
+          "en": "Candarave",
+          "slug": "candarave-pe2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.303",
+      "lon": "-70.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quilahuani",
+      "en": "Quilahuani",
+      "slug": "quilahuani-pe230206"
+    },
+    "code": {
+      "id": "PE230206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2302",
+      "level": 2,
+      "name": {
+        "local": "Candarave",
+        "en": "Candarave",
+        "slug": "candarave-pe2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2302",
+        "level": 2,
+        "name": {
+          "local": "Candarave",
+          "en": "Candarave",
+          "slug": "candarave-pe2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.34",
+      "lon": "-70.256"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

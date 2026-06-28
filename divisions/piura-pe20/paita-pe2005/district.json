@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE200502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Amotape",
+      "en": "Amotape",
+      "slug": "amotape-pe200502"
+    },
+    "code": {
+      "id": "PE200502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.841",
+      "lon": "-80.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arenal",
+      "en": "Arenal",
+      "slug": "arenal-pe200503"
+    },
+    "code": {
+      "id": "PE200503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.9",
+      "lon": "-81.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colan",
+      "en": "Colan",
+      "slug": "colan-pe200504"
+    },
+    "code": {
+      "id": "PE200504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.953",
+      "lon": "-81.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Huaca",
+      "en": "La Huaca",
+      "slug": "la-huaca-pe200505"
+    },
+    "code": {
+      "id": "PE200505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.086",
+      "lon": "-80.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paita",
+      "en": "Paita",
+      "slug": "paita-pe200501"
+    },
+    "code": {
+      "id": "PE200501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.157",
+      "lon": "-81.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tamarindo",
+      "en": "Tamarindo",
+      "slug": "tamarindo-pe200506"
+    },
+    "code": {
+      "id": "PE200506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.838",
+      "lon": "-80.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vichayal",
+      "en": "Vichayal",
+      "slug": "vichayal-pe200507"
+    },
+    "code": {
+      "id": "PE200507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2005",
+      "level": 2,
+      "name": {
+        "local": "Paita",
+        "en": "Paita",
+        "slug": "paita-pe2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2005",
+        "level": 2,
+        "name": {
+          "local": "Paita",
+          "en": "Paita",
+          "slug": "paita-pe2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.845",
+      "lon": "-81.104"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

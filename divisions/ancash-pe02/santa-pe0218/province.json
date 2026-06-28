@@ -1,0 +1,47 @@
+{
+  "id": "PE0218",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Santa",
+    "en": "Santa",
+    "slug": "santa-pe0218"
+  },
+  "code": {
+    "id": "PE0218",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.004",
+    "lon": "-78.305"
+  },
+  "metadata": {},
+  "source": {}
+}

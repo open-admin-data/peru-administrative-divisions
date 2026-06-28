@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PE130802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buldibuyo",
+      "en": "Buldibuyo",
+      "slug": "buldibuyo-pe130802"
+    },
+    "code": {
+      "id": "PE130802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.141",
+      "lon": "-77.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chillia",
+      "en": "Chillia",
+      "slug": "chillia-pe130803"
+    },
+    "code": {
+      "id": "PE130803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.163",
+      "lon": "-77.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancaspata",
+      "en": "Huancaspata",
+      "slug": "huancaspata-pe130804"
+    },
+    "code": {
+      "id": "PE130804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.444",
+      "lon": "-77.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaylillas",
+      "en": "Huaylillas",
+      "slug": "huaylillas-pe130805"
+    },
+    "code": {
+      "id": "PE130805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.185",
+      "lon": "-77.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayo",
+      "en": "Huayo",
+      "slug": "huayo-pe130806"
+    },
+    "code": {
+      "id": "PE130806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.024",
+      "lon": "-77.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ongon",
+      "en": "Ongon",
+      "slug": "ongon-pe130807"
+    },
+    "code": {
+      "id": "PE130807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.224",
+      "lon": "-77.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parcoy",
+      "en": "Parcoy",
+      "slug": "parcoy-pe130808"
+    },
+    "code": {
+      "id": "PE130808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.984",
+      "lon": "-77.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pataz",
+      "en": "Pataz",
+      "slug": "pataz-pe130809"
+    },
+    "code": {
+      "id": "PE130809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.726",
+      "lon": "-77.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130810",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pias",
+      "en": "Pias",
+      "slug": "pias-pe130810"
+    },
+    "code": {
+      "id": "PE130810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.895",
+      "lon": "-77.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130811",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Challas",
+      "en": "Santiago de Challas",
+      "slug": "santiago-de-challas-pe130811"
+    },
+    "code": {
+      "id": "PE130811",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.433",
+      "lon": "-77.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130812",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taurija",
+      "en": "Taurija",
+      "slug": "taurija-pe130812"
+    },
+    "code": {
+      "id": "PE130812",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.284",
+      "lon": "-77.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tayabamba",
+      "en": "Tayabamba",
+      "slug": "tayabamba-pe130801"
+    },
+    "code": {
+      "id": "PE130801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.315",
+      "lon": "-77.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130813",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urpay",
+      "en": "Urpay",
+      "slug": "urpay-pe130813"
+    },
+    "code": {
+      "id": "PE130813",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1308",
+      "level": 2,
+      "name": {
+        "local": "Pataz",
+        "en": "Pataz",
+        "slug": "pataz-pe1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1308",
+        "level": 2,
+        "name": {
+          "local": "Pataz",
+          "en": "Pataz",
+          "slug": "pataz-pe1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.326",
+      "lon": "-77.37"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

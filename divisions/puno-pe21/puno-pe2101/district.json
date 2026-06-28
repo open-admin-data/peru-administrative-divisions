@@ -1,0 +1,812 @@
+[
+  {
+    "id": "PE210102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acora",
+      "en": "Acora",
+      "slug": "acora-pe210102"
+    },
+    "code": {
+      "id": "PE210102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.288",
+      "lon": "-69.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Amantani",
+      "en": "Amantani",
+      "slug": "amantani-pe210103"
+    },
+    "code": {
+      "id": "PE210103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.665",
+      "lon": "-69.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atuncolla",
+      "en": "Atuncolla",
+      "slug": "atuncolla-pe210104"
+    },
+    "code": {
+      "id": "PE210104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.678",
+      "lon": "-70.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capachica",
+      "en": "Capachica",
+      "slug": "capachica-pe210105"
+    },
+    "code": {
+      "id": "PE210105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.604",
+      "lon": "-69.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chucuito",
+      "en": "Chucuito",
+      "slug": "chucuito-pe210106"
+    },
+    "code": {
+      "id": "PE210106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.933",
+      "lon": "-69.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coata",
+      "en": "Coata",
+      "slug": "coata-pe210107"
+    },
+    "code": {
+      "id": "PE210107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.562",
+      "lon": "-69.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huata",
+      "en": "Huata",
+      "slug": "huata-pe210108"
+    },
+    "code": {
+      "id": "PE210108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.624",
+      "lon": "-69.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mañazo",
+      "en": "Manazo",
+      "slug": "manazo-pe210109"
+    },
+    "code": {
+      "id": "PE210109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.889",
+      "lon": "-70.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucarcolla",
+      "en": "Paucarcolla",
+      "slug": "paucarcolla-pe210110"
+    },
+    "code": {
+      "id": "PE210110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.725",
+      "lon": "-70.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pichacani",
+      "en": "Pichacani",
+      "slug": "pichacani-pe210111"
+    },
+    "code": {
+      "id": "PE210111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.252",
+      "lon": "-70.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Plateria",
+      "en": "Plateria",
+      "slug": "plateria-pe210112"
+    },
+    "code": {
+      "id": "PE210112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.961",
+      "lon": "-69.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe210101"
+    },
+    "code": {
+      "id": "PE210101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.899",
+      "lon": "-70.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-pe210113"
+    },
+    "code": {
+      "id": "PE210113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.094",
+      "lon": "-70.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tiquillaca",
+      "en": "Tiquillaca",
+      "slug": "tiquillaca-pe210114"
+    },
+    "code": {
+      "id": "PE210114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.927",
+      "lon": "-70.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210115",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilque",
+      "en": "Vilque",
+      "slug": "vilque-pe210115"
+    },
+    "code": {
+      "id": "PE210115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2101",
+      "level": 2,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2101",
+        "level": 2,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.788",
+      "lon": "-70.261"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

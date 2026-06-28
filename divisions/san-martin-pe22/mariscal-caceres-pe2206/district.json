@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE220602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Campanilla",
+      "en": "Campanilla",
+      "slug": "campanilla-pe220602"
+    },
+    "code": {
+      "id": "PE220602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2206",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Caceres",
+        "en": "Mariscal Caceres",
+        "slug": "mariscal-caceres-pe2206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2206",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Caceres",
+          "en": "Mariscal Caceres",
+          "slug": "mariscal-caceres-pe2206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.673",
+      "lon": "-76.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huicungo",
+      "en": "Huicungo",
+      "slug": "huicungo-pe220603"
+    },
+    "code": {
+      "id": "PE220603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2206",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Caceres",
+        "en": "Mariscal Caceres",
+        "slug": "mariscal-caceres-pe2206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2206",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Caceres",
+          "en": "Mariscal Caceres",
+          "slug": "mariscal-caceres-pe2206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.223",
+      "lon": "-77.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juanjui",
+      "en": "Juanjui",
+      "slug": "juanjui-pe220601"
+    },
+    "code": {
+      "id": "PE220601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2206",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Caceres",
+        "en": "Mariscal Caceres",
+        "slug": "mariscal-caceres-pe2206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2206",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Caceres",
+          "en": "Mariscal Caceres",
+          "slug": "mariscal-caceres-pe2206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.272",
+      "lon": "-76.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachiza",
+      "en": "Pachiza",
+      "slug": "pachiza-pe220604"
+    },
+    "code": {
+      "id": "PE220604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2206",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Caceres",
+        "en": "Mariscal Caceres",
+        "slug": "mariscal-caceres-pe2206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2206",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Caceres",
+          "en": "Mariscal Caceres",
+          "slug": "mariscal-caceres-pe2206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.951",
+      "lon": "-77.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pajarillo",
+      "en": "Pajarillo",
+      "slug": "pajarillo-pe220605"
+    },
+    "code": {
+      "id": "PE220605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2206",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Caceres",
+        "en": "Mariscal Caceres",
+        "slug": "mariscal-caceres-pe2206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2206",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Caceres",
+          "en": "Mariscal Caceres",
+          "slug": "mariscal-caceres-pe2206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.343",
+      "lon": "-76.622"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

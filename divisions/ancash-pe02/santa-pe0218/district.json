@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE021802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caceres del Peru",
+      "en": "Caceres del Peru",
+      "slug": "caceres-del-peru-pe021802"
+    },
+    "code": {
+      "id": "PE021802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.964",
+      "lon": "-78.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chimbote",
+      "en": "Chimbote",
+      "slug": "chimbote-pe021801"
+    },
+    "code": {
+      "id": "PE021801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.9",
+      "lon": "-78.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coishco",
+      "en": "Coishco",
+      "slug": "coishco-pe021803"
+    },
+    "code": {
+      "id": "PE021803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.029",
+      "lon": "-78.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Macate",
+      "en": "Macate",
+      "slug": "macate-pe021804"
+    },
+    "code": {
+      "id": "PE021804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.796",
+      "lon": "-78.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moro",
+      "en": "Moro",
+      "slug": "moro-pe021805"
+    },
+    "code": {
+      "id": "PE021805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.159",
+      "lon": "-78.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nepeña",
+      "en": "Nepena",
+      "slug": "nepena-pe021806"
+    },
+    "code": {
+      "id": "PE021806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.126",
+      "lon": "-78.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nuevo Chimbote",
+      "en": "Nuevo Chimbote",
+      "slug": "nuevo-chimbote-pe021809"
+    },
+    "code": {
+      "id": "PE021809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.118",
+      "lon": "-78.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Samanco",
+      "en": "Samanco",
+      "slug": "samanco-pe021807"
+    },
+    "code": {
+      "id": "PE021807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.273",
+      "lon": "-78.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa",
+      "en": "Santa",
+      "slug": "santa-pe021808"
+    },
+    "code": {
+      "id": "PE021808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0218",
+      "level": 2,
+      "name": {
+        "local": "Santa",
+        "en": "Santa",
+        "slug": "santa-pe0218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0218",
+        "level": 2,
+        "name": {
+          "local": "Santa",
+          "en": "Santa",
+          "slug": "santa-pe0218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.992",
+      "lon": "-78.619"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

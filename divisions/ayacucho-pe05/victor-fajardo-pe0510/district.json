@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE051002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alcamenca",
+      "en": "Alcamenca",
+      "slug": "alcamenca-pe051002"
+    },
+    "code": {
+      "id": "PE051002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.672",
+      "lon": "-74.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Apongo",
+      "en": "Apongo",
+      "slug": "apongo-pe051003"
+    },
+    "code": {
+      "id": "PE051003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.085",
+      "lon": "-74.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asquipata",
+      "en": "Asquipata",
+      "slug": "asquipata-pe051004"
+    },
+    "code": {
+      "id": "PE051004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.074",
+      "lon": "-73.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canaria",
+      "en": "Canaria",
+      "slug": "canaria-pe051005"
+    },
+    "code": {
+      "id": "PE051005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.961",
+      "lon": "-73.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cayara",
+      "en": "Cayara",
+      "slug": "cayara-pe051006"
+    },
+    "code": {
+      "id": "PE051006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.794",
+      "lon": "-73.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colca",
+      "en": "Colca",
+      "slug": "colca-pe051007"
+    },
+    "code": {
+      "id": "PE051007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.716",
+      "lon": "-74.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051008",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamanquiquia",
+      "en": "Huamanquiquia",
+      "slug": "huamanquiquia-pe051008"
+    },
+    "code": {
+      "id": "PE051008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.698",
+      "lon": "-74.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancapi",
+      "en": "Huancapi",
+      "slug": "huancapi-pe051001"
+    },
+    "code": {
+      "id": "PE051001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.778",
+      "lon": "-74.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051009",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancaraylla",
+      "en": "Huancaraylla",
+      "slug": "huancaraylla-pe051009"
+    },
+    "code": {
+      "id": "PE051009",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.749",
+      "lon": "-74.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051010",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaya",
+      "en": "Huaya",
+      "slug": "huaya-pe051010"
+    },
+    "code": {
+      "id": "PE051010",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.869",
+      "lon": "-73.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051011",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sarhua",
+      "en": "Sarhua",
+      "slug": "sarhua-pe051011"
+    },
+    "code": {
+      "id": "PE051011",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.693",
+      "lon": "-74.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE051012",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilcanchos",
+      "en": "Vilcanchos",
+      "slug": "vilcanchos-pe051012"
+    },
+    "code": {
+      "id": "PE051012",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0510",
+      "level": 2,
+      "name": {
+        "local": "Victor Fajardo",
+        "en": "Victor Fajardo",
+        "slug": "victor-fajardo-pe0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0510",
+        "level": 2,
+        "name": {
+          "local": "Victor Fajardo",
+          "en": "Victor Fajardo",
+          "slug": "victor-fajardo-pe0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.664",
+      "lon": "-74.638"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

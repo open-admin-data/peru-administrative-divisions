@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE080702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capacmarca",
+      "en": "Capacmarca",
+      "slug": "capacmarca-pe080702"
+    },
+    "code": {
+      "id": "PE080702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.045",
+      "lon": "-71.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chamaca",
+      "en": "Chamaca",
+      "slug": "chamaca-pe080703"
+    },
+    "code": {
+      "id": "PE080703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.341",
+      "lon": "-71.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colquemarca",
+      "en": "Colquemarca",
+      "slug": "colquemarca-pe080704"
+    },
+    "code": {
+      "id": "PE080704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.244",
+      "lon": "-72.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Livitaca",
+      "en": "Livitaca",
+      "slug": "livitaca-pe080705"
+    },
+    "code": {
+      "id": "PE080705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.345",
+      "lon": "-71.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llusco",
+      "en": "Llusco",
+      "slug": "llusco-pe080706"
+    },
+    "code": {
+      "id": "PE080706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.432",
+      "lon": "-72.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quiñota",
+      "en": "Quinota",
+      "slug": "quinota-pe080707"
+    },
+    "code": {
+      "id": "PE080707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.37",
+      "lon": "-72.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Tomas",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-pe080701"
+    },
+    "code": {
+      "id": "PE080701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.623",
+      "lon": "-72.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Velille",
+      "en": "Velille",
+      "slug": "velille-pe080708"
+    },
+    "code": {
+      "id": "PE080708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0807",
+      "level": 2,
+      "name": {
+        "local": "Chumbivilcas",
+        "en": "Chumbivilcas",
+        "slug": "chumbivilcas-pe0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0807",
+        "level": 2,
+        "name": {
+          "local": "Chumbivilcas",
+          "en": "Chumbivilcas",
+          "slug": "chumbivilcas-pe0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.545",
+      "lon": "-71.854"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

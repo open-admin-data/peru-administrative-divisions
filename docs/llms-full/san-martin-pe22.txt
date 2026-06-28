@@ -1,0 +1,367 @@
+# San Martin — Peru Administrative Divisions
+
+> 10 provinces, 77 districts
+> Code: PE22
+> Coordinates: -7.101, -76.868
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Bellavista
+
+Code: PE2202, Coordinates: -7.552, -76.339
+Districts: 6
+
+#### Alto Biavo
+
+Code: PE220202, Coordinates: -7.787, -76.342
+
+#### Bajo Biavo
+
+Code: PE220203, Coordinates: -7.218, -76.26
+
+#### Bellavista
+
+Code: PE220201, Coordinates: -6.983, -76.588
+
+#### Huallaga
+
+Code: PE220204, Coordinates: -7.319, -76.544
+
+#### San Pablo
+
+Code: PE220205, Coordinates: -6.832, -76.6
+
+#### San Rafael
+
+Code: PE220206, Coordinates: -7.021, -76.483
+
+### El Dorado
+
+Code: PE2203, Coordinates: -6.538, -76.748
+Districts: 5
+
+#### Agua Blanca
+
+Code: PE220302, Coordinates: -6.712, -76.712
+
+#### San Jose de Sisa
+
+Code: PE220301, Coordinates: -6.615, -76.714
+
+#### San Martin
+
+Code: PE220303, Coordinates: -6.41, -76.871
+
+#### Santa Rosa
+
+Code: PE220304, Coordinates: -6.701, -76.584
+
+#### Shatoja
+
+Code: PE220305, Coordinates: -6.515, -76.684
+
+### Huallaga
+
+Code: PE2204, Coordinates: -6.751, -76.902
+Districts: 6
+
+#### Alto Saposoa
+
+Code: PE220402, Coordinates: -6.592, -76.937
+
+#### El Eslabon
+
+Code: PE220403, Coordinates: -6.982, -76.693
+
+#### Piscoyacu
+
+Code: PE220404, Coordinates: -7.017, -76.843
+
+#### Sacanche
+
+Code: PE220405, Coordinates: -7.103, -76.782
+
+#### Saposoa
+
+Code: PE220401, Coordinates: -6.862, -76.858
+
+#### Tingo de Saposoa
+
+Code: PE220406, Coordinates: -7.068, -76.649
+
+### Lamas
+
+Code: PE2205, Coordinates: -6.324, -76.395
+Districts: 11
+
+#### Alonso de Alvarado
+
+Code: PE220502, Coordinates: -6.293, -76.782
+
+#### Barranquita
+
+Code: PE220503, Coordinates: -6.296, -76.075
+
+#### Caynarachi
+
+Code: PE220504, Coordinates: -6.194, -76.317
+
+#### Cuñumbuqui (Cunumbuqui)
+
+Code: PE220505, Coordinates: -6.588, -76.434
+
+#### Lamas
+
+Code: PE220501, Coordinates: -6.397, -76.516
+
+#### Pinto Recodo
+
+Code: PE220506, Coordinates: -6.192, -76.66
+
+#### Rumisapa
+
+Code: PE220507, Coordinates: -6.441, -76.47
+
+#### San Roque de Cumbaza
+
+Code: PE220508, Coordinates: -6.202, -76.548
+
+#### Shanao
+
+Code: PE220509, Coordinates: -6.406, -76.574
+
+#### Tabalosos
+
+Code: PE220510, Coordinates: -6.366, -76.669
+
+#### Zapatero
+
+Code: PE220511, Coordinates: -6.534, -76.527
+
+### Mariscal Caceres
+
+Code: PE2206, Coordinates: -7.224, -77.118
+Districts: 5
+
+#### Campanilla
+
+Code: PE220602, Coordinates: -7.673, -76.788
+
+#### Huicungo
+
+Code: PE220603, Coordinates: -7.223, -77.303
+
+#### Juanjui
+
+Code: PE220601, Coordinates: -7.272, -76.75
+
+#### Pachiza
+
+Code: PE220604, Coordinates: -6.951, -77.078
+
+#### Pajarillo
+
+Code: PE220605, Coordinates: -7.343, -76.622
+
+### Moyobamba
+
+Code: PE2201, Coordinates: -5.91, -76.994
+Districts: 6
+
+#### Calzada
+
+Code: PE220102, Coordinates: -6.013, -77.097
+
+#### Habana
+
+Code: PE220103, Coordinates: -6.089, -77.101
+
+#### Jepelacio
+
+Code: PE220104, Coordinates: -6.169, -76.91
+
+#### Moyobamba
+
+Code: PE220101, Coordinates: -5.76, -77.059
+
+#### Soritor
+
+Code: PE220105, Coordinates: -6.264, -77.062
+
+#### Yantalo
+
+Code: PE220106, Coordinates: -5.973, -77.035
+
+### Picota
+
+Code: PE2207, Coordinates: -6.941, -76.295
+Districts: 10
+
+#### Buenos Aires
+
+Code: PE220702, Coordinates: -6.747, -76.399
+
+#### Caspisapa
+
+Code: PE220703, Coordinates: -6.917, -76.422
+
+#### Picota
+
+Code: PE220701, Coordinates: -6.97, -76.342
+
+#### Pilluana
+
+Code: PE220704, Coordinates: -6.761, -76.279
+
+#### Pucacaca
+
+Code: PE220705, Coordinates: -6.825, -76.375
+
+#### San Cristobal
+
+Code: PE220706, Coordinates: -6.975, -76.437
+
+#### San Hilarion
+
+Code: PE220707, Coordinates: -6.935, -76.511
+
+#### Shamboyacu
+
+Code: PE220708, Coordinates: -7.056, -76.076
+
+#### Tingo de Ponasa
+
+Code: PE220709, Coordinates: -6.983, -76.231
+
+#### Tres Unidos
+
+Code: PE220710, Coordinates: -6.81, -76.146
+
+### Rioja
+
+Code: PE2208, Coordinates: -5.821, -77.508
+Districts: 9
+
+#### Awajun
+
+Code: PE220802, Coordinates: -5.87, -77.457
+
+#### Elias Soplin Vargas
+
+Code: PE220803, Coordinates: -6.043, -77.301
+
+#### Nueva Cajamarca
+
+Code: PE220804, Coordinates: -5.94, -77.34
+
+#### Pardo Miguel
+
+Code: PE220805, Coordinates: -5.722, -77.617
+
+#### Posic
+
+Code: PE220806, Coordinates: -5.988, -77.179
+
+#### Rioja
+
+Code: PE220801, Coordinates: -6.082, -77.197
+
+#### San Fernando
+
+Code: PE220807, Coordinates: -5.843, -77.264
+
+#### Yorongos
+
+Code: PE220808, Coordinates: -6.166, -77.148
+
+#### Yuracyacu
+
+Code: PE220809, Coordinates: -5.933, -77.239
+
+### San Martin
+
+Code: PE2209, Coordinates: -6.437, -75.721
+Districts: 14
+
+#### Alberto Leveau
+
+Code: PE220902, Coordinates: -6.692, -76.256
+
+#### Cacatachi
+
+Code: PE220903, Coordinates: -6.46, -76.43
+
+#### Chazuta
+
+Code: PE220904, Coordinates: -6.637, -75.967
+
+#### Chipurana
+
+Code: PE220905, Coordinates: -6.449, -75.599
+
+#### El Porvenir
+
+Code: PE220906, Coordinates: -6.257, -75.882
+
+#### Huimbayoc
+
+Code: PE220907, Coordinates: -6.599, -75.665
+
+#### Juan Guerra
+
+Code: PE220908, Coordinates: -6.619, -76.335
+
+#### La Banda de Shilcayo
+
+Code: PE220909, Coordinates: -6.468, -76.272
+
+#### Morales
+
+Code: PE220910, Coordinates: -6.499, -76.42
+
+#### Papaplaya
+
+Code: PE220911, Coordinates: -6.265, -75.648
+
+#### San Antonio
+
+Code: PE220912, Coordinates: -6.397, -76.389
+
+#### Sauce
+
+Code: PE220913, Coordinates: -6.709, -76.213
+
+#### Shapaja
+
+Code: PE220914, Coordinates: -6.579, -76.212
+
+#### Tarapoto
+
+Code: PE220901, Coordinates: -6.491, -76.368
+
+### Tocache
+
+Code: PE2210, Coordinates: -8.241, -76.568
+Districts: 5
+
+#### Nuevo Progreso
+
+Code: PE221002, Coordinates: -8.548, -76.219
+
+#### Polvora
+
+Code: PE221003, Coordinates: -7.983, -76.847
+
+#### Shunte
+
+Code: PE221004, Coordinates: -8.413, -76.888
+
+#### Tocache
+
+Code: PE221001, Coordinates: -8.263, -76.599
+
+#### Uchiza
+
+Code: PE221005, Coordinates: -8.359, -76.343
+

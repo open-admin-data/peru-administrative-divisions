@@ -1,0 +1,47 @@
+{
+  "id": "PE0201",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huaraz",
+    "en": "Huaraz",
+    "slug": "huaraz-pe0201"
+  },
+  "code": {
+    "id": "PE0201",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.574",
+    "lon": "-77.641"
+  },
+  "metadata": {},
+  "source": {}
+}

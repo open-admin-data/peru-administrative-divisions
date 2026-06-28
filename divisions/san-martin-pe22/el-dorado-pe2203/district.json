@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE220302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Agua Blanca",
+      "en": "Agua Blanca",
+      "slug": "agua-blanca-pe220302"
+    },
+    "code": {
+      "id": "PE220302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2203",
+      "level": 2,
+      "name": {
+        "local": "El Dorado",
+        "en": "El Dorado",
+        "slug": "el-dorado-pe2203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2203",
+        "level": 2,
+        "name": {
+          "local": "El Dorado",
+          "en": "El Dorado",
+          "slug": "el-dorado-pe2203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.712",
+      "lon": "-76.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose de Sisa",
+      "en": "San Jose de Sisa",
+      "slug": "san-jose-de-sisa-pe220301"
+    },
+    "code": {
+      "id": "PE220301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2203",
+      "level": 2,
+      "name": {
+        "local": "El Dorado",
+        "en": "El Dorado",
+        "slug": "el-dorado-pe2203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2203",
+        "level": 2,
+        "name": {
+          "local": "El Dorado",
+          "en": "El Dorado",
+          "slug": "el-dorado-pe2203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.615",
+      "lon": "-76.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe220303"
+    },
+    "code": {
+      "id": "PE220303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2203",
+      "level": 2,
+      "name": {
+        "local": "El Dorado",
+        "en": "El Dorado",
+        "slug": "el-dorado-pe2203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2203",
+        "level": 2,
+        "name": {
+          "local": "El Dorado",
+          "en": "El Dorado",
+          "slug": "el-dorado-pe2203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.41",
+      "lon": "-76.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe220304"
+    },
+    "code": {
+      "id": "PE220304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2203",
+      "level": 2,
+      "name": {
+        "local": "El Dorado",
+        "en": "El Dorado",
+        "slug": "el-dorado-pe2203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2203",
+        "level": 2,
+        "name": {
+          "local": "El Dorado",
+          "en": "El Dorado",
+          "slug": "el-dorado-pe2203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.701",
+      "lon": "-76.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shatoja",
+      "en": "Shatoja",
+      "slug": "shatoja-pe220305"
+    },
+    "code": {
+      "id": "PE220305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2203",
+      "level": 2,
+      "name": {
+        "local": "El Dorado",
+        "en": "El Dorado",
+        "slug": "el-dorado-pe2203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2203",
+        "level": 2,
+        "name": {
+          "local": "El Dorado",
+          "en": "El Dorado",
+          "slug": "el-dorado-pe2203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.515",
+      "lon": "-76.684"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

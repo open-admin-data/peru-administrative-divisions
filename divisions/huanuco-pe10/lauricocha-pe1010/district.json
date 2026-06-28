@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE101002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baños",
+      "en": "Banos",
+      "slug": "banos-pe101002"
+    },
+    "code": {
+      "id": "PE101002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.11",
+      "lon": "-76.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jesus",
+      "en": "Jesus",
+      "slug": "jesus-pe101001"
+    },
+    "code": {
+      "id": "PE101001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.213",
+      "lon": "-76.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jivia",
+      "en": "Jivia",
+      "slug": "jivia-pe101003"
+    },
+    "code": {
+      "id": "PE101003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.034",
+      "lon": "-76.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Queropalca",
+      "en": "Queropalca",
+      "slug": "queropalca-pe101004"
+    },
+    "code": {
+      "id": "PE101004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.192",
+      "lon": "-76.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rondos",
+      "en": "Rondos",
+      "slug": "rondos-pe101005"
+    },
+    "code": {
+      "id": "PE101005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.959",
+      "lon": "-76.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco de Asis",
+      "en": "San Francisco de Asis",
+      "slug": "san-francisco-de-asis-pe101006"
+    },
+    "code": {
+      "id": "PE101006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.977",
+      "lon": "-76.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE101007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel de Cauri",
+      "en": "San Miguel de Cauri",
+      "slug": "san-miguel-de-cauri-pe101007"
+    },
+    "code": {
+      "id": "PE101007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1010",
+      "level": 2,
+      "name": {
+        "local": "Lauricocha",
+        "en": "Lauricocha",
+        "slug": "lauricocha-pe1010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1010",
+        "level": 2,
+        "name": {
+          "local": "Lauricocha",
+          "en": "Lauricocha",
+          "slug": "lauricocha-pe1010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.288",
+      "lon": "-76.631"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

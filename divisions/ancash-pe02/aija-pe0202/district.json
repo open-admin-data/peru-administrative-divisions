@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE020201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aija",
+      "en": "Aija",
+      "slug": "aija-pe020201"
+    },
+    "code": {
+      "id": "PE020201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0202",
+      "level": 2,
+      "name": {
+        "local": "Aija",
+        "en": "Aija",
+        "slug": "aija-pe0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0202",
+        "level": 2,
+        "name": {
+          "local": "Aija",
+          "en": "Aija",
+          "slug": "aija-pe0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.796",
+      "lon": "-77.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coris",
+      "en": "Coris",
+      "slug": "coris-pe020202"
+    },
+    "code": {
+      "id": "PE020202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0202",
+      "level": 2,
+      "name": {
+        "local": "Aija",
+        "en": "Aija",
+        "slug": "aija-pe0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0202",
+        "level": 2,
+        "name": {
+          "local": "Aija",
+          "en": "Aija",
+          "slug": "aija-pe0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.802",
+      "lon": "-77.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacllan",
+      "en": "Huacllan",
+      "slug": "huacllan-pe020203"
+    },
+    "code": {
+      "id": "PE020203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0202",
+      "level": 2,
+      "name": {
+        "local": "Aija",
+        "en": "Aija",
+        "slug": "aija-pe0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0202",
+        "level": 2,
+        "name": {
+          "local": "Aija",
+          "en": "Aija",
+          "slug": "aija-pe0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.785",
+      "lon": "-77.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Merced",
+      "en": "La Merced",
+      "slug": "la-merced-pe020204"
+    },
+    "code": {
+      "id": "PE020204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0202",
+      "level": 2,
+      "name": {
+        "local": "Aija",
+        "en": "Aija",
+        "slug": "aija-pe0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0202",
+        "level": 2,
+        "name": {
+          "local": "Aija",
+          "en": "Aija",
+          "slug": "aija-pe0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.698",
+      "lon": "-77.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Succha",
+      "en": "Succha",
+      "slug": "succha-pe020205"
+    },
+    "code": {
+      "id": "PE020205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0202",
+      "level": 2,
+      "name": {
+        "local": "Aija",
+        "en": "Aija",
+        "slug": "aija-pe0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0202",
+        "level": 2,
+        "name": {
+          "local": "Aija",
+          "en": "Aija",
+          "slug": "aija-pe0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.833",
+      "lon": "-77.645"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

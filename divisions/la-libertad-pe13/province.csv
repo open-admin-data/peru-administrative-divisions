@@ -1,0 +1,13 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1302,Ascope,Ascope,ascope-pe1302,PE1302,8,-7.694,-79.173
+PE1303,Bolivar,Bolivar,bolivar-pe1303,PE1303,6,-7.308,-77.733
+PE1304,Chepen,Chepen,chepen-pe1304,PE1304,3,-7.136,-79.477
+PE1311,Gran Chimu,Gran Chimu,gran-chimu-pe1311,PE1311,4,-7.596,-78.588
+PE1305,Julcan,Julcan,julcan-pe1305,PE1305,4,-8.189,-78.461
+PE1306,Otuzco,Otuzco,otuzco-pe1306,PE1306,10,-7.861,-78.516
+PE1307,Pacasmayo,Pacasmayo,pacasmayo-pe1307,PE1307,5,-7.429,-79.406
+PE1308,Pataz,Pataz,pataz-pe1308,PE1308,13,-8.063,-77.191
+PE1309,Sanchez Carrion,Sanchez Carrion,sanchez-carrion-pe1309,PE1309,8,-7.745,-77.94
+PE1310,Santiago de Chuco,Santiago de Chuco,santiago-de-chuco-pe1310,PE1310,8,-8.267,-78.198
+PE1301,Trujillo,Trujillo,trujillo-pe1301,PE1301,11,-8.084,-78.923
+PE1312,Viru,Viru,viru-pe1312,PE1312,3,-8.555,-78.538

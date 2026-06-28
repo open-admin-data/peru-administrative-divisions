@@ -1,0 +1,47 @@
+{
+  "id": "PE1312",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Viru",
+    "en": "Viru",
+    "slug": "viru-pe1312"
+  },
+  "code": {
+    "id": "PE1312",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.555",
+    "lon": "-78.538"
+  },
+  "metadata": {},
+  "source": {}
+}

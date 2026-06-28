@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE250305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alexander Von Humboldt",
+      "en": "Alexander Von Humboldt",
+      "slug": "alexander-von-humboldt-pe250305"
+    },
+    "code": {
+      "id": "PE250305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2503",
+      "level": 2,
+      "name": {
+        "local": "Padre Abad",
+        "en": "Padre Abad",
+        "slug": "padre-abad-pe2503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2503",
+        "level": 2,
+        "name": {
+          "local": "Padre Abad",
+          "en": "Padre Abad",
+          "slug": "padre-abad-pe2503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.822",
+      "lon": "-75.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curimana",
+      "en": "Curimana",
+      "slug": "curimana-pe250303"
+    },
+    "code": {
+      "id": "PE250303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2503",
+      "level": 2,
+      "name": {
+        "local": "Padre Abad",
+        "en": "Padre Abad",
+        "slug": "padre-abad-pe2503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2503",
+        "level": 2,
+        "name": {
+          "local": "Padre Abad",
+          "en": "Padre Abad",
+          "slug": "padre-abad-pe2503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.425",
+      "lon": "-75.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Irazola",
+      "en": "Irazola",
+      "slug": "irazola-pe250302"
+    },
+    "code": {
+      "id": "PE250302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2503",
+      "level": 2,
+      "name": {
+        "local": "Padre Abad",
+        "en": "Padre Abad",
+        "slug": "padre-abad-pe2503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2503",
+        "level": 2,
+        "name": {
+          "local": "Padre Abad",
+          "en": "Padre Abad",
+          "slug": "padre-abad-pe2503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.923",
+      "lon": "-75.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Neshuya",
+      "en": "Neshuya",
+      "slug": "neshuya-pe250304"
+    },
+    "code": {
+      "id": "PE250304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2503",
+      "level": 2,
+      "name": {
+        "local": "Padre Abad",
+        "en": "Padre Abad",
+        "slug": "padre-abad-pe2503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2503",
+        "level": 2,
+        "name": {
+          "local": "Padre Abad",
+          "en": "Padre Abad",
+          "slug": "padre-abad-pe2503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.623",
+      "lon": "-75.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Padre Abad",
+      "en": "Padre Abad",
+      "slug": "padre-abad-pe250301"
+    },
+    "code": {
+      "id": "PE250301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2503",
+      "level": 2,
+      "name": {
+        "local": "Padre Abad",
+        "en": "Padre Abad",
+        "slug": "padre-abad-pe2503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2503",
+        "level": 2,
+        "name": {
+          "local": "Padre Abad",
+          "en": "Padre Abad",
+          "slug": "padre-abad-pe2503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.921",
+      "lon": "-75.652"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

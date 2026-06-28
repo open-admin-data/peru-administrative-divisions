@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE040802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alca",
+      "en": "Alca",
+      "slug": "alca-pe040802"
+    },
+    "code": {
+      "id": "PE040802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.16",
+      "lon": "-72.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Charcana",
+      "en": "Charcana",
+      "slug": "charcana-pe040803"
+    },
+    "code": {
+      "id": "PE040803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.203",
+      "lon": "-73.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cotahuasi",
+      "en": "Cotahuasi",
+      "slug": "cotahuasi-pe040801"
+    },
+    "code": {
+      "id": "PE040801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.293",
+      "lon": "-72.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaynacotas",
+      "en": "Huaynacotas",
+      "slug": "huaynacotas-pe040804"
+    },
+    "code": {
+      "id": "PE040804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.924",
+      "lon": "-72.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampamarca",
+      "en": "Pampamarca",
+      "slug": "pampamarca-pe040805"
+    },
+    "code": {
+      "id": "PE040805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.995",
+      "lon": "-72.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puyca",
+      "en": "Puyca",
+      "slug": "puyca-pe040806"
+    },
+    "code": {
+      "id": "PE040806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.942",
+      "lon": "-72.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quechualla",
+      "en": "Quechualla",
+      "slug": "quechualla-pe040807"
+    },
+    "code": {
+      "id": "PE040807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.289",
+      "lon": "-73.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sayla",
+      "en": "Sayla",
+      "slug": "sayla-pe040808"
+    },
+    "code": {
+      "id": "PE040808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.333",
+      "lon": "-73.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tauria",
+      "en": "Tauria",
+      "slug": "tauria-pe040809"
+    },
+    "code": {
+      "id": "PE040809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.411",
+      "lon": "-73.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040810",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tomepampa",
+      "en": "Tomepampa",
+      "slug": "tomepampa-pe040810"
+    },
+    "code": {
+      "id": "PE040810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.202",
+      "lon": "-72.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040811",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Toro",
+      "en": "Toro",
+      "slug": "toro-pe040811"
+    },
+    "code": {
+      "id": "PE040811",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0408",
+      "level": 2,
+      "name": {
+        "local": "La Union",
+        "en": "La Union",
+        "slug": "la-union-pe0408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0408",
+        "level": 2,
+        "name": {
+          "local": "La Union",
+          "en": "La Union",
+          "slug": "la-union-pe0408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.397",
+      "lon": "-73.019"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

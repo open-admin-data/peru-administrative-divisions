@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PE190101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaupimarca",
+      "en": "Chaupimarca",
+      "slug": "chaupimarca-pe190101"
+    },
+    "code": {
+      "id": "PE190101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.698",
+      "lon": "-76.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huachon",
+      "en": "Huachon",
+      "slug": "huachon-pe190102"
+    },
+    "code": {
+      "id": "PE190102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.577",
+      "lon": "-75.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huariaca",
+      "en": "Huariaca",
+      "slug": "huariaca-pe190103"
+    },
+    "code": {
+      "id": "PE190103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.456",
+      "lon": "-76.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllay",
+      "en": "Huayllay",
+      "slug": "huayllay-pe190104"
+    },
+    "code": {
+      "id": "PE190104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.944",
+      "lon": "-76.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ninacaca",
+      "en": "Ninacaca",
+      "slug": "ninacaca-pe190105"
+    },
+    "code": {
+      "id": "PE190105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.794",
+      "lon": "-76.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pallanchacra",
+      "en": "Pallanchacra",
+      "slug": "pallanchacra-pe190106"
+    },
+    "code": {
+      "id": "PE190106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.425",
+      "lon": "-76.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucartambo",
+      "en": "Paucartambo",
+      "slug": "paucartambo-pe190107"
+    },
+    "code": {
+      "id": "PE190107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.755",
+      "lon": "-75.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco de Asis de Yarusyacan",
+      "en": "San Francisco de Asis de Yarusyacan",
+      "slug": "san-francisco-de-asis-de-yarusyacan-pe190108"
+    },
+    "code": {
+      "id": "PE190108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.549",
+      "lon": "-76.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Simon Bolivar",
+      "en": "Simon Bolivar",
+      "slug": "simon-bolivar-pe190109"
+    },
+    "code": {
+      "id": "PE190109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.72",
+      "lon": "-76.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ticlacayan",
+      "en": "Ticlacayan",
+      "slug": "ticlacayan-pe190110"
+    },
+    "code": {
+      "id": "PE190110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.532",
+      "lon": "-76.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tinyahuarco",
+      "en": "Tinyahuarco",
+      "slug": "tinyahuarco-pe190111"
+    },
+    "code": {
+      "id": "PE190111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.762",
+      "lon": "-76.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vicco",
+      "en": "Vicco",
+      "slug": "vicco-pe190112"
+    },
+    "code": {
+      "id": "PE190112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.868",
+      "lon": "-76.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanacancha",
+      "en": "Yanacancha",
+      "slug": "yanacancha-pe190113"
+    },
+    "code": {
+      "id": "PE190113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1901",
+      "level": 2,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1901",
+        "level": 2,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.635",
+      "lon": "-76.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PE14",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Lambayeque",
+    "en": "Lambayeque",
+    "slug": "lambayeque-pe14"
+  },
+  "code": {
+    "id": "PE14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 3,
+    "district": 38
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.328",
+    "lon": "-80.012"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/lambayeque-pe14/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

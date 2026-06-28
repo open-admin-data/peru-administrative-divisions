@@ -1,0 +1,76 @@
+# Tumbes — Peru Administrative Divisions
+
+> 3 provinces, 13 districts
+> Code: PE24
+> Coordinates: -3.807, -80.488
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Contralmirante Villar
+
+Code: PE2402, Coordinates: -3.926, -80.721
+Districts: 3
+
+#### Canoas de Punta Sal
+
+Code: PE240203, Coordinates: -4.037, -80.885
+
+#### Casitas
+
+Code: PE240202, Coordinates: -4.019, -80.622
+
+#### Zorritos
+
+Code: PE240201, Coordinates: -3.824, -80.717
+
+### Tumbes
+
+Code: PE2401, Coordinates: -3.859, -80.398
+Districts: 6
+
+#### Corrales
+
+Code: PE240102, Coordinates: -3.588, -80.501
+
+#### La Cruz
+
+Code: PE240103, Coordinates: -3.67, -80.566
+
+#### Pampas de Hospital
+
+Code: PE240104, Coordinates: -3.838, -80.353
+
+#### San Jacinto
+
+Code: PE240105, Coordinates: -3.927, -80.495
+
+#### San Juan de la Virgen
+
+Code: PE240106, Coordinates: -3.686, -80.321
+
+#### Tumbes
+
+Code: PE240101, Coordinates: -3.557, -80.417
+
+### Zarumilla
+
+Code: PE2403, Coordinates: -3.654, -80.245
+Districts: 4
+
+#### Aguas Verdes
+
+Code: PE240302, Coordinates: -3.496, -80.248
+
+#### Matapalo
+
+Code: PE240303, Coordinates: -3.772, -80.249
+
+#### Papayal
+
+Code: PE240304, Coordinates: -3.566, -80.286
+
+#### Zarumilla
+
+Code: PE240301, Coordinates: -3.456, -80.3
+

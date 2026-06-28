@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE190302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chontabamba",
+      "en": "Chontabamba",
+      "slug": "chontabamba-pe190302"
+    },
+    "code": {
+      "id": "PE190302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.644",
+      "lon": "-75.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Constitucion",
+      "en": "Constitucion",
+      "slug": "constitucion-pe190308"
+    },
+    "code": {
+      "id": "PE190308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.772",
+      "lon": "-74.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancabamba",
+      "en": "Huancabamba",
+      "slug": "huancabamba-pe190303"
+    },
+    "code": {
+      "id": "PE190303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.403",
+      "lon": "-75.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oxapampa",
+      "en": "Oxapampa",
+      "slug": "oxapampa-pe190301"
+    },
+    "code": {
+      "id": "PE190301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.656",
+      "lon": "-75.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palcazu",
+      "en": "Palcazu",
+      "slug": "palcazu-pe190304"
+    },
+    "code": {
+      "id": "PE190304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.224",
+      "lon": "-75.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pozuzo",
+      "en": "Pozuzo",
+      "slug": "pozuzo-pe190305"
+    },
+    "code": {
+      "id": "PE190305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.122",
+      "lon": "-75.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puerto Bermudez",
+      "en": "Puerto Bermudez",
+      "slug": "puerto-bermudez-pe190306"
+    },
+    "code": {
+      "id": "PE190306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.422",
+      "lon": "-74.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Villa Rica",
+      "en": "Villa Rica",
+      "slug": "villa-rica-pe190307"
+    },
+    "code": {
+      "id": "PE190307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1903",
+      "level": 2,
+      "name": {
+        "local": "Oxapampa",
+        "en": "Oxapampa",
+        "slug": "oxapampa-pe1903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1903",
+        "level": 2,
+        "name": {
+          "local": "Oxapampa",
+          "en": "Oxapampa",
+          "slug": "oxapampa-pe1903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.641",
+      "lon": "-75.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "PE150702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Antioquia",
+      "en": "Antioquia",
+      "slug": "antioquia-pe150702"
+    },
+    "code": {
+      "id": "PE150702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.058",
+      "lon": "-76.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Callahuanca",
+      "en": "Callahuanca",
+      "slug": "callahuanca-pe150703"
+    },
+    "code": {
+      "id": "PE150703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.815",
+      "lon": "-76.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carampoma",
+      "en": "Carampoma",
+      "slug": "carampoma-pe150704"
+    },
+    "code": {
+      "id": "PE150704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.628",
+      "lon": "-76.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chicla",
+      "en": "Chicla",
+      "slug": "chicla-pe150705"
+    },
+    "code": {
+      "id": "PE150705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.673",
+      "lon": "-76.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cuenca",
+      "en": "Cuenca",
+      "slug": "cuenca-pe150706"
+    },
+    "code": {
+      "id": "PE150706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.146",
+      "lon": "-76.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huachupampa",
+      "en": "Huachupampa",
+      "slug": "huachupampa-pe150707"
+    },
+    "code": {
+      "id": "PE150707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.688",
+      "lon": "-76.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanza",
+      "en": "Huanza",
+      "slug": "huanza-pe150708"
+    },
+    "code": {
+      "id": "PE150708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.563",
+      "lon": "-76.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150709",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huarochiri",
+      "en": "Huarochiri",
+      "slug": "huarochiri-pe150709"
+    },
+    "code": {
+      "id": "PE150709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.047",
+      "lon": "-76.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150710",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lahuaytambo",
+      "en": "Lahuaytambo",
+      "slug": "lahuaytambo-pe150710"
+    },
+    "code": {
+      "id": "PE150710",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.097",
+      "lon": "-76.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150711",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Langa",
+      "en": "Langa",
+      "slug": "langa-pe150711"
+    },
+    "code": {
+      "id": "PE150711",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.156",
+      "lon": "-76.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150712",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laraos",
+      "en": "Laraos",
+      "slug": "laraos-pe150712"
+    },
+    "code": {
+      "id": "PE150712",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.58",
+      "lon": "-76.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150713",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariatana",
+      "en": "Mariatana",
+      "slug": "mariatana-pe150713"
+    },
+    "code": {
+      "id": "PE150713",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.266",
+      "lon": "-76.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matucana",
+      "en": "Matucana",
+      "slug": "matucana-pe150701"
+    },
+    "code": {
+      "id": "PE150701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.81",
+      "lon": "-76.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150714",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ricardo Palma",
+      "en": "Ricardo Palma",
+      "slug": "ricardo-palma-pe150714"
+    },
+    "code": {
+      "id": "PE150714",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.939",
+      "lon": "-76.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150715",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Andres de Tupicocha",
+      "en": "San Andres de Tupicocha",
+      "slug": "san-andres-de-tupicocha-pe150715"
+    },
+    "code": {
+      "id": "PE150715",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.987",
+      "lon": "-76.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150716",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-pe150716"
+    },
+    "code": {
+      "id": "PE150716",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.806",
+      "lon": "-76.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150717",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Bartolome",
+      "en": "San Bartolome",
+      "slug": "san-bartolome-pe150717"
+    },
+    "code": {
+      "id": "PE150717",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.916",
+      "lon": "-76.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150718",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Damian",
+      "en": "San Damian",
+      "slug": "san-damian-pe150718"
+    },
+    "code": {
+      "id": "PE150718",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.96",
+      "lon": "-76.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150719",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Iris",
+      "en": "San Juan de Iris",
+      "slug": "san-juan-de-iris-pe150719"
+    },
+    "code": {
+      "id": "PE150719",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.725",
+      "lon": "-76.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150720",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Tantaranche",
+      "en": "San Juan de Tantaranche",
+      "slug": "san-juan-de-tantaranche-pe150720"
+    },
+    "code": {
+      "id": "PE150720",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.01",
+      "lon": "-76.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150721",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Lorenzo de Quinti",
+      "en": "San Lorenzo de Quinti",
+      "slug": "san-lorenzo-de-quinti-pe150721"
+    },
+    "code": {
+      "id": "PE150721",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.107",
+      "lon": "-76.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150722",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Mateo",
+      "en": "San Mateo",
+      "slug": "san-mateo-pe150722"
+    },
+    "code": {
+      "id": "PE150722",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.802",
+      "lon": "-76.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150723",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Mateo de Otao",
+      "en": "San Mateo de Otao",
+      "slug": "san-mateo-de-otao-pe150723"
+    },
+    "code": {
+      "id": "PE150723",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.836",
+      "lon": "-76.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150724",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Casta",
+      "en": "San Pedro de Casta",
+      "slug": "san-pedro-de-casta-pe150724"
+    },
+    "code": {
+      "id": "PE150724",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.774",
+      "lon": "-76.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150725",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Huancayre",
+      "en": "San Pedro de Huancayre",
+      "slug": "san-pedro-de-huancayre-pe150725"
+    },
+    "code": {
+      "id": "PE150725",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.094",
+      "lon": "-76.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150726",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sangallaya",
+      "en": "Sangallaya",
+      "slug": "sangallaya-pe150726"
+    },
+    "code": {
+      "id": "PE150726",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.219",
+      "lon": "-76.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150727",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz de Cocachacra",
+      "en": "Santa Cruz de Cocachacra",
+      "slug": "santa-cruz-de-cocachacra-pe150727"
+    },
+    "code": {
+      "id": "PE150727",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.927",
+      "lon": "-76.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150728",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Eulalia",
+      "en": "Santa Eulalia",
+      "slug": "santa-eulalia-pe150728"
+    },
+    "code": {
+      "id": "PE150728",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.844",
+      "lon": "-76.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150729",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Anchucaya",
+      "en": "Santiago de Anchucaya",
+      "slug": "santiago-de-anchucaya-pe150729"
+    },
+    "code": {
+      "id": "PE150729",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.041",
+      "lon": "-76.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150730",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Tuna",
+      "en": "Santiago de Tuna",
+      "slug": "santiago-de-tuna-pe150730"
+    },
+    "code": {
+      "id": "PE150730",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.979",
+      "lon": "-76.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150731",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Domingo de los Olleros",
+      "en": "Santo Domingo de los Olleros",
+      "slug": "santo-domingo-de-los-olleros-pe150731"
+    },
+    "code": {
+      "id": "PE150731",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.269",
+      "lon": "-76.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150732",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Surco",
+      "en": "Surco",
+      "slug": "surco-pe150732"
+    },
+    "code": {
+      "id": "PE150732",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1507",
+      "level": 2,
+      "name": {
+        "local": "Huarochiri",
+        "en": "Huarochiri",
+        "slug": "huarochiri-pe1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1507",
+        "level": 2,
+        "name": {
+          "local": "Huarochiri",
+          "en": "Huarochiri",
+          "slug": "huarochiri-pe1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.868",
+      "lon": "-76.458"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

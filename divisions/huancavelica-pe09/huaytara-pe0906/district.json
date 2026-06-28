@@ -1,0 +1,866 @@
+[
+  {
+    "id": "PE090602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayavi",
+      "en": "Ayavi",
+      "slug": "ayavi-pe090602"
+    },
+    "code": {
+      "id": "PE090602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.724",
+      "lon": "-75.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cordova",
+      "en": "Cordova",
+      "slug": "cordova-pe090603"
+    },
+    "code": {
+      "id": "PE090603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.008",
+      "lon": "-75.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayacundo Arma",
+      "en": "Huayacundo Arma",
+      "slug": "huayacundo-arma-pe090604"
+    },
+    "code": {
+      "id": "PE090604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.559",
+      "lon": "-75.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaytara",
+      "en": "Huaytara",
+      "slug": "huaytara-pe090601"
+    },
+    "code": {
+      "id": "PE090601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.666",
+      "lon": "-75.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laramarca",
+      "en": "Laramarca",
+      "slug": "laramarca-pe090605"
+    },
+    "code": {
+      "id": "PE090605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.906",
+      "lon": "-75.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocoyo",
+      "en": "Ocoyo",
+      "slug": "ocoyo-pe090606"
+    },
+    "code": {
+      "id": "PE090606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.044",
+      "lon": "-75.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pilpichaca",
+      "en": "Pilpichaca",
+      "slug": "pilpichaca-pe090607"
+    },
+    "code": {
+      "id": "PE090607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.463",
+      "lon": "-74.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Querco",
+      "en": "Querco",
+      "slug": "querco-pe090608"
+    },
+    "code": {
+      "id": "PE090608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.885",
+      "lon": "-74.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quito-Arma",
+      "en": "Quito-Arma",
+      "slug": "quito-arma-pe090609"
+    },
+    "code": {
+      "id": "PE090609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.533",
+      "lon": "-75.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Antonio de Cusicancha",
+      "en": "San Antonio de Cusicancha",
+      "slug": "san-antonio-de-cusicancha-pe090610"
+    },
+    "code": {
+      "id": "PE090610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.459",
+      "lon": "-75.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco de Sangayaico",
+      "en": "San Francisco de Sangayaico",
+      "slug": "san-francisco-de-sangayaico-pe090611"
+    },
+    "code": {
+      "id": "PE090611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.785",
+      "lon": "-75.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090612",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Isidro",
+      "en": "San Isidro",
+      "slug": "san-isidro-pe090612"
+    },
+    "code": {
+      "id": "PE090612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.979",
+      "lon": "-75.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090613",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Chocorvos",
+      "en": "Santiago de Chocorvos",
+      "slug": "santiago-de-chocorvos-pe090613"
+    },
+    "code": {
+      "id": "PE090613",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.793",
+      "lon": "-75.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090614",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Quirahuara",
+      "en": "Santiago de Quirahuara",
+      "slug": "santiago-de-quirahuara-pe090614"
+    },
+    "code": {
+      "id": "PE090614",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.057",
+      "lon": "-74.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090615",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Domingo de Capillas",
+      "en": "Santo Domingo de Capillas",
+      "slug": "santo-domingo-de-capillas-pe090615"
+    },
+    "code": {
+      "id": "PE090615",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.653",
+      "lon": "-75.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090616",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambo",
+      "en": "Tambo",
+      "slug": "tambo-pe090616"
+    },
+    "code": {
+      "id": "PE090616",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0906",
+      "level": 2,
+      "name": {
+        "local": "Huaytara",
+        "en": "Huaytara",
+        "slug": "huaytara-pe0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0906",
+        "level": 2,
+        "name": {
+          "local": "Huaytara",
+          "en": "Huaytara",
+          "slug": "huaytara-pe0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.594",
+      "lon": "-75.189"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

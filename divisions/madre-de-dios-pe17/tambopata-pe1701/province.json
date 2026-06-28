@@ -1,0 +1,47 @@
+{
+  "id": "PE1701",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tambopata",
+    "en": "Tambopata",
+    "slug": "tambopata-pe1701"
+  },
+  "code": {
+    "id": "PE1701",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE17",
+    "level": 1,
+    "name": {
+      "local": "Madre de Dios",
+      "en": "Madre de Dios",
+      "slug": "madre-de-dios-pe17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.188",
+    "lon": "-69.598"
+  },
+  "metadata": {},
+  "source": {}
+}

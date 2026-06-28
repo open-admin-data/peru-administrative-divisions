@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE040702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cocachacra",
+      "en": "Cocachacra",
+      "slug": "cocachacra-pe040702"
+    },
+    "code": {
+      "id": "PE040702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0407",
+      "level": 2,
+      "name": {
+        "local": "Islay",
+        "en": "Islay",
+        "slug": "islay-pe0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0407",
+        "level": 2,
+        "name": {
+          "local": "Islay",
+          "en": "Islay",
+          "slug": "islay-pe0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.902",
+      "lon": "-71.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dean Valdivia",
+      "en": "Dean Valdivia",
+      "slug": "dean-valdivia-pe040703"
+    },
+    "code": {
+      "id": "PE040703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0407",
+      "level": 2,
+      "name": {
+        "local": "Islay",
+        "en": "Islay",
+        "slug": "islay-pe0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0407",
+        "level": 2,
+        "name": {
+          "local": "Islay",
+          "en": "Islay",
+          "slug": "islay-pe0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.101",
+      "lon": "-71.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Islay",
+      "en": "Islay",
+      "slug": "islay-pe040704"
+    },
+    "code": {
+      "id": "PE040704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0407",
+      "level": 2,
+      "name": {
+        "local": "Islay",
+        "en": "Islay",
+        "slug": "islay-pe0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0407",
+        "level": 2,
+        "name": {
+          "local": "Islay",
+          "en": "Islay",
+          "slug": "islay-pe0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.895",
+      "lon": "-72.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mejia",
+      "en": "Mejia",
+      "slug": "mejia-pe040705"
+    },
+    "code": {
+      "id": "PE040705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0407",
+      "level": 2,
+      "name": {
+        "local": "Islay",
+        "en": "Islay",
+        "slug": "islay-pe0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0407",
+        "level": 2,
+        "name": {
+          "local": "Islay",
+          "en": "Islay",
+          "slug": "islay-pe0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.042",
+      "lon": "-71.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mollendo",
+      "en": "Mollendo",
+      "slug": "mollendo-pe040701"
+    },
+    "code": {
+      "id": "PE040701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0407",
+      "level": 2,
+      "name": {
+        "local": "Islay",
+        "en": "Islay",
+        "slug": "islay-pe0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0407",
+        "level": 2,
+        "name": {
+          "local": "Islay",
+          "en": "Islay",
+          "slug": "islay-pe0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.871",
+      "lon": "-71.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Punta de Bombon",
+      "en": "Punta de Bombon",
+      "slug": "punta-de-bombon-pe040706"
+    },
+    "code": {
+      "id": "PE040706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0407",
+      "level": 2,
+      "name": {
+        "local": "Islay",
+        "en": "Islay",
+        "slug": "islay-pe0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0407",
+        "level": 2,
+        "name": {
+          "local": "Islay",
+          "en": "Islay",
+          "slug": "islay-pe0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.171",
+      "lon": "-71.603"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

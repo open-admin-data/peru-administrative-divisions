@@ -1,0 +1,47 @@
+{
+  "id": "PE0106",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Rodriguez de Mendoza",
+    "en": "Rodriguez de Mendoza",
+    "slug": "rodriguez-de-mendoza-pe0106"
+  },
+  "code": {
+    "id": "PE0106",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE01",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.364",
+    "lon": "-77.5"
+  },
+  "metadata": {},
+  "source": {}
+}

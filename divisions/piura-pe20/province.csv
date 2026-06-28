@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE2002,Ayabaca,Ayabaca,ayabaca-pe2002,PE2002,10,-4.698,-79.737
+PE2003,Huancabamba,Huancabamba,huancabamba-pe2003,PE2003,8,-5.401,-79.533
+PE2004,Morropon,Morropon,morropon-pe2004,PE2004,10,-5.271,-80.014
+PE2005,Paita,Paita,paita-pe2005,PE2005,7,-5.08,-80.968
+PE2001,Piura,Piura,piura-pe2001,PE2001,10,-5.19,-80.572
+PE2008,Sechura,Sechura,sechura-pe2008,PE2008,6,-5.861,-80.615
+PE2006,Sullana,Sullana,sullana-pe2006,PE2006,8,-4.688,-80.635
+PE2007,Talara,Talara,talara-pe2007,PE2007,6,-4.452,-81.066

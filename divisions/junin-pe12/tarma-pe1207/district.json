@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE120702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acobamba",
+      "en": "Acobamba",
+      "slug": "acobamba-pe120702"
+    },
+    "code": {
+      "id": "PE120702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.349",
+      "lon": "-75.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaricolca",
+      "en": "Huaricolca",
+      "slug": "huaricolca-pe120703"
+    },
+    "code": {
+      "id": "PE120703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.522",
+      "lon": "-75.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huasahuasi",
+      "en": "Huasahuasi",
+      "slug": "huasahuasi-pe120704"
+    },
+    "code": {
+      "id": "PE120704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.109",
+      "lon": "-75.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Union",
+      "en": "La Union",
+      "slug": "la-union-pe120705"
+    },
+    "code": {
+      "id": "PE120705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.363",
+      "lon": "-75.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palca",
+      "en": "Palca",
+      "slug": "palca-pe120706"
+    },
+    "code": {
+      "id": "PE120706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.326",
+      "lon": "-75.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palcamayo",
+      "en": "Palcamayo",
+      "slug": "palcamayo-pe120707"
+    },
+    "code": {
+      "id": "PE120707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.261",
+      "lon": "-75.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Cajas",
+      "en": "San Pedro de Cajas",
+      "slug": "san-pedro-de-cajas-pe120708"
+    },
+    "code": {
+      "id": "PE120708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.141",
+      "lon": "-75.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120709",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tapo",
+      "en": "Tapo",
+      "slug": "tapo-pe120709"
+    },
+    "code": {
+      "id": "PE120709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.434",
+      "lon": "-75.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarma",
+      "en": "Tarma",
+      "slug": "tarma-pe120701"
+    },
+    "code": {
+      "id": "PE120701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1207",
+      "level": 2,
+      "name": {
+        "local": "Tarma",
+        "en": "Tarma",
+        "slug": "tarma-pe1207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1207",
+        "level": 2,
+        "name": {
+          "local": "Tarma",
+          "en": "Tarma",
+          "slug": "tarma-pe1207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.459",
+      "lon": "-75.757"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0809",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "La Convencion",
+    "en": "La Convencion",
+    "slug": "la-convencion-pe0809"
+  },
+  "code": {
+    "id": "PE0809",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-12.336",
+    "lon": "-72.769"
+  },
+  "metadata": {},
+  "source": {}
+}

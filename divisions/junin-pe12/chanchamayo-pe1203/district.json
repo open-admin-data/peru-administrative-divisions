@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE120301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chanchamayo",
+      "en": "Chanchamayo",
+      "slug": "chanchamayo-pe120301"
+    },
+    "code": {
+      "id": "PE120301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1203",
+      "level": 2,
+      "name": {
+        "local": "Chanchamayo",
+        "en": "Chanchamayo",
+        "slug": "chanchamayo-pe1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1203",
+        "level": 2,
+        "name": {
+          "local": "Chanchamayo",
+          "en": "Chanchamayo",
+          "slug": "chanchamayo-pe1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.059",
+      "lon": "-75.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Perene",
+      "en": "Perene",
+      "slug": "perene-pe120302"
+    },
+    "code": {
+      "id": "PE120302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1203",
+      "level": 2,
+      "name": {
+        "local": "Chanchamayo",
+        "en": "Chanchamayo",
+        "slug": "chanchamayo-pe1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1203",
+        "level": 2,
+        "name": {
+          "local": "Chanchamayo",
+          "en": "Chanchamayo",
+          "slug": "chanchamayo-pe1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.96",
+      "lon": "-75.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pichanaqui",
+      "en": "Pichanaqui",
+      "slug": "pichanaqui-pe120303"
+    },
+    "code": {
+      "id": "PE120303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1203",
+      "level": 2,
+      "name": {
+        "local": "Chanchamayo",
+        "en": "Chanchamayo",
+        "slug": "chanchamayo-pe1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1203",
+        "level": 2,
+        "name": {
+          "local": "Chanchamayo",
+          "en": "Chanchamayo",
+          "slug": "chanchamayo-pe1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.002",
+      "lon": "-74.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Luis de Shuaro",
+      "en": "San Luis de Shuaro",
+      "slug": "san-luis-de-shuaro-pe120304"
+    },
+    "code": {
+      "id": "PE120304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1203",
+      "level": 2,
+      "name": {
+        "local": "Chanchamayo",
+        "en": "Chanchamayo",
+        "slug": "chanchamayo-pe1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1203",
+        "level": 2,
+        "name": {
+          "local": "Chanchamayo",
+          "en": "Chanchamayo",
+          "slug": "chanchamayo-pe1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.842",
+      "lon": "-75.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Ramon",
+      "en": "San Ramon",
+      "slug": "san-ramon-pe120305"
+    },
+    "code": {
+      "id": "PE120305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1203",
+      "level": 2,
+      "name": {
+        "local": "Chanchamayo",
+        "en": "Chanchamayo",
+        "slug": "chanchamayo-pe1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1203",
+        "level": 2,
+        "name": {
+          "local": "Chanchamayo",
+          "en": "Chanchamayo",
+          "slug": "chanchamayo-pe1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.155",
+      "lon": "-75.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vitoc",
+      "en": "Vitoc",
+      "slug": "vitoc-pe120306"
+    },
+    "code": {
+      "id": "PE120306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1203",
+      "level": 2,
+      "name": {
+        "local": "Chanchamayo",
+        "en": "Chanchamayo",
+        "slug": "chanchamayo-pe1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1203",
+        "level": 2,
+        "name": {
+          "local": "Chanchamayo",
+          "en": "Chanchamayo",
+          "slug": "chanchamayo-pe1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.259",
+      "lon": "-75.3"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

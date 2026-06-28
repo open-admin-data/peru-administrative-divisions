@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE022002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cascapara",
+      "en": "Cascapara",
+      "slug": "cascapara-pe022002"
+    },
+    "code": {
+      "id": "PE022002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.325",
+      "lon": "-77.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mancos",
+      "en": "Mancos",
+      "slug": "mancos-pe022003"
+    },
+    "code": {
+      "id": "PE022003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.189",
+      "lon": "-77.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matacoto",
+      "en": "Matacoto",
+      "slug": "matacoto-pe022004"
+    },
+    "code": {
+      "id": "PE022004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.161",
+      "lon": "-77.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quillo",
+      "en": "Quillo",
+      "slug": "quillo-pe022005"
+    },
+    "code": {
+      "id": "PE022005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.332",
+      "lon": "-77.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ranrahirca",
+      "en": "Ranrahirca",
+      "slug": "ranrahirca-pe022006"
+    },
+    "code": {
+      "id": "PE022006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.156",
+      "lon": "-77.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shupluy",
+      "en": "Shupluy",
+      "slug": "shupluy-pe022007"
+    },
+    "code": {
+      "id": "PE022007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.31",
+      "lon": "-77.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022008",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanama",
+      "en": "Yanama",
+      "slug": "yanama-pe022008"
+    },
+    "code": {
+      "id": "PE022008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.004",
+      "lon": "-77.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE022001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yungay",
+      "en": "Yungay",
+      "slug": "yungay-pe022001"
+    },
+    "code": {
+      "id": "PE022001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0220",
+      "level": 2,
+      "name": {
+        "local": "Yungay",
+        "en": "Yungay",
+        "slug": "yungay-pe0220"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0220",
+        "level": 2,
+        "name": {
+          "local": "Yungay",
+          "en": "Yungay",
+          "slug": "yungay-pe0220"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.086",
+      "lon": "-77.677"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

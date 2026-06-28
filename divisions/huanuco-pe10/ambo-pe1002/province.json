@@ -1,0 +1,47 @@
+{
+  "id": "PE1002",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Ambo",
+    "en": "Ambo",
+    "slug": "ambo-pe1002"
+  },
+  "code": {
+    "id": "PE1002",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE10",
+    "level": 1,
+    "name": {
+      "local": "Huanuco",
+      "en": "Huanuco",
+      "slug": "huanuco-pe10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.223",
+    "lon": "-76.242"
+  },
+  "metadata": {},
+  "source": {}
+}

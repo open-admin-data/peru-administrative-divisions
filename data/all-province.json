@@ -1,0 +1,9214 @@
+[
+  {
+    "id": "PE0301",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Abancay",
+      "en": "Abancay",
+      "slug": "abancay-pe0301"
+    },
+    "code": {
+      "id": "PE0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.777",
+      "lon": "-72.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0902",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Acobamba",
+      "en": "Acobamba",
+      "slug": "acobamba-pe0902"
+    },
+    "code": {
+      "id": "PE0902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.779",
+      "lon": "-74.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0802",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Acomayo",
+      "en": "Acomayo",
+      "slug": "acomayo-pe0802"
+    },
+    "code": {
+      "id": "PE0802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.925",
+      "lon": "-71.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0202",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Aija",
+      "en": "Aija",
+      "slug": "aija-pe0202"
+    },
+    "code": {
+      "id": "PE0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.768",
+      "lon": "-77.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1602",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Alto Amazonas",
+      "en": "Alto Amazonas",
+      "slug": "alto-amazonas-pe1602"
+    },
+    "code": {
+      "id": "PE1602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.914",
+      "lon": "-75.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1002",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ambo",
+      "en": "Ambo",
+      "slug": "ambo-pe1002"
+    },
+    "code": {
+      "id": "PE1002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.223",
+      "lon": "-76.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0302",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Andahuaylas",
+      "en": "Andahuaylas",
+      "slug": "andahuaylas-pe0302"
+    },
+    "code": {
+      "id": "PE0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.978",
+      "lon": "-73.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0903",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Angaraes",
+      "en": "Angaraes",
+      "slug": "angaraes-pe0903"
+    },
+    "code": {
+      "id": "PE0903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.058",
+      "lon": "-74.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0803",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Anta",
+      "en": "Anta",
+      "slug": "anta-pe0803"
+    },
+    "code": {
+      "id": "PE0803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.499",
+      "lon": "-72.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0303",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Antabamba",
+      "en": "Antabamba",
+      "slug": "antabamba-pe0303"
+    },
+    "code": {
+      "id": "PE0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.434",
+      "lon": "-72.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0203",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Antonio Raymondi",
+      "en": "Antonio Raymondi",
+      "slug": "antonio-raymondi-pe0203"
+    },
+    "code": {
+      "id": "PE0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.136",
+      "lon": "-77.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0401",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe0401"
+    },
+    "code": {
+      "id": "PE0401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.361",
+      "lon": "-71.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1302",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ascope",
+      "en": "Ascope",
+      "slug": "ascope-pe1302"
+    },
+    "code": {
+      "id": "PE1302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.694",
+      "lon": "-79.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0204",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Asuncion",
+      "en": "Asuncion",
+      "slug": "asuncion-pe0204"
+    },
+    "code": {
+      "id": "PE0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.19",
+      "lon": "-77.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2502",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Atalaya",
+      "en": "Atalaya",
+      "slug": "atalaya-pe2502"
+    },
+    "code": {
+      "id": "PE2502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.43",
+      "lon": "-73.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2002",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ayabaca",
+      "en": "Ayabaca",
+      "slug": "ayabaca-pe2002"
+    },
+    "code": {
+      "id": "PE2002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.698",
+      "lon": "-79.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0304",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Aymaraes",
+      "en": "Aymaraes",
+      "slug": "aymaraes-pe0304"
+    },
+    "code": {
+      "id": "PE0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.321",
+      "lon": "-73.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2102",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Azangaro",
+      "en": "Azangaro",
+      "slug": "azangaro-pe2102"
+    },
+    "code": {
+      "id": "PE2102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.836",
+      "lon": "-70.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0102",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bagua",
+      "en": "Bagua",
+      "slug": "bagua-pe0102"
+    },
+    "code": {
+      "id": "PE0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.117",
+      "lon": "-78.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1502",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Barranca",
+      "en": "Barranca",
+      "slug": "barranca-pe1502"
+    },
+    "code": {
+      "id": "PE1502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.626",
+      "lon": "-77.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2202",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bellavista",
+      "en": "Bellavista",
+      "slug": "bellavista-pe2202"
+    },
+    "code": {
+      "id": "PE2202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.552",
+      "lon": "-76.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1303",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bolivar",
+      "en": "Bolivar",
+      "slug": "bolivar-pe1303"
+    },
+    "code": {
+      "id": "PE1303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.308",
+      "lon": "-77.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0205",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bolognesi",
+      "en": "Bolognesi",
+      "slug": "bolognesi-pe0205"
+    },
+    "code": {
+      "id": "PE0205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.093",
+      "lon": "-77.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0103",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bongara",
+      "en": "Bongara",
+      "slug": "bongara-pe0103"
+    },
+    "code": {
+      "id": "PE0103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.632",
+      "lon": "-77.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0602",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cajabamba",
+      "en": "Cajabamba",
+      "slug": "cajabamba-pe0602"
+    },
+    "code": {
+      "id": "PE0602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.554",
+      "lon": "-78.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0601",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe0601"
+    },
+    "code": {
+      "id": "PE0601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.178",
+      "lon": "-78.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1503",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cajatambo",
+      "en": "Cajatambo",
+      "slug": "cajatambo-pe1503"
+    },
+    "code": {
+      "id": "PE1503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.486",
+      "lon": "-77.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0804",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Calca",
+      "en": "Calca",
+      "slug": "calca-pe0804"
+    },
+    "code": {
+      "id": "PE0804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.041",
+      "lon": "-72.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0701",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Callao",
+      "en": "Callao",
+      "slug": "callao-pe0701"
+    },
+    "code": {
+      "id": "PE0701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE07",
+      "level": 1,
+      "name": {
+        "local": "Callao",
+        "en": "Callao",
+        "slug": "callao-pe07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE07",
+        "level": 1,
+        "name": {
+          "local": "Callao",
+          "en": "Callao",
+          "slug": "callao-pe07"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.949",
+      "lon": "-77.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0402",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Camana",
+      "en": "Camana",
+      "slug": "camana-pe0402"
+    },
+    "code": {
+      "id": "PE0402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.401",
+      "lon": "-72.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0805",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Canas",
+      "en": "Canas",
+      "slug": "canas-pe0805"
+    },
+    "code": {
+      "id": "PE0805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.371",
+      "lon": "-71.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0806",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Canchis",
+      "en": "Canchis",
+      "slug": "canchis-pe0806"
+    },
+    "code": {
+      "id": "PE0806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.099",
+      "lon": "-71.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2302",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Candarave",
+      "en": "Candarave",
+      "slug": "candarave-pe2302"
+    },
+    "code": {
+      "id": "PE2302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.115",
+      "lon": "-70.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1505",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cañete",
+      "en": "Canete",
+      "slug": "canete-pe1505"
+    },
+    "code": {
+      "id": "PE1505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.8",
+      "lon": "-76.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0502",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cangallo",
+      "en": "Cangallo",
+      "slug": "cangallo-pe0502"
+    },
+    "code": {
+      "id": "PE0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.505",
+      "lon": "-74.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1504",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Canta",
+      "en": "Canta",
+      "slug": "canta-pe1504"
+    },
+    "code": {
+      "id": "PE1504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.534",
+      "lon": "-76.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2103",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Carabaya",
+      "en": "Carabaya",
+      "slug": "carabaya-pe2103"
+    },
+    "code": {
+      "id": "PE2103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.816",
+      "lon": "-70.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0403",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Caraveli",
+      "en": "Caraveli",
+      "slug": "caraveli-pe0403"
+    },
+    "code": {
+      "id": "PE0403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.752",
+      "lon": "-73.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0206",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Carhuaz",
+      "en": "Carhuaz",
+      "slug": "carhuaz-pe0206"
+    },
+    "code": {
+      "id": "PE0206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.267",
+      "lon": "-77.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0207",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Carlos Fermin Fitzcarrald",
+      "en": "Carlos Fermin Fitzcarrald",
+      "slug": "carlos-fermin-fitzcarrald-pe0207"
+    },
+    "code": {
+      "id": "PE0207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.052",
+      "lon": "-77.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0208",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Casma",
+      "en": "Casma",
+      "slug": "casma-pe0208"
+    },
+    "code": {
+      "id": "PE0208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.498",
+      "lon": "-78.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0404",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Castilla",
+      "en": "Castilla",
+      "slug": "castilla-pe0404"
+    },
+    "code": {
+      "id": "PE0404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.634",
+      "lon": "-72.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0904",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Castrovirreyna",
+      "en": "Castrovirreyna",
+      "slug": "castrovirreyna-pe0904"
+    },
+    "code": {
+      "id": "PE0904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.15",
+      "lon": "-75.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0405",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Caylloma",
+      "en": "Caylloma",
+      "slug": "caylloma-pe0405"
+    },
+    "code": {
+      "id": "PE0405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.701",
+      "lon": "-71.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0603",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Celendin",
+      "en": "Celendin",
+      "slug": "celendin-pe0603"
+    },
+    "code": {
+      "id": "PE0603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.771",
+      "lon": "-78.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0101",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chachapoyas",
+      "en": "Chachapoyas",
+      "slug": "chachapoyas-pe0101"
+    },
+    "code": {
+      "id": "PE0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.465",
+      "lon": "-77.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1203",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chanchamayo",
+      "en": "Chanchamayo",
+      "slug": "chanchamayo-pe1203"
+    },
+    "code": {
+      "id": "PE1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.001",
+      "lon": "-75.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1304",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chepen",
+      "en": "Chepen",
+      "slug": "chepen-pe1304"
+    },
+    "code": {
+      "id": "PE1304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.136",
+      "lon": "-79.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1401",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chiclayo",
+      "en": "Chiclayo",
+      "slug": "chiclayo-pe1401"
+    },
+    "code": {
+      "id": "PE1401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE14",
+      "level": 1,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.829",
+      "lon": "-79.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1102",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chincha",
+      "en": "Chincha",
+      "slug": "chincha-pe1102"
+    },
+    "code": {
+      "id": "PE1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.298",
+      "lon": "-75.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0306",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chincheros",
+      "en": "Chincheros",
+      "slug": "chincheros-pe0306"
+    },
+    "code": {
+      "id": "PE0306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.454",
+      "lon": "-73.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0604",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chota",
+      "en": "Chota",
+      "slug": "chota-pe0604"
+    },
+    "code": {
+      "id": "PE0604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.383",
+      "lon": "-79.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2104",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chucuito",
+      "en": "Chucuito",
+      "slug": "chucuito-pe2104"
+    },
+    "code": {
+      "id": "PE2104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.675",
+      "lon": "-69.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0807",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chumbivilcas",
+      "en": "Chumbivilcas",
+      "slug": "chumbivilcas-pe0807"
+    },
+    "code": {
+      "id": "PE0807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.412",
+      "lon": "-71.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1209",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chupaca",
+      "en": "Chupaca",
+      "slug": "chupaca-pe1209"
+    },
+    "code": {
+      "id": "PE1209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.21",
+      "lon": "-75.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0905",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Churcampa",
+      "en": "Churcampa",
+      "slug": "churcampa-pe0905"
+    },
+    "code": {
+      "id": "PE0905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.599",
+      "lon": "-74.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1202",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Concepcion",
+      "en": "Concepcion",
+      "slug": "concepcion-pe1202"
+    },
+    "code": {
+      "id": "PE1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.807",
+      "lon": "-75.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0406",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Condesuyos",
+      "en": "Condesuyos",
+      "slug": "condesuyos-pe0406"
+    },
+    "code": {
+      "id": "PE0406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.547",
+      "lon": "-72.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0104",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Condorcanqui",
+      "en": "Condorcanqui",
+      "slug": "condorcanqui-pe0104"
+    },
+    "code": {
+      "id": "PE0104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.2",
+      "lon": "-78.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2402",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Contralmirante Villar",
+      "en": "Contralmirante Villar",
+      "slug": "contralmirante-villar-pe2402"
+    },
+    "code": {
+      "id": "PE2402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE24",
+      "level": 1,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.926",
+      "lon": "-80.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0605",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Contumaza",
+      "en": "Contumaza",
+      "slug": "contumaza-pe0605"
+    },
+    "code": {
+      "id": "PE0605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.42",
+      "lon": "-78.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2501",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Coronel Portillo",
+      "en": "Coronel Portillo",
+      "slug": "coronel-portillo-pe2501"
+    },
+    "code": {
+      "id": "PE2501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.678",
+      "lon": "-73.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0209",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Corongo",
+      "en": "Corongo",
+      "slug": "corongo-pe0209"
+    },
+    "code": {
+      "id": "PE0209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.563",
+      "lon": "-77.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0305",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cotabambas",
+      "en": "Cotabambas",
+      "slug": "cotabambas-pe0305"
+    },
+    "code": {
+      "id": "PE0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.041",
+      "lon": "-72.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0801",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe0801"
+    },
+    "code": {
+      "id": "PE0801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.539",
+      "lon": "-71.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0606",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cutervo",
+      "en": "Cutervo",
+      "slug": "cutervo-pe0606"
+    },
+    "code": {
+      "id": "PE0606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.165",
+      "lon": "-78.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1902",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Daniel Alcides Carrion",
+      "en": "Daniel Alcides Carrion",
+      "slug": "daniel-alcides-carrion-pe1902"
+    },
+    "code": {
+      "id": "PE1902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE19",
+      "level": 1,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.517",
+      "lon": "-76.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1607",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Datem del Marañon",
+      "en": "Datem del Maranon",
+      "slug": "datem-del-maranon-pe1607"
+    },
+    "code": {
+      "id": "PE1607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.129",
+      "lon": "-76.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1003",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Dos de Mayo",
+      "en": "Dos de Mayo",
+      "slug": "dos-de-mayo-pe1003"
+    },
+    "code": {
+      "id": "PE1003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.7",
+      "lon": "-76.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2105",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "El Collao",
+      "en": "El Collao",
+      "slug": "el-collao-pe2105"
+    },
+    "code": {
+      "id": "PE2105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.626",
+      "lon": "-69.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2203",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "El Dorado",
+      "en": "El Dorado",
+      "slug": "el-dorado-pe2203"
+    },
+    "code": {
+      "id": "PE2203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.538",
+      "lon": "-76.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0808",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Espinar",
+      "en": "Espinar",
+      "slug": "espinar-pe0808"
+    },
+    "code": {
+      "id": "PE0808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.994",
+      "lon": "-71.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1402",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ferreñafe",
+      "en": "Ferrenafe",
+      "slug": "ferrenafe-pe1402"
+    },
+    "code": {
+      "id": "PE1402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE14",
+      "level": 1,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.346",
+      "lon": "-79.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1802",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "General Sanchez Cerro",
+      "en": "General Sanchez Cerro",
+      "slug": "general-sanchez-cerro-pe1802"
+    },
+    "code": {
+      "id": "PE1802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.478",
+      "lon": "-70.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1311",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Gran Chimu",
+      "en": "Gran Chimu",
+      "slug": "gran-chimu-pe1311"
+    },
+    "code": {
+      "id": "PE1311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.596",
+      "lon": "-78.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0307",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Grau",
+      "en": "Grau",
+      "slug": "grau-pe0307"
+    },
+    "code": {
+      "id": "PE0307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.046",
+      "lon": "-72.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1004",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huacaybamba",
+      "en": "Huacaybamba",
+      "slug": "huacaybamba-pe1004"
+    },
+    "code": {
+      "id": "PE1004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.003",
+      "lon": "-76.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0607",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Hualgayoc",
+      "en": "Hualgayoc",
+      "slug": "hualgayoc-pe0607"
+    },
+    "code": {
+      "id": "PE0607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.714",
+      "lon": "-78.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2204",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huallaga",
+      "en": "Huallaga",
+      "slug": "huallaga-pe2204"
+    },
+    "code": {
+      "id": "PE2204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.751",
+      "lon": "-76.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1005",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huamalies",
+      "en": "Huamalies",
+      "slug": "huamalies-pe1005"
+    },
+    "code": {
+      "id": "PE1005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.407",
+      "lon": "-76.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0501",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huamanga",
+      "en": "Huamanga",
+      "slug": "huamanga-pe0501"
+    },
+    "code": {
+      "id": "PE0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.262",
+      "lon": "-74.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0503",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huanca Sancos",
+      "en": "Huanca Sancos",
+      "slug": "huanca-sancos-pe0503"
+    },
+    "code": {
+      "id": "PE0503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.931",
+      "lon": "-74.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2003",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancabamba",
+      "en": "Huancabamba",
+      "slug": "huancabamba-pe2003"
+    },
+    "code": {
+      "id": "PE2003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.401",
+      "lon": "-79.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2106",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancane",
+      "en": "Huancane",
+      "slug": "huancane-pe2106"
+    },
+    "code": {
+      "id": "PE2106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.15",
+      "lon": "-69.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0901",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe0901"
+    },
+    "code": {
+      "id": "PE0901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.772",
+      "lon": "-75.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1201",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancayo",
+      "en": "Huancayo",
+      "slug": "huancayo-pe1201"
+    },
+    "code": {
+      "id": "PE1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.172",
+      "lon": "-75.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0504",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huanta",
+      "en": "Huanta",
+      "slug": "huanta-pe0504"
+    },
+    "code": {
+      "id": "PE0504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.609",
+      "lon": "-74.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1001",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huanuco",
+      "en": "Huanuco",
+      "slug": "huanuco-pe1001"
+    },
+    "code": {
+      "id": "PE1001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.851",
+      "lon": "-76.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1506",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaral",
+      "en": "Huaral",
+      "slug": "huaral-pe1506"
+    },
+    "code": {
+      "id": "PE1506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.358",
+      "lon": "-76.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0201",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaraz",
+      "en": "Huaraz",
+      "slug": "huaraz-pe0201"
+    },
+    "code": {
+      "id": "PE0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.574",
+      "lon": "-77.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0210",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huari",
+      "en": "Huari",
+      "slug": "huari-pe0210"
+    },
+    "code": {
+      "id": "PE0210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.456",
+      "lon": "-77.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0211",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huarmey",
+      "en": "Huarmey",
+      "slug": "huarmey-pe0211"
+    },
+    "code": {
+      "id": "PE0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.151",
+      "lon": "-77.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1507",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huarochiri",
+      "en": "Huarochiri",
+      "slug": "huarochiri-pe1507"
+    },
+    "code": {
+      "id": "PE1507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.934",
+      "lon": "-76.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1508",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaura",
+      "en": "Huaura",
+      "slug": "huaura-pe1508"
+    },
+    "code": {
+      "id": "PE1508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.027",
+      "lon": "-77.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0212",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaylas",
+      "en": "Huaylas",
+      "slug": "huaylas-pe0212"
+    },
+    "code": {
+      "id": "PE0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.958",
+      "lon": "-77.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0906",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huaytara",
+      "en": "Huaytara",
+      "slug": "huaytara-pe0906"
+    },
+    "code": {
+      "id": "PE0906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.636",
+      "lon": "-75.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1101",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ica",
+      "en": "Ica",
+      "slug": "ica-pe1101"
+    },
+    "code": {
+      "id": "PE1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.336",
+      "lon": "-75.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1803",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ilo",
+      "en": "Ilo",
+      "slug": "ilo-pe1803"
+    },
+    "code": {
+      "id": "PE1803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.537",
+      "lon": "-71.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0407",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Islay",
+      "en": "Islay",
+      "slug": "islay-pe0407"
+    },
+    "code": {
+      "id": "PE0407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.98",
+      "lon": "-71.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0608",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jaen",
+      "en": "Jaen",
+      "slug": "jaen-pe0608"
+    },
+    "code": {
+      "id": "PE0608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.73",
+      "lon": "-79.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1204",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jauja",
+      "en": "Jauja",
+      "slug": "jauja-pe1204"
+    },
+    "code": {
+      "id": "PE1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.659",
+      "lon": "-75.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2303",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jorge Basadre",
+      "en": "Jorge Basadre",
+      "slug": "jorge-basadre-pe2303"
+    },
+    "code": {
+      "id": "PE2303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.585",
+      "lon": "-70.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1305",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Julcan",
+      "en": "Julcan",
+      "slug": "julcan-pe1305"
+    },
+    "code": {
+      "id": "PE1305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.189",
+      "lon": "-78.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1205",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe1205"
+    },
+    "code": {
+      "id": "PE1205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.058",
+      "lon": "-75.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0809",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Convencion",
+      "en": "La Convencion",
+      "slug": "la-convencion-pe0809"
+    },
+    "code": {
+      "id": "PE0809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.336",
+      "lon": "-72.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0505",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Mar",
+      "en": "La Mar",
+      "slug": "la-mar-pe0505"
+    },
+    "code": {
+      "id": "PE0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.004",
+      "lon": "-73.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0408",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Union",
+      "en": "La Union",
+      "slug": "la-union-pe0408"
+    },
+    "code": {
+      "id": "PE0408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.108",
+      "lon": "-72.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2205",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lamas",
+      "en": "Lamas",
+      "slug": "lamas-pe2205"
+    },
+    "code": {
+      "id": "PE2205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.324",
+      "lon": "-76.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1403",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lambayeque",
+      "en": "Lambayeque",
+      "slug": "lambayeque-pe1403"
+    },
+    "code": {
+      "id": "PE1403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE14",
+      "level": 1,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.15",
+      "lon": "-79.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2107",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lampa",
+      "en": "Lampa",
+      "slug": "lampa-pe2107"
+    },
+    "code": {
+      "id": "PE2107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.382",
+      "lon": "-70.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1010",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lauricocha",
+      "en": "Lauricocha",
+      "slug": "lauricocha-pe1010"
+    },
+    "code": {
+      "id": "PE1010",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.173",
+      "lon": "-76.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1006",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Leoncio Prado",
+      "en": "Leoncio Prado",
+      "slug": "leoncio-prado-pe1006"
+    },
+    "code": {
+      "id": "PE1006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.961",
+      "lon": "-76.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1501",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lima",
+      "en": "Lima",
+      "slug": "lima-pe1501"
+    },
+    "code": {
+      "id": "PE1501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 43
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.046",
+      "lon": "-76.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1603",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Loreto",
+      "en": "Loreto",
+      "slug": "loreto-pe1603"
+    },
+    "code": {
+      "id": "PE1603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.761",
+      "lon": "-75.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0506",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lucanas",
+      "en": "Lucanas",
+      "slug": "lucanas-pe0506"
+    },
+    "code": {
+      "id": "PE0506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.75",
+      "lon": "-74.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0105",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Luya",
+      "en": "Luya",
+      "slug": "luya-pe0105"
+    },
+    "code": {
+      "id": "PE0105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 23
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.324",
+      "lon": "-78.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1702",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Manu",
+      "en": "Manu",
+      "slug": "manu-pe1702"
+    },
+    "code": {
+      "id": "PE1702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.293",
+      "lon": "-71.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1007",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Marañon",
+      "en": "Maranon",
+      "slug": "maranon-pe1007"
+    },
+    "code": {
+      "id": "PE1007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.733",
+      "lon": "-76.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2206",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Caceres",
+      "en": "Mariscal Caceres",
+      "slug": "mariscal-caceres-pe2206"
+    },
+    "code": {
+      "id": "PE2206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.224",
+      "lon": "-77.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0213",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Luzuriaga",
+      "en": "Mariscal Luzuriaga",
+      "slug": "mariscal-luzuriaga-pe0213"
+    },
+    "code": {
+      "id": "PE0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.856",
+      "lon": "-77.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1801",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Nieto",
+      "en": "Mariscal Nieto",
+      "slug": "mariscal-nieto-pe1801"
+    },
+    "code": {
+      "id": "PE1801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.055",
+      "lon": "-70.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1604",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Ramon Castilla",
+      "en": "Mariscal Ramon Castilla",
+      "slug": "mariscal-ramon-castilla-pe1604"
+    },
+    "code": {
+      "id": "PE1604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.972",
+      "lon": "-71.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1601",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Maynas",
+      "en": "Maynas",
+      "slug": "maynas-pe1601"
+    },
+    "code": {
+      "id": "PE1601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.675",
+      "lon": "-74.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2108",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Melgar",
+      "en": "Melgar",
+      "slug": "melgar-pe2108"
+    },
+    "code": {
+      "id": "PE2108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.635",
+      "lon": "-70.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2109",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Moho",
+      "en": "Moho",
+      "slug": "moho-pe2109"
+    },
+    "code": {
+      "id": "PE2109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.35",
+      "lon": "-69.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2004",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Morropon",
+      "en": "Morropon",
+      "slug": "morropon-pe2004"
+    },
+    "code": {
+      "id": "PE2004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.271",
+      "lon": "-80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2201",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Moyobamba",
+      "en": "Moyobamba",
+      "slug": "moyobamba-pe2201"
+    },
+    "code": {
+      "id": "PE2201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.91",
+      "lon": "-76.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1103",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Nasca",
+      "en": "Nasca",
+      "slug": "nasca-pe1103"
+    },
+    "code": {
+      "id": "PE1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.994",
+      "lon": "-75.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0214",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ocros",
+      "en": "Ocros",
+      "slug": "ocros-pe0214"
+    },
+    "code": {
+      "id": "PE0214",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.52",
+      "lon": "-77.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1306",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Otuzco",
+      "en": "Otuzco",
+      "slug": "otuzco-pe1306"
+    },
+    "code": {
+      "id": "PE1306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.861",
+      "lon": "-78.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1903",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Oxapampa",
+      "en": "Oxapampa",
+      "slug": "oxapampa-pe1903"
+    },
+    "code": {
+      "id": "PE1903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE19",
+      "level": 1,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.181",
+      "lon": "-74.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1509",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Oyon",
+      "en": "Oyon",
+      "slug": "oyon-pe1509"
+    },
+    "code": {
+      "id": "PE1509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.718",
+      "lon": "-76.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1307",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pacasmayo",
+      "en": "Pacasmayo",
+      "slug": "pacasmayo-pe1307"
+    },
+    "code": {
+      "id": "PE1307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.429",
+      "lon": "-79.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1008",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pachitea",
+      "en": "Pachitea",
+      "slug": "pachitea-pe1008"
+    },
+    "code": {
+      "id": "PE1008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.94",
+      "lon": "-75.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2503",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Padre Abad",
+      "en": "Padre Abad",
+      "slug": "padre-abad-pe2503"
+    },
+    "code": {
+      "id": "PE2503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.814",
+      "lon": "-75.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2005",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paita",
+      "en": "Paita",
+      "slug": "paita-pe2005"
+    },
+    "code": {
+      "id": "PE2005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.08",
+      "lon": "-80.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0215",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pallasca",
+      "en": "Pallasca",
+      "slug": "pallasca-pe0215"
+    },
+    "code": {
+      "id": "PE0215",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.372",
+      "lon": "-77.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1104",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Palpa",
+      "en": "Palpa",
+      "slug": "palpa-pe1104"
+    },
+    "code": {
+      "id": "PE1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.356",
+      "lon": "-75.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0507",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Parinacochas",
+      "en": "Parinacochas",
+      "slug": "parinacochas-pe0507"
+    },
+    "code": {
+      "id": "PE0507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.069",
+      "lon": "-73.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0810",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paruro",
+      "en": "Paruro",
+      "slug": "paruro-pe0810"
+    },
+    "code": {
+      "id": "PE0810",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.936",
+      "lon": "-71.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1901",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pasco",
+      "en": "Pasco",
+      "slug": "pasco-pe1901"
+    },
+    "code": {
+      "id": "PE1901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE19",
+      "level": 1,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.729",
+      "lon": "-76.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1308",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pataz",
+      "en": "Pataz",
+      "slug": "pataz-pe1308"
+    },
+    "code": {
+      "id": "PE1308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.063",
+      "lon": "-77.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0508",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paucar del Sara Sara",
+      "en": "Paucar del Sara Sara",
+      "slug": "paucar-del-sara-sara-pe0508"
+    },
+    "code": {
+      "id": "PE0508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.115",
+      "lon": "-73.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0811",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paucartambo",
+      "en": "Paucartambo",
+      "slug": "paucartambo-pe0811"
+    },
+    "code": {
+      "id": "PE0811",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.17",
+      "lon": "-71.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2207",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Picota",
+      "en": "Picota",
+      "slug": "picota-pe2207"
+    },
+    "code": {
+      "id": "PE2207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.941",
+      "lon": "-76.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1105",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pisco",
+      "en": "Pisco",
+      "slug": "pisco-pe1105"
+    },
+    "code": {
+      "id": "PE1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE11",
+      "level": 1,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.889",
+      "lon": "-76.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2001",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe2001"
+    },
+    "code": {
+      "id": "PE2001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.19",
+      "lon": "-80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0216",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Pomabamba",
+      "en": "Pomabamba",
+      "slug": "pomabamba-pe0216"
+    },
+    "code": {
+      "id": "PE0216",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.715",
+      "lon": "-77.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1009",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Puerto Inca",
+      "en": "Puerto Inca",
+      "slug": "puerto-inca-pe1009"
+    },
+    "code": {
+      "id": "PE1009",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.27",
+      "lon": "-74.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2101",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe2101"
+    },
+    "code": {
+      "id": "PE2101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.067",
+      "lon": "-70.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2504",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Purus",
+      "en": "Purus",
+      "slug": "purus-pe2504"
+    },
+    "code": {
+      "id": "PE2504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE25",
+      "level": 1,
+      "name": {
+        "local": "Ucayali",
+        "en": "Ucayali",
+        "slug": "ucayali-pe25"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.218",
+      "lon": "-71.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1608",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-pe1608"
+    },
+    "code": {
+      "id": "PE1608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.731",
+      "lon": "-73.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0812",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Quispicanchi",
+      "en": "Quispicanchi",
+      "slug": "quispicanchi-pe0812"
+    },
+    "code": {
+      "id": "PE0812",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.517",
+      "lon": "-70.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0217",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Recuay",
+      "en": "Recuay",
+      "slug": "recuay-pe0217"
+    },
+    "code": {
+      "id": "PE0217",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.949",
+      "lon": "-77.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1605",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Requena",
+      "en": "Requena",
+      "slug": "requena-pe1605"
+    },
+    "code": {
+      "id": "PE1605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.99",
+      "lon": "-73.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2208",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Rioja",
+      "en": "Rioja",
+      "slug": "rioja-pe2208"
+    },
+    "code": {
+      "id": "PE2208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.821",
+      "lon": "-77.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0106",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Rodriguez de Mendoza",
+      "en": "Rodriguez de Mendoza",
+      "slug": "rodriguez-de-mendoza-pe0106"
+    },
+    "code": {
+      "id": "PE0106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.364",
+      "lon": "-77.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2110",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Antonio de Putina",
+      "en": "San Antonio de Putina",
+      "slug": "san-antonio-de-putina-pe2110"
+    },
+    "code": {
+      "id": "PE2110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.708",
+      "lon": "-69.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0609",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Ignacio",
+      "en": "San Ignacio",
+      "slug": "san-ignacio-pe0609"
+    },
+    "code": {
+      "id": "PE0609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.074",
+      "lon": "-78.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0610",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Marcos",
+      "en": "San Marcos",
+      "slug": "san-marcos-pe0610"
+    },
+    "code": {
+      "id": "PE0610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.273",
+      "lon": "-78.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2209",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe2209"
+    },
+    "code": {
+      "id": "PE2209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.437",
+      "lon": "-75.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0611",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pe0611"
+    },
+    "code": {
+      "id": "PE0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.973",
+      "lon": "-79.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0612",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-pe0612"
+    },
+    "code": {
+      "id": "PE0612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.04",
+      "lon": "-78.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2111",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Roman",
+      "en": "San Roman",
+      "slug": "san-roman-pe2111"
+    },
+    "code": {
+      "id": "PE2111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.674",
+      "lon": "-70.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1309",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sanchez Carrion",
+      "en": "Sanchez Carrion",
+      "slug": "sanchez-carrion-pe1309"
+    },
+    "code": {
+      "id": "PE1309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.745",
+      "lon": "-77.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2112",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sandia",
+      "en": "Sandia",
+      "slug": "sandia-pe2112"
+    },
+    "code": {
+      "id": "PE2112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.833",
+      "lon": "-69.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0218",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santa",
+      "en": "Santa",
+      "slug": "santa-pe0218"
+    },
+    "code": {
+      "id": "PE0218",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.004",
+      "lon": "-78.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0613",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe0613"
+    },
+    "code": {
+      "id": "PE0613",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.689",
+      "lon": "-78.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1310",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santiago de Chuco",
+      "en": "Santiago de Chuco",
+      "slug": "santiago-de-chuco-pe1310"
+    },
+    "code": {
+      "id": "PE1310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.267",
+      "lon": "-78.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1206",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Satipo",
+      "en": "Satipo",
+      "slug": "satipo-pe1206"
+    },
+    "code": {
+      "id": "PE1206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.56",
+      "lon": "-74.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2008",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sechura",
+      "en": "Sechura",
+      "slug": "sechura-pe2008"
+    },
+    "code": {
+      "id": "PE2008",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.861",
+      "lon": "-80.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0219",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sihuas",
+      "en": "Sihuas",
+      "slug": "sihuas-pe0219"
+    },
+    "code": {
+      "id": "PE0219",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.497",
+      "lon": "-77.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0509",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-pe0509"
+    },
+    "code": {
+      "id": "PE0509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.09",
+      "lon": "-73.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2006",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sullana",
+      "en": "Sullana",
+      "slug": "sullana-pe2006"
+    },
+    "code": {
+      "id": "PE2006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.688",
+      "lon": "-80.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2301",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe2301"
+    },
+    "code": {
+      "id": "PE2301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.872",
+      "lon": "-70.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1703",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tahuamanu",
+      "en": "Tahuamanu",
+      "slug": "tahuamanu-pe1703"
+    },
+    "code": {
+      "id": "PE1703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.903",
+      "lon": "-70.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2007",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Talara",
+      "en": "Talara",
+      "slug": "talara-pe2007"
+    },
+    "code": {
+      "id": "PE2007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE20",
+      "level": 1,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.452",
+      "lon": "-81.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1701",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tambopata",
+      "en": "Tambopata",
+      "slug": "tambopata-pe1701"
+    },
+    "code": {
+      "id": "PE1701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.188",
+      "lon": "-69.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2304",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tarata",
+      "en": "Tarata",
+      "slug": "tarata-pe2304"
+    },
+    "code": {
+      "id": "PE2304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.406",
+      "lon": "-69.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1207",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tarma",
+      "en": "Tarma",
+      "slug": "tarma-pe1207"
+    },
+    "code": {
+      "id": "PE1207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.252",
+      "lon": "-75.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0907",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tayacaja",
+      "en": "Tayacaja",
+      "slug": "tayacaja-pe0907"
+    },
+    "code": {
+      "id": "PE0907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE09",
+      "level": 1,
+      "name": {
+        "local": "Huancavelica",
+        "en": "Huancavelica",
+        "slug": "huancavelica-pe09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.26",
+      "lon": "-74.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2210",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tocache",
+      "en": "Tocache",
+      "slug": "tocache-pe2210"
+    },
+    "code": {
+      "id": "PE2210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.241",
+      "lon": "-76.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1301",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-pe1301"
+    },
+    "code": {
+      "id": "PE1301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.084",
+      "lon": "-78.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2401",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tumbes",
+      "en": "Tumbes",
+      "slug": "tumbes-pe2401"
+    },
+    "code": {
+      "id": "PE2401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE24",
+      "level": 1,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.859",
+      "lon": "-80.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1606",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ucayali",
+      "en": "Ucayali",
+      "slug": "ucayali-pe1606"
+    },
+    "code": {
+      "id": "PE1606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.291",
+      "lon": "-75.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0813",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Urubamba",
+      "en": "Urubamba",
+      "slug": "urubamba-pe0813"
+    },
+    "code": {
+      "id": "PE0813",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.268",
+      "lon": "-72.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0107",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Utcubamba",
+      "en": "Utcubamba",
+      "slug": "utcubamba-pe0107"
+    },
+    "code": {
+      "id": "PE0107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.759",
+      "lon": "-78.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0510",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Victor Fajardo",
+      "en": "Victor Fajardo",
+      "slug": "victor-fajardo-pe0510"
+    },
+    "code": {
+      "id": "PE0510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.871",
+      "lon": "-74.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0511",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Vilcas Huaman",
+      "en": "Vilcas Huaman",
+      "slug": "vilcas-huaman-pe0511"
+    },
+    "code": {
+      "id": "PE0511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.674",
+      "lon": "-73.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1312",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Viru",
+      "en": "Viru",
+      "slug": "viru-pe1312"
+    },
+    "code": {
+      "id": "PE1312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.555",
+      "lon": "-78.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1011",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yarowilca",
+      "en": "Yarowilca",
+      "slug": "yarowilca-pe1011"
+    },
+    "code": {
+      "id": "PE1011",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.813",
+      "lon": "-76.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1208",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yauli",
+      "en": "Yauli",
+      "slug": "yauli-pe1208"
+    },
+    "code": {
+      "id": "PE1208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.505",
+      "lon": "-76.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1510",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yauyos",
+      "en": "Yauyos",
+      "slug": "yauyos-pe1510"
+    },
+    "code": {
+      "id": "PE1510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 33
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.522",
+      "lon": "-75.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0220",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yungay",
+      "en": "Yungay",
+      "slug": "yungay-pe0220"
+    },
+    "code": {
+      "id": "PE0220",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.174",
+      "lon": "-77.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2113",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yunguyo",
+      "en": "Yunguyo",
+      "slug": "yunguyo-pe2113"
+    },
+    "code": {
+      "id": "PE2113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.305",
+      "lon": "-69.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2403",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Zarumilla",
+      "en": "Zarumilla",
+      "slug": "zarumilla-pe2403"
+    },
+    "code": {
+      "id": "PE2403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE24",
+      "level": 1,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe24"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.654",
+      "lon": "-80.245"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

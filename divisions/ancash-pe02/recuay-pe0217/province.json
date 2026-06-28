@@ -1,0 +1,47 @@
+{
+  "id": "PE0217",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Recuay",
+    "en": "Recuay",
+    "slug": "recuay-pe0217"
+  },
+  "code": {
+    "id": "PE0217",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.949",
+    "lon": "-77.414"
+  },
+  "metadata": {},
+  "source": {}
+}

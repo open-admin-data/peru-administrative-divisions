@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE150201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barranca",
+      "en": "Barranca",
+      "slug": "barranca-pe150201"
+    },
+    "code": {
+      "id": "PE150201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1502",
+      "level": 2,
+      "name": {
+        "local": "Barranca",
+        "en": "Barranca",
+        "slug": "barranca-pe1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1502",
+        "level": 2,
+        "name": {
+          "local": "Barranca",
+          "en": "Barranca",
+          "slug": "barranca-pe1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.722",
+      "lon": "-77.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paramonga",
+      "en": "Paramonga",
+      "slug": "paramonga-pe150202"
+    },
+    "code": {
+      "id": "PE150202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1502",
+      "level": 2,
+      "name": {
+        "local": "Barranca",
+        "en": "Barranca",
+        "slug": "barranca-pe1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1502",
+        "level": 2,
+        "name": {
+          "local": "Barranca",
+          "en": "Barranca",
+          "slug": "barranca-pe1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.507",
+      "lon": "-77.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pativilca",
+      "en": "Pativilca",
+      "slug": "pativilca-pe150203"
+    },
+    "code": {
+      "id": "PE150203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1502",
+      "level": 2,
+      "name": {
+        "local": "Barranca",
+        "en": "Barranca",
+        "slug": "barranca-pe1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1502",
+        "level": 2,
+        "name": {
+          "local": "Barranca",
+          "en": "Barranca",
+          "slug": "barranca-pe1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.619",
+      "lon": "-77.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Supe",
+      "en": "Supe",
+      "slug": "supe-pe150204"
+    },
+    "code": {
+      "id": "PE150204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1502",
+      "level": 2,
+      "name": {
+        "local": "Barranca",
+        "en": "Barranca",
+        "slug": "barranca-pe1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1502",
+        "level": 2,
+        "name": {
+          "local": "Barranca",
+          "en": "Barranca",
+          "slug": "barranca-pe1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.814",
+      "lon": "-77.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Supe Puerto",
+      "en": "Supe Puerto",
+      "slug": "supe-puerto-pe150205"
+    },
+    "code": {
+      "id": "PE150205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1502",
+      "level": 2,
+      "name": {
+        "local": "Barranca",
+        "en": "Barranca",
+        "slug": "barranca-pe1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1502",
+        "level": 2,
+        "name": {
+          "local": "Barranca",
+          "en": "Barranca",
+          "slug": "barranca-pe1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.788",
+      "lon": "-77.731"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE230403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Estique",
+      "en": "Estique",
+      "slug": "estique-pe230403"
+    },
+    "code": {
+      "id": "PE230403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.638",
+      "lon": "-70.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Estique-Pampa",
+      "en": "Estique-Pampa",
+      "slug": "estique-pampa-pe230404"
+    },
+    "code": {
+      "id": "PE230404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.647",
+      "lon": "-70.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Heroes Albarracin",
+      "en": "Heroes Albarracin",
+      "slug": "heroes-albarracin-pe230402"
+    },
+    "code": {
+      "id": "PE230402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.488",
+      "lon": "-70.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sitajara",
+      "en": "Sitajara",
+      "slug": "sitajara-pe230405"
+    },
+    "code": {
+      "id": "PE230405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.394",
+      "lon": "-70.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Susapaya",
+      "en": "Susapaya",
+      "slug": "susapaya-pe230406"
+    },
+    "code": {
+      "id": "PE230406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.203",
+      "lon": "-70.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarata",
+      "en": "Tarata",
+      "slug": "tarata-pe230401"
+    },
+    "code": {
+      "id": "PE230401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.37",
+      "lon": "-69.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarucachi",
+      "en": "Tarucachi",
+      "slug": "tarucachi-pe230407"
+    },
+    "code": {
+      "id": "PE230407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.503",
+      "lon": "-69.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE230408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ticaco",
+      "en": "Ticaco",
+      "slug": "ticaco-pe230408"
+    },
+    "code": {
+      "id": "PE230408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2304",
+      "level": 2,
+      "name": {
+        "local": "Tarata",
+        "en": "Tarata",
+        "slug": "tarata-pe2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE23",
+        "level": 1,
+        "name": {
+          "local": "Tacna",
+          "en": "Tacna",
+          "slug": "tacna-pe23"
+        }
+      },
+      {
+        "id": "PE2304",
+        "level": 2,
+        "name": {
+          "local": "Tarata",
+          "en": "Tarata",
+          "slug": "tarata-pe2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.344",
+      "lon": "-69.978"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

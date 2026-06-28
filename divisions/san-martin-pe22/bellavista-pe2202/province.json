@@ -1,0 +1,47 @@
+{
+  "id": "PE2202",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Bellavista",
+    "en": "Bellavista",
+    "slug": "bellavista-pe2202"
+  },
+  "code": {
+    "id": "PE2202",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE22",
+    "level": 1,
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE22",
+      "level": 1,
+      "name": {
+        "local": "San Martin",
+        "en": "San Martin",
+        "slug": "san-martin-pe22"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.552",
+    "lon": "-76.339"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE061002",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chancay",
+      "en": "Chancay",
+      "slug": "chancay-pe061002"
+    },
+    "code": {
+      "id": "PE061002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.413",
+      "lon": "-78.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061003",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Eduardo Villanueva",
+      "en": "Eduardo Villanueva",
+      "slug": "eduardo-villanueva-pe061003"
+    },
+    "code": {
+      "id": "PE061003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.437",
+      "lon": "-78.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061004",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gregorio Pita",
+      "en": "Gregorio Pita",
+      "slug": "gregorio-pita-pe061004"
+    },
+    "code": {
+      "id": "PE061004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.221",
+      "lon": "-78.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061005",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ichocan",
+      "en": "Ichocan",
+      "slug": "ichocan-pe061005"
+    },
+    "code": {
+      "id": "PE061005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.404",
+      "lon": "-78.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061006",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Manuel Quiroz",
+      "en": "Jose Manuel Quiroz",
+      "slug": "jose-manuel-quiroz-pe061006"
+    },
+    "code": {
+      "id": "PE061006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.354",
+      "lon": "-78.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061007",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Sabogal",
+      "en": "Jose Sabogal",
+      "slug": "jose-sabogal-pe061007"
+    },
+    "code": {
+      "id": "PE061007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.214",
+      "lon": "-77.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE061001",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pedro Galvez",
+      "en": "Pedro Galvez",
+      "slug": "pedro-galvez-pe061001"
+    },
+    "code": {
+      "id": "PE061001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0610",
+      "level": 2,
+      "name": {
+        "local": "San Marcos",
+        "en": "San Marcos",
+        "slug": "san-marcos-pe0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0610",
+        "level": 2,
+        "name": {
+          "local": "San Marcos",
+          "en": "San Marcos",
+          "slug": "san-marcos-pe0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.324",
+      "lon": "-78.184"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

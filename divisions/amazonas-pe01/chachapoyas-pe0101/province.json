@@ -1,0 +1,47 @@
+{
+  "id": "PE0101",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chachapoyas",
+    "en": "Chachapoyas",
+    "slug": "chachapoyas-pe0101"
+  },
+  "code": {
+    "id": "PE0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE01",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.465",
+    "lon": "-77.799"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,34 @@
+{
+  "id": "PE23",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tacna",
+    "en": "Tacna",
+    "slug": "tacna-pe23"
+  },
+  "code": {
+    "id": "PE23",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 4,
+    "district": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.561",
+    "lon": "-70.208"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/tacna-pe23/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

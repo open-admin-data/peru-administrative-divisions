@@ -1,0 +1,401 @@
+# La Libertad — Peru Administrative Divisions
+
+> 12 provinces, 83 districts
+> Code: PE13
+> Coordinates: -7.956, -78.329
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Ascope
+
+Code: PE1302, Coordinates: -7.694, -79.173
+Districts: 8
+
+#### Ascope
+
+Code: PE130201, Coordinates: -7.636, -79.09
+
+#### Casa Grande
+
+Code: PE130208, Coordinates: -7.586, -79.203
+
+#### Chicama
+
+Code: PE130202, Coordinates: -7.781, -79.005
+
+#### Chocope
+
+Code: PE130203, Coordinates: -7.785, -79.223
+
+#### Magdalena de Cao
+
+Code: PE130204, Coordinates: -7.869, -79.299
+
+#### Paijan
+
+Code: PE130205, Coordinates: -7.738, -79.288
+
+#### Razuri
+
+Code: PE130206, Coordinates: -7.687, -79.384
+
+#### Santiago de Cao
+
+Code: PE130207, Coordinates: -7.919, -79.222
+
+### Bolivar
+
+Code: PE1303, Coordinates: -7.308, -77.733
+Districts: 6
+
+#### Bambamarca
+
+Code: PE130302, Coordinates: -7.478, -77.689
+
+#### Bolivar
+
+Code: PE130301, Coordinates: -7.26, -77.75
+
+#### Condormarca
+
+Code: PE130303, Coordinates: -7.559, -77.622
+
+#### Longotea
+
+Code: PE130304, Coordinates: -7.063, -77.889
+
+#### Uchumarca
+
+Code: PE130305, Coordinates: -7.031, -77.802
+
+#### Ucuncha
+
+Code: PE130306, Coordinates: -7.153, -77.851
+
+### Chepen
+
+Code: PE1304, Coordinates: -7.136, -79.477
+Districts: 3
+
+#### Chepen
+
+Code: PE130401, Coordinates: -7.232, -79.362
+
+#### Pacanga
+
+Code: PE130402, Coordinates: -7.081, -79.459
+
+#### Pueblo Nuevo
+
+Code: PE130403, Coordinates: -7.181, -79.605
+
+### Gran Chimu
+
+Code: PE1311, Coordinates: -7.596, -78.588
+Districts: 4
+
+#### Cascas
+
+Code: PE131101, Coordinates: -7.509, -78.749
+
+#### Lucma
+
+Code: PE131102, Coordinates: -7.636, -78.573
+
+#### Marmot
+
+Code: PE131103, Coordinates: -7.673, -78.682
+
+#### Sayapullo
+
+Code: PE131104, Coordinates: -7.564, -78.456
+
+### Julcan
+
+Code: PE1305, Coordinates: -8.189, -78.461
+Districts: 4
+
+#### Calamarca
+
+Code: PE130502, Coordinates: -8.117, -78.369
+
+#### Carabamba
+
+Code: PE130503, Coordinates: -8.156, -78.574
+
+#### Huaso
+
+Code: PE130504, Coordinates: -8.268, -78.456
+
+#### Julcan
+
+Code: PE130501, Coordinates: -8.099, -78.479
+
+### Otuzco
+
+Code: PE1306, Coordinates: -7.861, -78.516
+Districts: 10
+
+#### Agallpampa
+
+Code: PE130602, Coordinates: -7.937, -78.465
+
+#### Charat
+
+Code: PE130604, Coordinates: -7.805, -78.473
+
+#### Huaranchal
+
+Code: PE130605, Coordinates: -7.689, -78.443
+
+#### La Cuesta
+
+Code: PE130606, Coordinates: -7.902, -78.665
+
+#### Mache
+
+Code: PE130608, Coordinates: -8.04, -78.542
+
+#### Otuzco
+
+Code: PE130601, Coordinates: -7.849, -78.563
+
+#### Paranday
+
+Code: PE130610, Coordinates: -7.885, -78.699
+
+#### Salpo
+
+Code: PE130611, Coordinates: -8.03, -78.63
+
+#### Sinsicap
+
+Code: PE130613, Coordinates: -7.76, -78.792
+
+#### Usquil
+
+Code: PE130614, Coordinates: -7.801, -78.36
+
+### Pacasmayo
+
+Code: PE1307, Coordinates: -7.429, -79.406
+Districts: 5
+
+#### Guadalupe
+
+Code: PE130702, Coordinates: -7.28, -79.485
+
+#### Jequetepeque
+
+Code: PE130703, Coordinates: -7.359, -79.552
+
+#### Pacasmayo
+
+Code: PE130704, Coordinates: -7.397, -79.554
+
+#### San Jose
+
+Code: PE130705, Coordinates: -7.382, -79.358
+
+#### San Pedro de Lloc
+
+Code: PE130701, Coordinates: -7.501, -79.405
+
+### Pataz
+
+Code: PE1308, Coordinates: -8.063, -77.191
+Districts: 13
+
+#### Buldibuyo
+
+Code: PE130802, Coordinates: -8.141, -77.382
+
+#### Chillia
+
+Code: PE130803, Coordinates: -8.163, -77.527
+
+#### Huancaspata
+
+Code: PE130804, Coordinates: -8.444, -77.22
+
+#### Huaylillas
+
+Code: PE130805, Coordinates: -8.185, -77.297
+
+#### Huayo
+
+Code: PE130806, Coordinates: -8.024, -77.595
+
+#### Ongon
+
+Code: PE130807, Coordinates: -8.224, -77.083
+
+#### Parcoy
+
+Code: PE130808, Coordinates: -7.984, -77.523
+
+#### Pataz
+
+Code: PE130809, Coordinates: -7.726, -77.576
+
+#### Pias
+
+Code: PE130810, Coordinates: -7.895, -77.503
+
+#### Santiago de Challas
+
+Code: PE130811, Coordinates: -8.433, -77.365
+
+#### Taurija
+
+Code: PE130812, Coordinates: -8.284, -77.439
+
+#### Tayabamba
+
+Code: PE130801, Coordinates: -8.315, -77.25
+
+#### Urpay
+
+Code: PE130813, Coordinates: -8.326, -77.37
+
+### Sanchez Carrion
+
+Code: PE1309, Coordinates: -7.745, -77.94
+Districts: 8
+
+#### Chugay
+
+Code: PE130902, Coordinates: -7.811, -77.835
+
+#### Cochorco
+
+Code: PE130903, Coordinates: -7.818, -77.705
+
+#### Curgos
+
+Code: PE130904, Coordinates: -7.847, -77.95
+
+#### Huamachuco
+
+Code: PE130901, Coordinates: -7.826, -78.048
+
+#### Marcabal
+
+Code: PE130905, Coordinates: -7.672, -77.906
+
+#### Sanagoran
+
+Code: PE130906, Coordinates: -7.797, -78.189
+
+#### Sarin
+
+Code: PE130907, Coordinates: -7.919, -77.926
+
+#### Sartimbamba
+
+Code: PE130908, Coordinates: -7.623, -77.771
+
+### Santiago de Chuco
+
+Code: PE1310, Coordinates: -8.267, -78.198
+Districts: 8
+
+#### Angasmarca
+
+Code: PE131002, Coordinates: -8.145, -78.054
+
+#### Cachicadan
+
+Code: PE131003, Coordinates: -8.012, -78.053
+
+#### Mollebamba
+
+Code: PE131004, Coordinates: -8.118, -77.981
+
+#### Mollepata
+
+Code: PE131005, Coordinates: -8.142, -77.938
+
+#### Quiruvilca
+
+Code: PE131006, Coordinates: -8.045, -78.235
+
+#### Santa Cruz de Chuca
+
+Code: PE131007, Coordinates: -8.186, -78.107
+
+#### Santiago de Chuco
+
+Code: PE131001, Coordinates: -8.38, -78.282
+
+#### Sitabamba
+
+Code: PE131008, Coordinates: -8.02, -77.805
+
+### Trujillo
+
+Code: PE1301, Coordinates: -8.084, -78.923
+Districts: 11
+
+#### El Porvenir
+
+Code: PE130102, Coordinates: -8.052, -79.002
+
+#### Florencia de Mora
+
+Code: PE130103, Coordinates: -8.081, -79.022
+
+#### Huanchaco
+
+Code: PE130104, Coordinates: -8.013, -79.075
+
+#### La Esperanza
+
+Code: PE130105, Coordinates: -8.063, -79.059
+
+#### Laredo
+
+Code: PE130106, Coordinates: -8.088, -78.898
+
+#### Moche
+
+Code: PE130107, Coordinates: -8.163, -79.003
+
+#### Poroto
+
+Code: PE130108, Coordinates: -8.027, -78.765
+
+#### Salaverry
+
+Code: PE130109, Coordinates: -8.269, -78.884
+
+#### Simbal
+
+Code: PE130110, Coordinates: -7.908, -78.837
+
+#### Trujillo
+
+Code: PE130101, Coordinates: -8.118, -79.025
+
+#### Victor Larco Herrera
+
+Code: PE130111, Coordinates: -8.139, -79.045
+
+### Viru
+
+Code: PE1312, Coordinates: -8.555, -78.538
+Districts: 3
+
+#### Chao
+
+Code: PE131202, Coordinates: -8.548, -78.515
+
+#### Guadalupito
+
+Code: PE131203, Coordinates: -8.82, -78.651
+
+#### Viru
+
+Code: PE131201, Coordinates: -8.381, -78.747
+

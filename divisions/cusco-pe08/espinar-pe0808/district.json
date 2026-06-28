@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE080808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Pichigua",
+      "en": "Alto Pichigua",
+      "slug": "alto-pichigua-pe080808"
+    },
+    "code": {
+      "id": "PE080808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.738",
+      "lon": "-71.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Condoroma",
+      "en": "Condoroma",
+      "slug": "condoroma-pe080802"
+    },
+    "code": {
+      "id": "PE080802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.292",
+      "lon": "-71.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coporaque",
+      "en": "Coporaque",
+      "slug": "coporaque-pe080803"
+    },
+    "code": {
+      "id": "PE080803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.767",
+      "lon": "-71.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Espinar",
+      "en": "Espinar",
+      "slug": "espinar-pe080801"
+    },
+    "code": {
+      "id": "PE080801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.914",
+      "lon": "-71.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocoruro",
+      "en": "Ocoruro",
+      "slug": "ocoruro-pe080804"
+    },
+    "code": {
+      "id": "PE080804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.075",
+      "lon": "-71.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pallpata",
+      "en": "Pallpata",
+      "slug": "pallpata-pe080805"
+    },
+    "code": {
+      "id": "PE080805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.944",
+      "lon": "-71.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pichigua",
+      "en": "Pichigua",
+      "slug": "pichigua-pe080806"
+    },
+    "code": {
+      "id": "PE080806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.689",
+      "lon": "-71.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Suyckutambo",
+      "en": "Suyckutambo",
+      "slug": "suyckutambo-pe080807"
+    },
+    "code": {
+      "id": "PE080807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0808",
+      "level": 2,
+      "name": {
+        "local": "Espinar",
+        "en": "Espinar",
+        "slug": "espinar-pe0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0808",
+        "level": 2,
+        "name": {
+          "local": "Espinar",
+          "en": "Espinar",
+          "slug": "espinar-pe0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.001",
+      "lon": "-71.644"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

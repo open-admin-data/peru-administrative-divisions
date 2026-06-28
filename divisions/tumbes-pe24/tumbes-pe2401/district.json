@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE240102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Corrales",
+      "en": "Corrales",
+      "slug": "corrales-pe240102"
+    },
+    "code": {
+      "id": "PE240102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2401",
+      "level": 2,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2401",
+        "level": 2,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.588",
+      "lon": "-80.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Cruz",
+      "en": "La Cruz",
+      "slug": "la-cruz-pe240103"
+    },
+    "code": {
+      "id": "PE240103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2401",
+      "level": 2,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2401",
+        "level": 2,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.67",
+      "lon": "-80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampas de Hospital",
+      "en": "Pampas de Hospital",
+      "slug": "pampas-de-hospital-pe240104"
+    },
+    "code": {
+      "id": "PE240104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2401",
+      "level": 2,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2401",
+        "level": 2,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.838",
+      "lon": "-80.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jacinto",
+      "en": "San Jacinto",
+      "slug": "san-jacinto-pe240105"
+    },
+    "code": {
+      "id": "PE240105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2401",
+      "level": 2,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2401",
+        "level": 2,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.927",
+      "lon": "-80.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de la Virgen",
+      "en": "San Juan de la Virgen",
+      "slug": "san-juan-de-la-virgen-pe240106"
+    },
+    "code": {
+      "id": "PE240106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2401",
+      "level": 2,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2401",
+        "level": 2,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.686",
+      "lon": "-80.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tumbes",
+      "en": "Tumbes",
+      "slug": "tumbes-pe240101"
+    },
+    "code": {
+      "id": "PE240101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2401",
+      "level": 2,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2401",
+        "level": 2,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.557",
+      "lon": "-80.417"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

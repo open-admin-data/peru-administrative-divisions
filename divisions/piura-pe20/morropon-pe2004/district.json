@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE200402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-pe200402"
+    },
+    "code": {
+      "id": "PE200402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.281",
+      "lon": "-79.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chalaco",
+      "en": "Chalaco",
+      "slug": "chalaco-pe200403"
+    },
+    "code": {
+      "id": "PE200403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.073",
+      "lon": "-79.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chulucanas",
+      "en": "Chulucanas",
+      "slug": "chulucanas-pe200401"
+    },
+    "code": {
+      "id": "PE200401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.121",
+      "lon": "-80.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Matanza",
+      "en": "La Matanza",
+      "slug": "la-matanza-pe200404"
+    },
+    "code": {
+      "id": "PE200404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.372",
+      "lon": "-80.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morropon",
+      "en": "Morropon",
+      "slug": "morropon-pe200405"
+    },
+    "code": {
+      "id": "PE200405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.14",
+      "lon": "-79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salitral",
+      "en": "Salitral",
+      "slug": "salitral-pe200406"
+    },
+    "code": {
+      "id": "PE200406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.446",
+      "lon": "-79.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Bigote",
+      "en": "San Juan de Bigote",
+      "slug": "san-juan-de-bigote-pe200407"
+    },
+    "code": {
+      "id": "PE200407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.295",
+      "lon": "-79.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Catalina de Mossa",
+      "en": "Santa Catalina de Mossa",
+      "slug": "santa-catalina-de-mossa-pe200408"
+    },
+    "code": {
+      "id": "PE200408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.131",
+      "lon": "-79.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-pe200409"
+    },
+    "code": {
+      "id": "PE200409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.051",
+      "lon": "-79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yamango",
+      "en": "Yamango",
+      "slug": "yamango-pe200410"
+    },
+    "code": {
+      "id": "PE200410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2004",
+      "level": 2,
+      "name": {
+        "local": "Morropon",
+        "en": "Morropon",
+        "slug": "morropon-pe2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2004",
+        "level": 2,
+        "name": {
+          "local": "Morropon",
+          "en": "Morropon",
+          "slug": "morropon-pe2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.148",
+      "lon": "-79.774"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

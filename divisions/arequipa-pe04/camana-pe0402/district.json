@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE040201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Camana",
+      "en": "Camana",
+      "slug": "camana-pe040201"
+    },
+    "code": {
+      "id": "PE040201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.632",
+      "lon": "-72.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Maria Quimper",
+      "en": "Jose Maria Quimper",
+      "slug": "jose-maria-quimper-pe040202"
+    },
+    "code": {
+      "id": "PE040202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.595",
+      "lon": "-72.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariano Nicolas Valcarcel",
+      "en": "Mariano Nicolas Valcarcel",
+      "slug": "mariano-nicolas-valcarcel-pe040203"
+    },
+    "code": {
+      "id": "PE040203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.056",
+      "lon": "-73.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariscal Caceres",
+      "en": "Mariscal Caceres",
+      "slug": "mariscal-caceres-pe040204"
+    },
+    "code": {
+      "id": "PE040204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.476",
+      "lon": "-72.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nicolas de Pierola",
+      "en": "Nicolas de Pierola",
+      "slug": "nicolas-de-pierola-pe040205"
+    },
+    "code": {
+      "id": "PE040205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.474",
+      "lon": "-72.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocoña",
+      "en": "Ocona",
+      "slug": "ocona-pe040206"
+    },
+    "code": {
+      "id": "PE040206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.266",
+      "lon": "-73.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quilca",
+      "en": "Quilca",
+      "slug": "quilca-pe040207"
+    },
+    "code": {
+      "id": "PE040207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.693",
+      "lon": "-72.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Samuel Pastor",
+      "en": "Samuel Pastor",
+      "slug": "samuel-pastor-pe040208"
+    },
+    "code": {
+      "id": "PE040208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0402",
+      "level": 2,
+      "name": {
+        "local": "Camana",
+        "en": "Camana",
+        "slug": "camana-pe0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0402",
+        "level": 2,
+        "name": {
+          "local": "Camana",
+          "en": "Camana",
+          "slug": "camana-pe0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.598",
+      "lon": "-72.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

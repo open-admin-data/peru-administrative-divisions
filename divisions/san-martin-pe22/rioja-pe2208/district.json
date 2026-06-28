@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE220802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Awajun",
+      "en": "Awajun",
+      "slug": "awajun-pe220802"
+    },
+    "code": {
+      "id": "PE220802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.87",
+      "lon": "-77.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Elias Soplin Vargas",
+      "en": "Elias Soplin Vargas",
+      "slug": "elias-soplin-vargas-pe220803"
+    },
+    "code": {
+      "id": "PE220803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.043",
+      "lon": "-77.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nueva Cajamarca",
+      "en": "Nueva Cajamarca",
+      "slug": "nueva-cajamarca-pe220804"
+    },
+    "code": {
+      "id": "PE220804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.94",
+      "lon": "-77.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220805",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pardo Miguel",
+      "en": "Pardo Miguel",
+      "slug": "pardo-miguel-pe220805"
+    },
+    "code": {
+      "id": "PE220805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.722",
+      "lon": "-77.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220806",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Posic",
+      "en": "Posic",
+      "slug": "posic-pe220806"
+    },
+    "code": {
+      "id": "PE220806",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.988",
+      "lon": "-77.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rioja",
+      "en": "Rioja",
+      "slug": "rioja-pe220801"
+    },
+    "code": {
+      "id": "PE220801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.082",
+      "lon": "-77.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220807",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-pe220807"
+    },
+    "code": {
+      "id": "PE220807",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.843",
+      "lon": "-77.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220808",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yorongos",
+      "en": "Yorongos",
+      "slug": "yorongos-pe220808"
+    },
+    "code": {
+      "id": "PE220808",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.166",
+      "lon": "-77.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220809",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yuracyacu",
+      "en": "Yuracyacu",
+      "slug": "yuracyacu-pe220809"
+    },
+    "code": {
+      "id": "PE220809",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2208",
+      "level": 2,
+      "name": {
+        "local": "Rioja",
+        "en": "Rioja",
+        "slug": "rioja-pe2208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2208",
+        "level": 2,
+        "name": {
+          "local": "Rioja",
+          "en": "Rioja",
+          "slug": "rioja-pe2208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.933",
+      "lon": "-77.239"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

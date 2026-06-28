@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE100502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arancay",
+      "en": "Arancay",
+      "slug": "arancay-pe100502"
+    },
+    "code": {
+      "id": "PE100502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.123",
+      "lon": "-76.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chavin de Pariarca",
+      "en": "Chavin de Pariarca",
+      "slug": "chavin-de-pariarca-pe100503"
+    },
+    "code": {
+      "id": "PE100503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.426",
+      "lon": "-76.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jacas Grande",
+      "en": "Jacas Grande",
+      "slug": "jacas-grande-pe100504"
+    },
+    "code": {
+      "id": "PE100504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.515",
+      "lon": "-76.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jircan",
+      "en": "Jircan",
+      "slug": "jircan-pe100505"
+    },
+    "code": {
+      "id": "PE100505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.216",
+      "lon": "-76.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llata",
+      "en": "Llata",
+      "slug": "llata-pe100501"
+    },
+    "code": {
+      "id": "PE100501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.638",
+      "lon": "-76.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miraflores",
+      "en": "Miraflores",
+      "slug": "miraflores-pe100506"
+    },
+    "code": {
+      "id": "PE100506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.439",
+      "lon": "-76.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monzon",
+      "en": "Monzon",
+      "slug": "monzon-pe100507"
+    },
+    "code": {
+      "id": "PE100507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.341",
+      "lon": "-76.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Punchao",
+      "en": "Punchao",
+      "slug": "punchao-pe100508"
+    },
+    "code": {
+      "id": "PE100508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.431",
+      "lon": "-76.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puños",
+      "en": "Punos",
+      "slug": "punos-pe100509"
+    },
+    "code": {
+      "id": "PE100509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.492",
+      "lon": "-76.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Singa",
+      "en": "Singa",
+      "slug": "singa-pe100510"
+    },
+    "code": {
+      "id": "PE100510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.354",
+      "lon": "-76.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tantamayo",
+      "en": "Tantamayo",
+      "slug": "tantamayo-pe100511"
+    },
+    "code": {
+      "id": "PE100511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1005",
+      "level": 2,
+      "name": {
+        "local": "Huamalies",
+        "en": "Huamalies",
+        "slug": "huamalies-pe1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1005",
+        "level": 2,
+        "name": {
+          "local": "Huamalies",
+          "en": "Huamalies",
+          "slug": "huamalies-pe1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.373",
+      "lon": "-76.666"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PE18",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Moquegua",
+    "en": "Moquegua",
+    "slug": "moquegua-pe18"
+  },
+  "code": {
+    "id": "PE18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 3,
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.899",
+    "lon": "-70.937"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/moquegua-pe18/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

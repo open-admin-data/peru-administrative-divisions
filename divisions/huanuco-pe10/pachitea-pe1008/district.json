@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE100802",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaglla",
+      "en": "Chaglla",
+      "slug": "chaglla-pe100802"
+    },
+    "code": {
+      "id": "PE100802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1008",
+      "level": 2,
+      "name": {
+        "local": "Pachitea",
+        "en": "Pachitea",
+        "slug": "pachitea-pe1008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1008",
+        "level": 2,
+        "name": {
+          "local": "Pachitea",
+          "en": "Pachitea",
+          "slug": "pachitea-pe1008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.709",
+      "lon": "-75.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100803",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molino",
+      "en": "Molino",
+      "slug": "molino-pe100803"
+    },
+    "code": {
+      "id": "PE100803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1008",
+      "level": 2,
+      "name": {
+        "local": "Pachitea",
+        "en": "Pachitea",
+        "slug": "pachitea-pe1008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1008",
+        "level": 2,
+        "name": {
+          "local": "Pachitea",
+          "en": "Pachitea",
+          "slug": "pachitea-pe1008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.999",
+      "lon": "-76.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100801",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Panao",
+      "en": "Panao",
+      "slug": "panao-pe100801"
+    },
+    "code": {
+      "id": "PE100801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1008",
+      "level": 2,
+      "name": {
+        "local": "Pachitea",
+        "en": "Pachitea",
+        "slug": "pachitea-pe1008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1008",
+        "level": 2,
+        "name": {
+          "local": "Pachitea",
+          "en": "Pachitea",
+          "slug": "pachitea-pe1008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.16",
+      "lon": "-75.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100804",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Umari",
+      "en": "Umari",
+      "slug": "umari-pe100804"
+    },
+    "code": {
+      "id": "PE100804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1008",
+      "level": 2,
+      "name": {
+        "local": "Pachitea",
+        "en": "Pachitea",
+        "slug": "pachitea-pe1008"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1008",
+        "level": 2,
+        "name": {
+          "local": "Pachitea",
+          "en": "Pachitea",
+          "slug": "pachitea-pe1008"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.873",
+      "lon": "-76.026"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

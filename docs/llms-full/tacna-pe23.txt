@@ -1,0 +1,141 @@
+# Tacna — Peru Administrative Divisions
+
+> 4 provinces, 28 districts
+> Code: PE23
+> Coordinates: -17.561, -70.208
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Candarave
+
+Code: PE2302, Coordinates: -17.115, -70.294
+Districts: 6
+
+#### Cairani
+
+Code: PE230202, Coordinates: -17.195, -70.322
+
+#### Camilaca
+
+Code: PE230203, Coordinates: -17.162, -70.44
+
+#### Candarave
+
+Code: PE230201, Coordinates: -17.056, -70.196
+
+#### Curibaya
+
+Code: PE230204, Coordinates: -17.397, -70.344
+
+#### Huanuara
+
+Code: PE230205, Coordinates: -17.303, -70.316
+
+#### Quilahuani
+
+Code: PE230206, Coordinates: -17.34, -70.256
+
+### Jorge Basadre
+
+Code: PE2303, Coordinates: -17.585, -70.714
+Districts: 3
+
+#### Ilabaya
+
+Code: PE230302, Coordinates: -17.384, -70.564
+
+#### Ite
+
+Code: PE230303, Coordinates: -17.812, -70.939
+
+#### Locumba
+
+Code: PE230301, Coordinates: -17.608, -70.729
+
+### Tacna
+
+Code: PE2301, Coordinates: -17.872, -70.295
+Districts: 11
+
+#### Alto de la Alianza
+
+Code: PE230102, Coordinates: -17.8, -70.271
+
+#### Calana
+
+Code: PE230103, Coordinates: -17.954, -70.152
+
+#### Ciudad Nueva
+
+Code: PE230104, Coordinates: -17.851, -70.193
+
+#### Coronel Gregorio Albarracin Lanchipa
+
+Code: PE230110, Coordinates: -18.103, -70.22
+
+#### Inclan
+
+Code: PE230105, Coordinates: -17.675, -70.409
+
+#### La Yarada los Palos
+
+Code: PE230111, Coordinates: -18.215, -70.451
+
+#### Pachia
+
+Code: PE230106, Coordinates: -17.779, -70.047
+
+#### Palca
+
+Code: PE230107, Coordinates: -17.693, -69.872
+
+#### Pocollay
+
+Code: PE230108, Coordinates: -18.01, -70.104
+
+#### Sama
+
+Code: PE230109, Coordinates: -17.99, -70.707
+
+#### Tacna
+
+Code: PE230101, Coordinates: -18.106, -69.981
+
+### Tarata
+
+Code: PE2304, Coordinates: -17.406, -69.942
+Districts: 8
+
+#### Estique
+
+Code: PE230403, Coordinates: -17.638, -70.053
+
+#### Estique-Pampa
+
+Code: PE230404, Coordinates: -17.647, -70.121
+
+#### Heroes Albarracin
+
+Code: PE230402, Coordinates: -17.488, -70.21
+
+#### Sitajara
+
+Code: PE230405, Coordinates: -17.394, -70.151
+
+#### Susapaya
+
+Code: PE230406, Coordinates: -17.203, -70.018
+
+#### Tarata
+
+Code: PE230401, Coordinates: -17.37, -69.706
+
+#### Tarucachi
+
+Code: PE230407, Coordinates: -17.503, -69.945
+
+#### Ticaco
+
+Code: PE230408, Coordinates: -17.344, -69.978
+

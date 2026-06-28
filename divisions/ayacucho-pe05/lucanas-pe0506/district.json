@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "PE050602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aucara",
+      "en": "Aucara",
+      "slug": "aucara-pe050602"
+    },
+    "code": {
+      "id": "PE050602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.161",
+      "lon": "-74.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cabana",
+      "en": "Cabana",
+      "slug": "cabana-pe050603"
+    },
+    "code": {
+      "id": "PE050603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.374",
+      "lon": "-74.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carmen Salcedo",
+      "en": "Carmen Salcedo",
+      "slug": "carmen-salcedo-pe050604"
+    },
+    "code": {
+      "id": "PE050604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.453",
+      "lon": "-73.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chaviña",
+      "en": "Chavina",
+      "slug": "chavina-pe050605"
+    },
+    "code": {
+      "id": "PE050605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.951",
+      "lon": "-73.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chipao",
+      "en": "Chipao",
+      "slug": "chipao-pe050606"
+    },
+    "code": {
+      "id": "PE050606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.48",
+      "lon": "-73.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huac-Huas",
+      "en": "Huac-Huas",
+      "slug": "huac-huas-pe050607"
+    },
+    "code": {
+      "id": "PE050607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.172",
+      "lon": "-74.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laramate",
+      "en": "Laramate",
+      "slug": "laramate-pe050608"
+    },
+    "code": {
+      "id": "PE050608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.278",
+      "lon": "-74.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leoncio Prado",
+      "en": "Leoncio Prado",
+      "slug": "leoncio-prado-pe050609"
+    },
+    "code": {
+      "id": "PE050609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.689",
+      "lon": "-74.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llauta",
+      "en": "Llauta",
+      "slug": "llauta-pe050610"
+    },
+    "code": {
+      "id": "PE050610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.251",
+      "lon": "-74.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lucanas",
+      "en": "Lucanas",
+      "slug": "lucanas-pe050611"
+    },
+    "code": {
+      "id": "PE050611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.502",
+      "lon": "-74.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050612",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocaña",
+      "en": "Ocana",
+      "slug": "ocana-pe050612"
+    },
+    "code": {
+      "id": "PE050612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.431",
+      "lon": "-74.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050613",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Otoca",
+      "en": "Otoca",
+      "slug": "otoca-pe050613"
+    },
+    "code": {
+      "id": "PE050613",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.495",
+      "lon": "-74.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puquio",
+      "en": "Puquio",
+      "slug": "puquio-pe050601"
+    },
+    "code": {
+      "id": "PE050601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.686",
+      "lon": "-73.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050614",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saisa",
+      "en": "Saisa",
+      "slug": "saisa-pe050614"
+    },
+    "code": {
+      "id": "PE050614",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.942",
+      "lon": "-74.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050615",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Cristobal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-pe050615"
+    },
+    "code": {
+      "id": "PE050615",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.808",
+      "lon": "-74.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050616",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-pe050616"
+    },
+    "code": {
+      "id": "PE050616",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.655",
+      "lon": "-74.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050617",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-pe050617"
+    },
+    "code": {
+      "id": "PE050617",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.966",
+      "lon": "-74.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050618",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Palco",
+      "en": "San Pedro de Palco",
+      "slug": "san-pedro-de-palco-pe050618"
+    },
+    "code": {
+      "id": "PE050618",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.295",
+      "lon": "-74.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050619",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sancos",
+      "en": "Sancos",
+      "slug": "sancos-pe050619"
+    },
+    "code": {
+      "id": "PE050619",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.161",
+      "lon": "-74.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050620",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Ana de Huaycahuacho",
+      "en": "Santa Ana de Huaycahuacho",
+      "slug": "santa-ana-de-huaycahuacho-pe050620"
+    },
+    "code": {
+      "id": "PE050620",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.224",
+      "lon": "-73.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050621",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Lucia",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-pe050621"
+    },
+    "code": {
+      "id": "PE050621",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0506",
+      "level": 2,
+      "name": {
+        "local": "Lucanas",
+        "en": "Lucanas",
+        "slug": "lucanas-pe0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0506",
+        "level": 2,
+        "name": {
+          "local": "Lucanas",
+          "en": "Lucanas",
+          "slug": "lucanas-pe0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.92",
+      "lon": "-74.559"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

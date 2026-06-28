@@ -1,0 +1,378 @@
+[
+  {
+    "id": "PE1602",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Alto Amazonas",
+      "en": "Alto Amazonas",
+      "slug": "alto-amazonas-pe1602"
+    },
+    "code": {
+      "id": "PE1602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.914",
+      "lon": "-75.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1607",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Datem del Marañon",
+      "en": "Datem del Maranon",
+      "slug": "datem-del-maranon-pe1607"
+    },
+    "code": {
+      "id": "PE1607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.129",
+      "lon": "-76.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1603",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Loreto",
+      "en": "Loreto",
+      "slug": "loreto-pe1603"
+    },
+    "code": {
+      "id": "PE1603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.761",
+      "lon": "-75.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1604",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Ramon Castilla",
+      "en": "Mariscal Ramon Castilla",
+      "slug": "mariscal-ramon-castilla-pe1604"
+    },
+    "code": {
+      "id": "PE1604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.972",
+      "lon": "-71.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1601",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Maynas",
+      "en": "Maynas",
+      "slug": "maynas-pe1601"
+    },
+    "code": {
+      "id": "PE1601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.675",
+      "lon": "-74.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1608",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Putumayo",
+      "en": "Putumayo",
+      "slug": "putumayo-pe1608"
+    },
+    "code": {
+      "id": "PE1608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.731",
+      "lon": "-73.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1605",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Requena",
+      "en": "Requena",
+      "slug": "requena-pe1605"
+    },
+    "code": {
+      "id": "PE1605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.99",
+      "lon": "-73.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1606",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ucayali",
+      "en": "Ucayali",
+      "slug": "ucayali-pe1606"
+    },
+    "code": {
+      "id": "PE1606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE16",
+      "level": 1,
+      "name": {
+        "local": "Loreto",
+        "en": "Loreto",
+        "slug": "loreto-pe16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.291",
+      "lon": "-75.515"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

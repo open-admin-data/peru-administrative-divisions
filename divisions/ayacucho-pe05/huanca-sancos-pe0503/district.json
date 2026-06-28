@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE050302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Carapo",
+      "en": "Carapo",
+      "slug": "carapo-pe050302"
+    },
+    "code": {
+      "id": "PE050302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0503",
+      "level": 2,
+      "name": {
+        "local": "Huanca Sancos",
+        "en": "Huanca Sancos",
+        "slug": "huanca-sancos-pe0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0503",
+        "level": 2,
+        "name": {
+          "local": "Huanca Sancos",
+          "en": "Huanca Sancos",
+          "slug": "huanca-sancos-pe0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.814",
+      "lon": "-74.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sacsamarca",
+      "en": "Sacsamarca",
+      "slug": "sacsamarca-pe050303"
+    },
+    "code": {
+      "id": "PE050303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0503",
+      "level": 2,
+      "name": {
+        "local": "Huanca Sancos",
+        "en": "Huanca Sancos",
+        "slug": "huanca-sancos-pe0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0503",
+        "level": 2,
+        "name": {
+          "local": "Huanca Sancos",
+          "en": "Huanca Sancos",
+          "slug": "huanca-sancos-pe0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.97",
+      "lon": "-74.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sancos",
+      "en": "Sancos",
+      "slug": "sancos-pe050301"
+    },
+    "code": {
+      "id": "PE050301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0503",
+      "level": 2,
+      "name": {
+        "local": "Huanca Sancos",
+        "en": "Huanca Sancos",
+        "slug": "huanca-sancos-pe0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0503",
+        "level": 2,
+        "name": {
+          "local": "Huanca Sancos",
+          "en": "Huanca Sancos",
+          "slug": "huanca-sancos-pe0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.974",
+      "lon": "-74.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Lucanamarca",
+      "en": "Santiago de Lucanamarca",
+      "slug": "santiago-de-lucanamarca-pe050304"
+    },
+    "code": {
+      "id": "PE050304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0503",
+      "level": 2,
+      "name": {
+        "local": "Huanca Sancos",
+        "en": "Huanca Sancos",
+        "slug": "huanca-sancos-pe0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0503",
+        "level": 2,
+        "name": {
+          "local": "Huanca Sancos",
+          "en": "Huanca Sancos",
+          "slug": "huanca-sancos-pe0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.829",
+      "lon": "-74.504"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

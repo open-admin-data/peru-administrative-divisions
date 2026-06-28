@@ -1,0 +1,47 @@
+{
+  "id": "PE0812",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Quispicanchi",
+    "en": "Quispicanchi",
+    "slug": "quispicanchi-pe0812"
+  },
+  "code": {
+    "id": "PE0812",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE08",
+    "level": 1,
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE08",
+      "level": 1,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe08"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.517",
+    "lon": "-70.856"
+  },
+  "metadata": {},
+  "source": {}
+}

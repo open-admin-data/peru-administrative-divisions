@@ -1,0 +1,812 @@
+[
+  {
+    "id": "PE120202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aco",
+      "en": "Aco",
+      "slug": "aco-pe120202"
+    },
+    "code": {
+      "id": "PE120202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.955",
+      "lon": "-75.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andamarca",
+      "en": "Andamarca",
+      "slug": "andamarca-pe120203"
+    },
+    "code": {
+      "id": "PE120203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.688",
+      "lon": "-74.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chambara",
+      "en": "Chambara",
+      "slug": "chambara-pe120204"
+    },
+    "code": {
+      "id": "PE120204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.001",
+      "lon": "-75.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochas",
+      "en": "Cochas",
+      "slug": "cochas-pe120205"
+    },
+    "code": {
+      "id": "PE120205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.612",
+      "lon": "-75.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Comas",
+      "en": "Comas",
+      "slug": "comas-pe120206"
+    },
+    "code": {
+      "id": "PE120206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.658",
+      "lon": "-74.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Concepcion",
+      "en": "Concepcion",
+      "slug": "concepcion-pe120201"
+    },
+    "code": {
+      "id": "PE120201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.91",
+      "lon": "-75.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Heroinas Toledo",
+      "en": "Heroinas Toledo",
+      "slug": "heroinas-toledo-pe120207"
+    },
+    "code": {
+      "id": "PE120207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.839",
+      "lon": "-75.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manzanares",
+      "en": "Manzanares",
+      "slug": "manzanares-pe120208"
+    },
+    "code": {
+      "id": "PE120208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12",
+      "lon": "-75.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariscal Castilla",
+      "en": "Mariscal Castilla",
+      "slug": "mariscal-castilla-pe120209"
+    },
+    "code": {
+      "id": "PE120209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.589",
+      "lon": "-75.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matahuasi",
+      "en": "Matahuasi",
+      "slug": "matahuasi-pe120210"
+    },
+    "code": {
+      "id": "PE120210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.883",
+      "lon": "-75.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120211",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mito",
+      "en": "Mito",
+      "slug": "mito-pe120211"
+    },
+    "code": {
+      "id": "PE120211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.927",
+      "lon": "-75.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120212",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nueve de Julio",
+      "en": "Nueve de Julio",
+      "slug": "nueve-de-julio-pe120212"
+    },
+    "code": {
+      "id": "PE120212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.891",
+      "lon": "-75.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120213",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orcotuna",
+      "en": "Orcotuna",
+      "slug": "orcotuna-pe120213"
+    },
+    "code": {
+      "id": "PE120213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.974",
+      "lon": "-75.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120214",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose de Quero",
+      "en": "San Jose de Quero",
+      "slug": "san-jose-de-quero-pe120214"
+    },
+    "code": {
+      "id": "PE120214",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.092",
+      "lon": "-75.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120215",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa de Ocopa",
+      "en": "Santa Rosa de Ocopa",
+      "slug": "santa-rosa-de-ocopa-pe120215"
+    },
+    "code": {
+      "id": "PE120215",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1202",
+      "level": 2,
+      "name": {
+        "local": "Concepcion",
+        "en": "Concepcion",
+        "slug": "concepcion-pe1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1202",
+        "level": 2,
+        "name": {
+          "local": "Concepcion",
+          "en": "Concepcion",
+          "slug": "concepcion-pe1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.87",
+      "lon": "-75.304"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

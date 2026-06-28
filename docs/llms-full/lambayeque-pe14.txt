@@ -1,0 +1,176 @@
+# Lambayeque — Peru Administrative Divisions
+
+> 3 provinces, 38 districts
+> Code: PE14
+> Coordinates: -6.328, -80.012
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Chiclayo
+
+Code: PE1401, Coordinates: -6.829, -79.575
+Districts: 20
+
+#### Cayalti
+
+Code: PE140116, Coordinates: -6.897, -79.534
+
+#### Chiclayo
+
+Code: PE140101, Coordinates: -6.787, -79.816
+
+#### Chongoyape
+
+Code: PE140102, Coordinates: -6.633, -79.471
+
+#### Eten
+
+Code: PE140103, Coordinates: -6.942, -79.809
+
+#### Eten Puerto
+
+Code: PE140104, Coordinates: -6.954, -79.847
+
+#### Jose Leonardo Ortiz
+
+Code: PE140105, Coordinates: -6.742, -79.834
+
+#### La Victoria
+
+Code: PE140106, Coordinates: -6.819, -79.859
+
+#### Lagunas
+
+Code: PE140107, Coordinates: -7.038, -79.66
+
+#### Monsefu
+
+Code: PE140108, Coordinates: -6.864, -79.867
+
+#### Nueva Arica
+
+Code: PE140109, Coordinates: -6.941, -79.378
+
+#### Oyotun
+
+Code: PE140110, Coordinates: -6.779, -79.251
+
+#### Patapo
+
+Code: PE140117, Coordinates: -6.699, -79.566
+
+#### Picsi
+
+Code: PE140111, Coordinates: -6.717, -79.777
+
+#### Pimentel
+
+Code: PE140112, Coordinates: -6.801, -79.9
+
+#### Pomalca
+
+Code: PE140118, Coordinates: -6.78, -79.751
+
+#### Pucala
+
+Code: PE140119, Coordinates: -6.794, -79.478
+
+#### Reque
+
+Code: PE140113, Coordinates: -6.863, -79.802
+
+#### Saña (Sana)
+
+Code: PE140115, Coordinates: -6.886, -79.681
+
+#### Santa Rosa
+
+Code: PE140114, Coordinates: -6.882, -79.913
+
+#### Tuman
+
+Code: PE140120, Coordinates: -6.773, -79.687
+
+### Ferreñafe (Ferrenafe)
+
+Code: PE1402, Coordinates: -6.346, -79.476
+Districts: 6
+
+#### Cañaris (Canaris)
+
+Code: PE140202, Coordinates: -6.068, -79.295
+
+#### Ferreñafe (Ferrenafe)
+
+Code: PE140201, Coordinates: -6.626, -79.782
+
+#### Incahuasi
+
+Code: PE140203, Coordinates: -6.237, -79.356
+
+#### Manuel Antonio Mesones Muro
+
+Code: PE140204, Coordinates: -6.633, -79.676
+
+#### Pitipo
+
+Code: PE140205, Coordinates: -6.481, -79.616
+
+#### Pueblo Nuevo
+
+Code: PE140206, Coordinates: -6.628, -79.823
+
+### Lambayeque
+
+Code: PE1403, Coordinates: -6.15, -79.95
+Districts: 12
+
+#### Chochope
+
+Code: PE140302, Coordinates: -6.16, -79.627
+
+#### Illimo
+
+Code: PE140303, Coordinates: -6.471, -79.854
+
+#### Jayanca
+
+Code: PE140304, Coordinates: -6.298, -79.87
+
+#### Lambayeque
+
+Code: PE140301, Coordinates: -6.673, -79.938
+
+#### Mochumi
+
+Code: PE140305, Coordinates: -6.567, -79.888
+
+#### Morrope
+
+Code: PE140306, Coordinates: -6.512, -80.141
+
+#### Motupe
+
+Code: PE140307, Coordinates: -6.163, -79.758
+
+#### Olmos
+
+Code: PE140308, Coordinates: -5.97, -79.978
+
+#### Pacora
+
+Code: PE140309, Coordinates: -6.438, -79.872
+
+#### Salas
+
+Code: PE140310, Coordinates: -6.159, -79.487
+
+#### San Jose
+
+Code: PE140311, Coordinates: -6.776, -79.943
+
+#### Tucume
+
+Code: PE140312, Coordinates: -6.503, -79.875
+

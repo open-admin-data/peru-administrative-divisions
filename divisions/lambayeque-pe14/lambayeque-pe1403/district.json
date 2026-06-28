@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE140302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chochope",
+      "en": "Chochope",
+      "slug": "chochope-pe140302"
+    },
+    "code": {
+      "id": "PE140302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.16",
+      "lon": "-79.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Illimo",
+      "en": "Illimo",
+      "slug": "illimo-pe140303"
+    },
+    "code": {
+      "id": "PE140303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.471",
+      "lon": "-79.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jayanca",
+      "en": "Jayanca",
+      "slug": "jayanca-pe140304"
+    },
+    "code": {
+      "id": "PE140304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.298",
+      "lon": "-79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lambayeque",
+      "en": "Lambayeque",
+      "slug": "lambayeque-pe140301"
+    },
+    "code": {
+      "id": "PE140301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.673",
+      "lon": "-79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mochumi",
+      "en": "Mochumi",
+      "slug": "mochumi-pe140305"
+    },
+    "code": {
+      "id": "PE140305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.567",
+      "lon": "-79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Morrope",
+      "en": "Morrope",
+      "slug": "morrope-pe140306"
+    },
+    "code": {
+      "id": "PE140306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.512",
+      "lon": "-80.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Motupe",
+      "en": "Motupe",
+      "slug": "motupe-pe140307"
+    },
+    "code": {
+      "id": "PE140307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.163",
+      "lon": "-79.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olmos",
+      "en": "Olmos",
+      "slug": "olmos-pe140308"
+    },
+    "code": {
+      "id": "PE140308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.97",
+      "lon": "-79.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacora",
+      "en": "Pacora",
+      "slug": "pacora-pe140309"
+    },
+    "code": {
+      "id": "PE140309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.438",
+      "lon": "-79.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salas",
+      "en": "Salas",
+      "slug": "salas-pe140310"
+    },
+    "code": {
+      "id": "PE140310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.159",
+      "lon": "-79.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose",
+      "en": "San Jose",
+      "slug": "san-jose-pe140311"
+    },
+    "code": {
+      "id": "PE140311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.776",
+      "lon": "-79.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE140312",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tucume",
+      "en": "Tucume",
+      "slug": "tucume-pe140312"
+    },
+    "code": {
+      "id": "PE140312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1403",
+      "level": 2,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE14",
+        "level": 1,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe14"
+        }
+      },
+      {
+        "id": "PE1403",
+        "level": 2,
+        "name": {
+          "local": "Lambayeque",
+          "en": "Lambayeque",
+          "slug": "lambayeque-pe1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.503",
+      "lon": "-79.875"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

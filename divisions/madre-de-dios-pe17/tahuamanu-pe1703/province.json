@@ -1,0 +1,47 @@
+{
+  "id": "PE1703",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tahuamanu",
+    "en": "Tahuamanu",
+    "slug": "tahuamanu-pe1703"
+  },
+  "code": {
+    "id": "PE1703",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE17",
+    "level": 1,
+    "name": {
+      "local": "Madre de Dios",
+      "en": "Madre de Dios",
+      "slug": "madre-de-dios-pe17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE17",
+      "level": 1,
+      "name": {
+        "local": "Madre de Dios",
+        "en": "Madre de Dios",
+        "slug": "madre-de-dios-pe17"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.903",
+    "lon": "-70.964"
+  },
+  "metadata": {},
+  "source": {}
+}

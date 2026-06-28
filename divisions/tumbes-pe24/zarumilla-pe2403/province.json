@@ -1,0 +1,47 @@
+{
+  "id": "PE2403",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Zarumilla",
+    "en": "Zarumilla",
+    "slug": "zarumilla-pe2403"
+  },
+  "code": {
+    "id": "PE2403",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE24",
+    "level": 1,
+    "name": {
+      "local": "Tumbes",
+      "en": "Tumbes",
+      "slug": "tumbes-pe24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE24",
+      "level": 1,
+      "name": {
+        "local": "Tumbes",
+        "en": "Tumbes",
+        "slug": "tumbes-pe24"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.654",
+    "lon": "-80.245"
+  },
+  "metadata": {},
+  "source": {}
+}

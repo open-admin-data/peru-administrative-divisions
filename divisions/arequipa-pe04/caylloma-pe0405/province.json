@@ -1,0 +1,47 @@
+{
+  "id": "PE0405",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Caylloma",
+    "en": "Caylloma",
+    "slug": "caylloma-pe0405"
+  },
+  "code": {
+    "id": "PE0405",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE04",
+    "level": 1,
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.701",
+    "lon": "-71.568"
+  },
+  "metadata": {},
+  "source": {}
+}

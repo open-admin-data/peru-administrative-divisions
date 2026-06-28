@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE211102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cabana",
+      "en": "Cabana",
+      "slug": "cabana-pe211102"
+    },
+    "code": {
+      "id": "PE211102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2111",
+      "level": 2,
+      "name": {
+        "local": "San Roman",
+        "en": "San Roman",
+        "slug": "san-roman-pe2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2111",
+        "level": 2,
+        "name": {
+          "local": "San Roman",
+          "en": "San Roman",
+          "slug": "san-roman-pe2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.645",
+      "lon": "-70.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cabanillas",
+      "en": "Cabanillas",
+      "slug": "cabanillas-pe211103"
+    },
+    "code": {
+      "id": "PE211103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2111",
+      "level": 2,
+      "name": {
+        "local": "San Roman",
+        "en": "San Roman",
+        "slug": "san-roman-pe2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2111",
+        "level": 2,
+        "name": {
+          "local": "San Roman",
+          "en": "San Roman",
+          "slug": "san-roman-pe2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.827",
+      "lon": "-70.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caracoto",
+      "en": "Caracoto",
+      "slug": "caracoto-pe211104"
+    },
+    "code": {
+      "id": "PE211104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2111",
+      "level": 2,
+      "name": {
+        "local": "San Roman",
+        "en": "San Roman",
+        "slug": "san-roman-pe2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2111",
+        "level": 2,
+        "name": {
+          "local": "San Roman",
+          "en": "San Roman",
+          "slug": "san-roman-pe2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.554",
+      "lon": "-70.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juliaca",
+      "en": "Juliaca",
+      "slug": "juliaca-pe211101"
+    },
+    "code": {
+      "id": "PE211101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2111",
+      "level": 2,
+      "name": {
+        "local": "San Roman",
+        "en": "San Roman",
+        "slug": "san-roman-pe2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2111",
+        "level": 2,
+        "name": {
+          "local": "San Roman",
+          "en": "San Roman",
+          "slug": "san-roman-pe2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.445",
+      "lon": "-70.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pe211105"
+    },
+    "code": {
+      "id": "PE211105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2111",
+      "level": 2,
+      "name": {
+        "local": "San Roman",
+        "en": "San Roman",
+        "slug": "san-roman-pe2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2111",
+        "level": 2,
+        "name": {
+          "local": "San Roman",
+          "en": "San Roman",
+          "slug": "san-roman-pe2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.41",
+      "lon": "-70.133"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

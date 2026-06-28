@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE040602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andaray",
+      "en": "Andaray",
+      "slug": "andaray-pe040602"
+    },
+    "code": {
+      "id": "PE040602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.788",
+      "lon": "-72.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cayarani",
+      "en": "Cayarani",
+      "slug": "cayarani-pe040603"
+    },
+    "code": {
+      "id": "PE040603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.026",
+      "lon": "-72.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chichas",
+      "en": "Chichas",
+      "slug": "chichas-pe040604"
+    },
+    "code": {
+      "id": "PE040604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.522",
+      "lon": "-72.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuquibamba",
+      "en": "Chuquibamba",
+      "slug": "chuquibamba-pe040601"
+    },
+    "code": {
+      "id": "PE040601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.037",
+      "lon": "-72.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iray",
+      "en": "Iray",
+      "slug": "iray-pe040605"
+    },
+    "code": {
+      "id": "PE040605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.915",
+      "lon": "-72.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rio Grande",
+      "en": "Rio Grande",
+      "slug": "rio-grande-pe040606"
+    },
+    "code": {
+      "id": "PE040606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.842",
+      "lon": "-73.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salamanca",
+      "en": "Salamanca",
+      "slug": "salamanca-pe040607"
+    },
+    "code": {
+      "id": "PE040607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.412",
+      "lon": "-72.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanaquihua",
+      "en": "Yanaquihua",
+      "slug": "yanaquihua-pe040608"
+    },
+    "code": {
+      "id": "PE040608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0406",
+      "level": 2,
+      "name": {
+        "local": "Condesuyos",
+        "en": "Condesuyos",
+        "slug": "condesuyos-pe0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0406",
+        "level": 2,
+        "name": {
+          "local": "Condesuyos",
+          "en": "Condesuyos",
+          "slug": "condesuyos-pe0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.692",
+      "lon": "-73.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

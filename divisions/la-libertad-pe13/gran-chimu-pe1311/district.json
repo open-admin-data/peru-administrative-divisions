@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE131101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cascas",
+      "en": "Cascas",
+      "slug": "cascas-pe131101"
+    },
+    "code": {
+      "id": "PE131101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1311",
+      "level": 2,
+      "name": {
+        "local": "Gran Chimu",
+        "en": "Gran Chimu",
+        "slug": "gran-chimu-pe1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1311",
+        "level": 2,
+        "name": {
+          "local": "Gran Chimu",
+          "en": "Gran Chimu",
+          "slug": "gran-chimu-pe1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.509",
+      "lon": "-78.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lucma",
+      "en": "Lucma",
+      "slug": "lucma-pe131102"
+    },
+    "code": {
+      "id": "PE131102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1311",
+      "level": 2,
+      "name": {
+        "local": "Gran Chimu",
+        "en": "Gran Chimu",
+        "slug": "gran-chimu-pe1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1311",
+        "level": 2,
+        "name": {
+          "local": "Gran Chimu",
+          "en": "Gran Chimu",
+          "slug": "gran-chimu-pe1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.636",
+      "lon": "-78.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marmot",
+      "en": "Marmot",
+      "slug": "marmot-pe131103"
+    },
+    "code": {
+      "id": "PE131103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1311",
+      "level": 2,
+      "name": {
+        "local": "Gran Chimu",
+        "en": "Gran Chimu",
+        "slug": "gran-chimu-pe1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1311",
+        "level": 2,
+        "name": {
+          "local": "Gran Chimu",
+          "en": "Gran Chimu",
+          "slug": "gran-chimu-pe1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.673",
+      "lon": "-78.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE131104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sayapullo",
+      "en": "Sayapullo",
+      "slug": "sayapullo-pe131104"
+    },
+    "code": {
+      "id": "PE131104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1311",
+      "level": 2,
+      "name": {
+        "local": "Gran Chimu",
+        "en": "Gran Chimu",
+        "slug": "gran-chimu-pe1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1311",
+        "level": 2,
+        "name": {
+          "local": "Gran Chimu",
+          "en": "Gran Chimu",
+          "slug": "gran-chimu-pe1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.564",
+      "lon": "-78.456"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

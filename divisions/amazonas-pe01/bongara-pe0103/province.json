@@ -1,0 +1,47 @@
+{
+  "id": "PE0103",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Bongara",
+    "en": "Bongara",
+    "slug": "bongara-pe0103"
+  },
+  "code": {
+    "id": "PE0103",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE01",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.632",
+    "lon": "-77.886"
+  },
+  "metadata": {},
+  "source": {}
+}

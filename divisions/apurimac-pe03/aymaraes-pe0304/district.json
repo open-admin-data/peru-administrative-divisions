@@ -1,0 +1,920 @@
+[
+  {
+    "id": "PE030402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capaya",
+      "en": "Capaya",
+      "slug": "capaya-pe030402"
+    },
+    "code": {
+      "id": "PE030402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.114",
+      "lon": "-73.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caraybamba",
+      "en": "Caraybamba",
+      "slug": "caraybamba-pe030403"
+    },
+    "code": {
+      "id": "PE030403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.428",
+      "lon": "-73.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chalhuanca",
+      "en": "Chalhuanca",
+      "slug": "chalhuanca-pe030401"
+    },
+    "code": {
+      "id": "PE030401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.292",
+      "lon": "-73.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chapimarca",
+      "en": "Chapimarca",
+      "slug": "chapimarca-pe030404"
+    },
+    "code": {
+      "id": "PE030404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.993",
+      "lon": "-73.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colcabamba",
+      "en": "Colcabamba",
+      "slug": "colcabamba-pe030405"
+    },
+    "code": {
+      "id": "PE030405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.975",
+      "lon": "-73.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cotaruse",
+      "en": "Cotaruse",
+      "slug": "cotaruse-pe030406"
+    },
+    "code": {
+      "id": "PE030406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.596",
+      "lon": "-73.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ihuayllo",
+      "en": "Ihuayllo",
+      "slug": "ihuayllo-pe030407"
+    },
+    "code": {
+      "id": "PE030407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.086",
+      "lon": "-73.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Justo Apu Sahuaraura",
+      "en": "Justo Apu Sahuaraura",
+      "slug": "justo-apu-sahuaraura-pe030408"
+    },
+    "code": {
+      "id": "PE030408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.106",
+      "lon": "-73.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lucre",
+      "en": "Lucre",
+      "slug": "lucre-pe030409"
+    },
+    "code": {
+      "id": "PE030409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.905",
+      "lon": "-73.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pocohuanca",
+      "en": "Pocohuanca",
+      "slug": "pocohuanca-pe030410"
+    },
+    "code": {
+      "id": "PE030410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.229",
+      "lon": "-73.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030411",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Chacña",
+      "en": "San Juan de Chacna",
+      "slug": "san-juan-de-chacna-pe030411"
+    },
+    "code": {
+      "id": "PE030411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.883",
+      "lon": "-73.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030412",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sañayca",
+      "en": "Sanayca",
+      "slug": "sanayca-pe030412"
+    },
+    "code": {
+      "id": "PE030412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.299",
+      "lon": "-73.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030413",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soraya",
+      "en": "Soraya",
+      "slug": "soraya-pe030413"
+    },
+    "code": {
+      "id": "PE030413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.167",
+      "lon": "-73.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030414",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tapairihua",
+      "en": "Tapairihua",
+      "slug": "tapairihua-pe030414"
+    },
+    "code": {
+      "id": "PE030414",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.109",
+      "lon": "-73.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030415",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tintay",
+      "en": "Tintay",
+      "slug": "tintay-pe030415"
+    },
+    "code": {
+      "id": "PE030415",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.889",
+      "lon": "-73.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030416",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Toraya",
+      "en": "Toraya",
+      "slug": "toraya-pe030416"
+    },
+    "code": {
+      "id": "PE030416",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.032",
+      "lon": "-73.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030417",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanaca",
+      "en": "Yanaca",
+      "slug": "yanaca-pe030417"
+    },
+    "code": {
+      "id": "PE030417",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0304",
+      "level": 2,
+      "name": {
+        "local": "Aymaraes",
+        "en": "Aymaraes",
+        "slug": "aymaraes-pe0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0304",
+        "level": 2,
+        "name": {
+          "local": "Aymaraes",
+          "en": "Aymaraes",
+          "slug": "aymaraes-pe0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.218",
+      "lon": "-73.173"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

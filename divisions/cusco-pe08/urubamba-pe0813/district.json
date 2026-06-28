@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE081302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chinchero",
+      "en": "Chinchero",
+      "slug": "chinchero-pe081302"
+    },
+    "code": {
+      "id": "PE081302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.41",
+      "lon": "-72.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllabamba",
+      "en": "Huayllabamba",
+      "slug": "huayllabamba-pe081303"
+    },
+    "code": {
+      "id": "PE081303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.325",
+      "lon": "-72.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Machupicchu",
+      "en": "Machupicchu",
+      "slug": "machupicchu-pe081304"
+    },
+    "code": {
+      "id": "PE081304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.209",
+      "lon": "-72.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Maras",
+      "en": "Maras",
+      "slug": "maras-pe081305"
+    },
+    "code": {
+      "id": "PE081305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.334",
+      "lon": "-72.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ollantaytambo",
+      "en": "Ollantaytambo",
+      "slug": "ollantaytambo-pe081306"
+    },
+    "code": {
+      "id": "PE081306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.235",
+      "lon": "-72.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Urubamba",
+      "en": "Urubamba",
+      "slug": "urubamba-pe081301"
+    },
+    "code": {
+      "id": "PE081301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.244",
+      "lon": "-72.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE081307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yucay",
+      "en": "Yucay",
+      "slug": "yucay-pe081307"
+    },
+    "code": {
+      "id": "PE081307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0813",
+      "level": 2,
+      "name": {
+        "local": "Urubamba",
+        "en": "Urubamba",
+        "slug": "urubamba-pe0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0813",
+        "level": 2,
+        "name": {
+          "local": "Urubamba",
+          "en": "Urubamba",
+          "slug": "urubamba-pe0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.292",
+      "lon": "-72.078"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

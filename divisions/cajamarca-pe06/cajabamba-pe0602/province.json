@@ -1,0 +1,47 @@
+{
+  "id": "PE0602",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Cajabamba",
+    "en": "Cajabamba",
+    "slug": "cajabamba-pe0602"
+  },
+  "code": {
+    "id": "PE0602",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE06",
+    "level": 1,
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.554",
+    "lon": "-78.111"
+  },
+  "metadata": {},
+  "source": {}
+}

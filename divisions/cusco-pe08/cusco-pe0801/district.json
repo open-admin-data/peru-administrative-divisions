@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE080102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ccorca",
+      "en": "Ccorca",
+      "slug": "ccorca-pe080102"
+    },
+    "code": {
+      "id": "PE080102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.588",
+      "lon": "-72.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe080101"
+    },
+    "code": {
+      "id": "PE080101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.498",
+      "lon": "-71.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Poroy",
+      "en": "Poroy",
+      "slug": "poroy-pe080103"
+    },
+    "code": {
+      "id": "PE080103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.504",
+      "lon": "-72.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jeronimo",
+      "en": "San Jeronimo",
+      "slug": "san-jeronimo-pe080104"
+    },
+    "code": {
+      "id": "PE080104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.558",
+      "lon": "-71.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Sebastian",
+      "en": "San Sebastian",
+      "slug": "san-sebastian-pe080105"
+    },
+    "code": {
+      "id": "PE080105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.535",
+      "lon": "-71.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago",
+      "en": "Santiago",
+      "slug": "santiago-pe080106"
+    },
+    "code": {
+      "id": "PE080106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.57",
+      "lon": "-71.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saylla",
+      "en": "Saylla",
+      "slug": "saylla-pe080107"
+    },
+    "code": {
+      "id": "PE080107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.548",
+      "lon": "-71.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Wanchaq",
+      "en": "Wanchaq",
+      "slug": "wanchaq-pe080108"
+    },
+    "code": {
+      "id": "PE080108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0801",
+      "level": 2,
+      "name": {
+        "local": "Cusco",
+        "en": "Cusco",
+        "slug": "cusco-pe0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0801",
+        "level": 2,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.53",
+      "lon": "-71.955"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

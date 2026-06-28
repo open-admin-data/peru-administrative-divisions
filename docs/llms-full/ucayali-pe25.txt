@@ -1,0 +1,97 @@
+# Ucayali — Peru Administrative Divisions
+
+> 4 provinces, 17 districts
+> Code: PE25
+> Coordinates: -9.355, -73.901
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Atalaya
+
+Code: PE2502, Coordinates: -10.43, -73.341
+Districts: 4
+
+#### Raymondi
+
+Code: PE250201, Coordinates: -10.646, -73.291
+
+#### Sepahua
+
+Code: PE250202, Coordinates: -11.075, -72.831
+
+#### Tahuania
+
+Code: PE250203, Coordinates: -9.953, -73.838
+
+#### Yurua
+
+Code: PE250204, Coordinates: -9.889, -72.622
+
+### Coronel Portillo
+
+Code: PE2501, Coordinates: -8.678, -73.896
+Districts: 7
+
+#### Calleria
+
+Code: PE250101, Coordinates: -7.896, -74.185
+
+#### Campoverde
+
+Code: PE250102, Coordinates: -8.559, -74.812
+
+#### Iparia
+
+Code: PE250103, Coordinates: -9.435, -74.239
+
+#### Manantay
+
+Code: PE250107, Coordinates: -8.567, -74.486
+
+#### Masisea
+
+Code: PE250104, Coordinates: -9.011, -73.664
+
+#### Nueva Requena
+
+Code: PE250106, Coordinates: -8.171, -75.102
+
+#### Yarinacocha
+
+Code: PE250105, Coordinates: -8.236, -74.662
+
+### Padre Abad
+
+Code: PE2503, Coordinates: -8.814, -75.447
+Districts: 5
+
+#### Alexander Von Humboldt
+
+Code: PE250305, Coordinates: -8.822, -75.041
+
+#### Curimana
+
+Code: PE250303, Coordinates: -8.425, -75.234
+
+#### Irazola
+
+Code: PE250302, Coordinates: -8.923, -75.261
+
+#### Neshuya
+
+Code: PE250304, Coordinates: -8.623, -75.053
+
+#### Padre Abad
+
+Code: PE250301, Coordinates: -8.921, -75.652
+
+### Purus
+
+Code: PE2504, Coordinates: -10.218, -71.577
+Districts: 1
+
+#### Purus
+
+Code: PE250401, Coordinates: -10.218, -71.577
+

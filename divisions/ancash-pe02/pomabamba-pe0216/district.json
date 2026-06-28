@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE021602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllan",
+      "en": "Huayllan",
+      "slug": "huayllan-pe021602"
+    },
+    "code": {
+      "id": "PE021602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0216",
+      "level": 2,
+      "name": {
+        "local": "Pomabamba",
+        "en": "Pomabamba",
+        "slug": "pomabamba-pe0216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0216",
+        "level": 2,
+        "name": {
+          "local": "Pomabamba",
+          "en": "Pomabamba",
+          "slug": "pomabamba-pe0216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.885",
+      "lon": "-77.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parobamba",
+      "en": "Parobamba",
+      "slug": "parobamba-pe021603"
+    },
+    "code": {
+      "id": "PE021603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0216",
+      "level": 2,
+      "name": {
+        "local": "Pomabamba",
+        "en": "Pomabamba",
+        "slug": "pomabamba-pe0216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0216",
+        "level": 2,
+        "name": {
+          "local": "Pomabamba",
+          "en": "Pomabamba",
+          "slug": "pomabamba-pe0216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.615",
+      "lon": "-77.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomabamba",
+      "en": "Pomabamba",
+      "slug": "pomabamba-pe021601"
+    },
+    "code": {
+      "id": "PE021601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0216",
+      "level": 2,
+      "name": {
+        "local": "Pomabamba",
+        "en": "Pomabamba",
+        "slug": "pomabamba-pe0216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0216",
+        "level": 2,
+        "name": {
+          "local": "Pomabamba",
+          "en": "Pomabamba",
+          "slug": "pomabamba-pe0216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.789",
+      "lon": "-77.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quinuabamba",
+      "en": "Quinuabamba",
+      "slug": "quinuabamba-pe021604"
+    },
+    "code": {
+      "id": "PE021604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0216",
+      "level": 2,
+      "name": {
+        "local": "Pomabamba",
+        "en": "Pomabamba",
+        "slug": "pomabamba-pe0216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0216",
+        "level": 2,
+        "name": {
+          "local": "Pomabamba",
+          "en": "Pomabamba",
+          "slug": "pomabamba-pe0216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.706",
+      "lon": "-77.351"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

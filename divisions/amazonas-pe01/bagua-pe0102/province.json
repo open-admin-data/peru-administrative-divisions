@@ -1,0 +1,47 @@
+{
+  "id": "PE0102",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Bagua",
+    "en": "Bagua",
+    "slug": "bagua-pe0102"
+  },
+  "code": {
+    "id": "PE0102",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE01",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.117",
+    "lon": "-78.429"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE110202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Laran",
+      "en": "Alto Laran",
+      "slug": "alto-laran-pe110202"
+    },
+    "code": {
+      "id": "PE110202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.368",
+      "lon": "-75.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chavin",
+      "en": "Chavin",
+      "slug": "chavin-pe110203"
+    },
+    "code": {
+      "id": "PE110203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.134",
+      "lon": "-75.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chincha Alta",
+      "en": "Chincha Alta",
+      "slug": "chincha-alta-pe110201"
+    },
+    "code": {
+      "id": "PE110201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.328",
+      "lon": "-76.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chincha Baja",
+      "en": "Chincha Baja",
+      "slug": "chincha-baja-pe110204"
+    },
+    "code": {
+      "id": "PE110204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.495",
+      "lon": "-76.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-pe110205"
+    },
+    "code": {
+      "id": "PE110205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.514",
+      "lon": "-75.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Grocio Prado",
+      "en": "Grocio Prado",
+      "slug": "grocio-prado-pe110206"
+    },
+    "code": {
+      "id": "PE110206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.291",
+      "lon": "-76.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-pe110207"
+    },
+    "code": {
+      "id": "PE110207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.275",
+      "lon": "-76.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Yanac",
+      "en": "San Juan de Yanac",
+      "slug": "san-juan-de-yanac-pe110208"
+    },
+    "code": {
+      "id": "PE110208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.209",
+      "lon": "-75.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Huacarpana",
+      "en": "San Pedro de Huacarpana",
+      "slug": "san-pedro-de-huacarpana-pe110209"
+    },
+    "code": {
+      "id": "PE110209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.07",
+      "lon": "-75.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sunampe",
+      "en": "Sunampe",
+      "slug": "sunampe-pe110210"
+    },
+    "code": {
+      "id": "PE110210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.43",
+      "lon": "-76.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110211",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambo de Mora",
+      "en": "Tambo de Mora",
+      "slug": "tambo-de-mora-pe110211"
+    },
+    "code": {
+      "id": "PE110211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1102",
+      "level": 2,
+      "name": {
+        "local": "Chincha",
+        "en": "Chincha",
+        "slug": "chincha-pe1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1102",
+        "level": 2,
+        "name": {
+          "local": "Chincha",
+          "en": "Chincha",
+          "slug": "chincha-pe1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.457",
+      "lon": "-76.177"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0213",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Mariscal Luzuriaga",
+    "en": "Mariscal Luzuriaga",
+    "slug": "mariscal-luzuriaga-pe0213"
+  },
+  "code": {
+    "id": "PE0213",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.856",
+    "lon": "-77.297"
+  },
+  "metadata": {},
+  "source": {}
+}

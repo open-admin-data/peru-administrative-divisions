@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE211209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Inambari",
+      "en": "Alto Inambari",
+      "slug": "alto-inambari-pe211209"
+    },
+    "code": {
+      "id": "PE211209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.04",
+      "lon": "-69.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cuyocuyo",
+      "en": "Cuyocuyo",
+      "slug": "cuyocuyo-pe211202"
+    },
+    "code": {
+      "id": "PE211202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.535",
+      "lon": "-69.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Limbani",
+      "en": "Limbani",
+      "slug": "limbani-pe211203"
+    },
+    "code": {
+      "id": "PE211203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.839",
+      "lon": "-69.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Patambuco",
+      "en": "Patambuco",
+      "slug": "patambuco-pe211204"
+    },
+    "code": {
+      "id": "PE211204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.301",
+      "lon": "-69.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Phara",
+      "en": "Phara",
+      "slug": "phara-pe211205"
+    },
+    "code": {
+      "id": "PE211205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.077",
+      "lon": "-69.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quiaca",
+      "en": "Quiaca",
+      "slug": "quiaca-pe211206"
+    },
+    "code": {
+      "id": "PE211206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.45",
+      "lon": "-69.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan del Oro",
+      "en": "San Juan del Oro",
+      "slug": "san-juan-del-oro-pe211207"
+    },
+    "code": {
+      "id": "PE211207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.201",
+      "lon": "-69.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Putina Punco",
+      "en": "San Pedro de Putina Punco",
+      "slug": "san-pedro-de-putina-punco-pe211210"
+    },
+    "code": {
+      "id": "PE211210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.615",
+      "lon": "-69.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sandia",
+      "en": "Sandia",
+      "slug": "sandia-pe211201"
+    },
+    "code": {
+      "id": "PE211201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.311",
+      "lon": "-69.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE211208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanahuaya",
+      "en": "Yanahuaya",
+      "slug": "yanahuaya-pe211208"
+    },
+    "code": {
+      "id": "PE211208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2112",
+      "level": 2,
+      "name": {
+        "local": "Sandia",
+        "en": "Sandia",
+        "slug": "sandia-pe2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2112",
+        "level": 2,
+        "name": {
+          "local": "Sandia",
+          "en": "Sandia",
+          "slug": "sandia-pe2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.344",
+      "lon": "-69.116"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

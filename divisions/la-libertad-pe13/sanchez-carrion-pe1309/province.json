@@ -1,0 +1,47 @@
+{
+  "id": "PE1309",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Sanchez Carrion",
+    "en": "Sanchez Carrion",
+    "slug": "sanchez-carrion-pe1309"
+  },
+  "code": {
+    "id": "PE1309",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.745",
+    "lon": "-77.94"
+  },
+  "metadata": {},
+  "source": {}
+}

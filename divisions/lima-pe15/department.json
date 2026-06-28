@@ -1,0 +1,34 @@
+{
+  "id": "PE15",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Lima",
+    "en": "Lima",
+    "slug": "lima-pe15"
+  },
+  "code": {
+    "id": "PE15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 10,
+    "district": 171
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.799",
+    "lon": "-76.653"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/lima-pe15/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

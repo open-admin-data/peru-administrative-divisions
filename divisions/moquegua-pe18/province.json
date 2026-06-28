@@ -1,0 +1,143 @@
+[
+  {
+    "id": "PE1802",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "General Sanchez Cerro",
+      "en": "General Sanchez Cerro",
+      "slug": "general-sanchez-cerro-pe1802"
+    },
+    "code": {
+      "id": "PE1802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.478",
+      "lon": "-70.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1803",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ilo",
+      "en": "Ilo",
+      "slug": "ilo-pe1803"
+    },
+    "code": {
+      "id": "PE1803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.537",
+      "lon": "-71.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE1801",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mariscal Nieto",
+      "en": "Mariscal Nieto",
+      "slug": "mariscal-nieto-pe1801"
+    },
+    "code": {
+      "id": "PE1801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.055",
+      "lon": "-70.884"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0219",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Sihuas",
+    "en": "Sihuas",
+    "slug": "sihuas-pe0219"
+  },
+  "code": {
+    "id": "PE0219",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE02",
+    "level": 1,
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE02",
+      "level": 1,
+      "name": {
+        "local": "Ancash",
+        "en": "Ancash",
+        "slug": "ancash-pe02"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.497",
+    "lon": "-77.547"
+  },
+  "metadata": {},
+  "source": {}
+}

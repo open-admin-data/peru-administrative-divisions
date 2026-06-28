@@ -1,0 +1,47 @@
+{
+  "id": "PE2111",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "San Roman",
+    "en": "San Roman",
+    "slug": "san-roman-pe2111"
+  },
+  "code": {
+    "id": "PE2111",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE21",
+    "level": 1,
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.674",
+    "lon": "-70.329"
+  },
+  "metadata": {},
+  "source": {}
+}

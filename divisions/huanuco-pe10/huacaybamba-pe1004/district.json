@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE100402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canchabamba",
+      "en": "Canchabamba",
+      "slug": "canchabamba-pe100402"
+    },
+    "code": {
+      "id": "PE100402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1004",
+      "level": 2,
+      "name": {
+        "local": "Huacaybamba",
+        "en": "Huacaybamba",
+        "slug": "huacaybamba-pe1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1004",
+        "level": 2,
+        "name": {
+          "local": "Huacaybamba",
+          "en": "Huacaybamba",
+          "slug": "huacaybamba-pe1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.855",
+      "lon": "-77.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochabamba",
+      "en": "Cochabamba",
+      "slug": "cochabamba-pe100403"
+    },
+    "code": {
+      "id": "PE100403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1004",
+      "level": 2,
+      "name": {
+        "local": "Huacaybamba",
+        "en": "Huacaybamba",
+        "slug": "huacaybamba-pe1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1004",
+        "level": 2,
+        "name": {
+          "local": "Huacaybamba",
+          "en": "Huacaybamba",
+          "slug": "huacaybamba-pe1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.112",
+      "lon": "-76.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacaybamba",
+      "en": "Huacaybamba",
+      "slug": "huacaybamba-pe100401"
+    },
+    "code": {
+      "id": "PE100401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1004",
+      "level": 2,
+      "name": {
+        "local": "Huacaybamba",
+        "en": "Huacaybamba",
+        "slug": "huacaybamba-pe1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1004",
+        "level": 2,
+        "name": {
+          "local": "Huacaybamba",
+          "en": "Huacaybamba",
+          "slug": "huacaybamba-pe1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.954",
+      "lon": "-76.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pinra",
+      "en": "Pinra",
+      "slug": "pinra-pe100404"
+    },
+    "code": {
+      "id": "PE100404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1004",
+      "level": 2,
+      "name": {
+        "local": "Huacaybamba",
+        "en": "Huacaybamba",
+        "slug": "huacaybamba-pe1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1004",
+        "level": 2,
+        "name": {
+          "local": "Huacaybamba",
+          "en": "Huacaybamba",
+          "slug": "huacaybamba-pe1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.923",
+      "lon": "-77.012"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

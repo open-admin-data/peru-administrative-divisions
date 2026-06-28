@@ -1,0 +1,104 @@
+# Moquegua — Peru Administrative Divisions
+
+> 3 provinces, 20 districts
+> Code: PE18
+> Coordinates: -16.899, -70.937
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### General Sanchez Cerro
+
+Code: PE1802, Coordinates: -16.478, -70.662
+Districts: 11
+
+#### Chojata
+
+Code: PE180202, Coordinates: -16.446, -70.537
+
+#### Coalaque
+
+Code: PE180203, Coordinates: -16.579, -71.059
+
+#### Ichuña (Ichuna)
+
+Code: PE180204, Coordinates: -16.202, -70.491
+
+#### La Capilla
+
+Code: PE180205, Coordinates: -16.816, -71.297
+
+#### Lloque
+
+Code: PE180206, Coordinates: -16.298, -70.637
+
+#### Matalaque
+
+Code: PE180207, Coordinates: -16.545, -70.829
+
+#### Omate
+
+Code: PE180201, Coordinates: -16.641, -70.954
+
+#### Puquina
+
+Code: PE180208, Coordinates: -16.66, -71.132
+
+#### Quinistaquillas
+
+Code: PE180209, Coordinates: -16.681, -70.871
+
+#### Ubinas
+
+Code: PE180210, Coordinates: -16.212, -70.781
+
+#### Yunga
+
+Code: PE180211, Coordinates: -16.218, -70.659
+
+### Ilo
+
+Code: PE1803, Coordinates: -17.537, -71.209
+Districts: 3
+
+#### El Algarrobal
+
+Code: PE180302, Coordinates: -17.575, -71.15
+
+#### Ilo
+
+Code: PE180301, Coordinates: -17.721, -71.192
+
+#### Pacocha
+
+Code: PE180303, Coordinates: -17.437, -71.347
+
+### Mariscal Nieto
+
+Code: PE1801, Coordinates: -17.055, -70.884
+Districts: 6
+
+#### Carumas
+
+Code: PE180102, Coordinates: -16.711, -70.272
+
+#### Cuchumbaya
+
+Code: PE180103, Coordinates: -16.771, -70.674
+
+#### Moquegua
+
+Code: PE180101, Coordinates: -17.201, -70.988
+
+#### Samegua
+
+Code: PE180104, Coordinates: -17.153, -70.837
+
+#### San Cristobal
+
+Code: PE180105, Coordinates: -16.67, -70.666
+
+#### Torata
+
+Code: PE180106, Coordinates: -16.98, -70.688
+

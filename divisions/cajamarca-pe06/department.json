@@ -1,0 +1,34 @@
+{
+  "id": "PE06",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cajamarca",
+    "en": "Cajamarca",
+    "slug": "cajamarca-pe06"
+  },
+  "code": {
+    "id": "PE06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 13,
+    "district": 127
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.194",
+    "lon": "-78.84"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/cajamarca-pe06/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE150301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cajatambo",
+      "en": "Cajatambo",
+      "slug": "cajatambo-pe150301"
+    },
+    "code": {
+      "id": "PE150301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1503",
+      "level": 2,
+      "name": {
+        "local": "Cajatambo",
+        "en": "Cajatambo",
+        "slug": "cajatambo-pe1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1503",
+        "level": 2,
+        "name": {
+          "local": "Cajatambo",
+          "en": "Cajatambo",
+          "slug": "cajatambo-pe1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.445",
+      "lon": "-76.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Copa",
+      "en": "Copa",
+      "slug": "copa-pe150302"
+    },
+    "code": {
+      "id": "PE150302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1503",
+      "level": 2,
+      "name": {
+        "local": "Cajatambo",
+        "en": "Cajatambo",
+        "slug": "cajatambo-pe1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1503",
+        "level": 2,
+        "name": {
+          "local": "Cajatambo",
+          "en": "Cajatambo",
+          "slug": "cajatambo-pe1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.379",
+      "lon": "-77.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gorgor",
+      "en": "Gorgor",
+      "slug": "gorgor-pe150303"
+    },
+    "code": {
+      "id": "PE150303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1503",
+      "level": 2,
+      "name": {
+        "local": "Cajatambo",
+        "en": "Cajatambo",
+        "slug": "cajatambo-pe1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1503",
+        "level": 2,
+        "name": {
+          "local": "Cajatambo",
+          "en": "Cajatambo",
+          "slug": "cajatambo-pe1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.62",
+      "lon": "-76.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancapon",
+      "en": "Huancapon",
+      "slug": "huancapon-pe150304"
+    },
+    "code": {
+      "id": "PE150304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1503",
+      "level": 2,
+      "name": {
+        "local": "Cajatambo",
+        "en": "Cajatambo",
+        "slug": "cajatambo-pe1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1503",
+        "level": 2,
+        "name": {
+          "local": "Cajatambo",
+          "en": "Cajatambo",
+          "slug": "cajatambo-pe1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.524",
+      "lon": "-77.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manas",
+      "en": "Manas",
+      "slug": "manas-pe150305"
+    },
+    "code": {
+      "id": "PE150305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1503",
+      "level": 2,
+      "name": {
+        "local": "Cajatambo",
+        "en": "Cajatambo",
+        "slug": "cajatambo-pe1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1503",
+        "level": 2,
+        "name": {
+          "local": "Cajatambo",
+          "en": "Cajatambo",
+          "slug": "cajatambo-pe1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.614",
+      "lon": "-77.223"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

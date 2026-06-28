@@ -1,0 +1,47 @@
+{
+  "id": "PE0501",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Huamanga",
+    "en": "Huamanga",
+    "slug": "huamanga-pe0501"
+  },
+  "code": {
+    "id": "PE0501",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE05",
+    "level": 1,
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-pe05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.262",
+    "lon": "-74.289"
+  },
+  "metadata": {},
+  "source": {}
+}

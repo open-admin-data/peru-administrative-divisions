@@ -1,0 +1,47 @@
+{
+  "id": "PE1203",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chanchamayo",
+    "en": "Chanchamayo",
+    "slug": "chanchamayo-pe1203"
+  },
+  "code": {
+    "id": "PE1203",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE12",
+    "level": 1,
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE12",
+      "level": 1,
+      "name": {
+        "local": "Junin",
+        "en": "Junin",
+        "slug": "junin-pe12"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-11.001",
+    "lon": "-75.049"
+  },
+  "metadata": {},
+  "source": {}
+}

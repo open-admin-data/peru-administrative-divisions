@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PE240203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canoas de Punta Sal",
+      "en": "Canoas de Punta Sal",
+      "slug": "canoas-de-punta-sal-pe240203"
+    },
+    "code": {
+      "id": "PE240203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2402",
+      "level": 2,
+      "name": {
+        "local": "Contralmirante Villar",
+        "en": "Contralmirante Villar",
+        "slug": "contralmirante-villar-pe2402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2402",
+        "level": 2,
+        "name": {
+          "local": "Contralmirante Villar",
+          "en": "Contralmirante Villar",
+          "slug": "contralmirante-villar-pe2402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.037",
+      "lon": "-80.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Casitas",
+      "en": "Casitas",
+      "slug": "casitas-pe240202"
+    },
+    "code": {
+      "id": "PE240202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2402",
+      "level": 2,
+      "name": {
+        "local": "Contralmirante Villar",
+        "en": "Contralmirante Villar",
+        "slug": "contralmirante-villar-pe2402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2402",
+        "level": 2,
+        "name": {
+          "local": "Contralmirante Villar",
+          "en": "Contralmirante Villar",
+          "slug": "contralmirante-villar-pe2402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.019",
+      "lon": "-80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE240201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Zorritos",
+      "en": "Zorritos",
+      "slug": "zorritos-pe240201"
+    },
+    "code": {
+      "id": "PE240201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2402",
+      "level": 2,
+      "name": {
+        "local": "Contralmirante Villar",
+        "en": "Contralmirante Villar",
+        "slug": "contralmirante-villar-pe2402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE24",
+        "level": 1,
+        "name": {
+          "local": "Tumbes",
+          "en": "Tumbes",
+          "slug": "tumbes-pe24"
+        }
+      },
+      {
+        "id": "PE2402",
+        "level": 2,
+        "name": {
+          "local": "Contralmirante Villar",
+          "en": "Contralmirante Villar",
+          "slug": "contralmirante-villar-pe2402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.824",
+      "lon": "-80.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

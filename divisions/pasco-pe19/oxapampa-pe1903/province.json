@@ -1,0 +1,47 @@
+{
+  "id": "PE1903",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Oxapampa",
+    "en": "Oxapampa",
+    "slug": "oxapampa-pe1903"
+  },
+  "code": {
+    "id": "PE1903",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE19",
+    "level": 1,
+    "name": {
+      "local": "Pasco",
+      "en": "Pasco",
+      "slug": "pasco-pe19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE19",
+      "level": 1,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe19"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.181",
+    "lon": "-74.971"
+  },
+  "metadata": {},
+  "source": {}
+}

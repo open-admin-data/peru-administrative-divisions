@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE170102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Inambari",
+      "en": "Inambari",
+      "slug": "inambari-pe170102"
+    },
+    "code": {
+      "id": "PE170102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1701",
+      "level": 2,
+      "name": {
+        "local": "Tambopata",
+        "en": "Tambopata",
+        "slug": "tambopata-pe1701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1701",
+        "level": 2,
+        "name": {
+          "local": "Tambopata",
+          "en": "Tambopata",
+          "slug": "tambopata-pe1701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.973",
+      "lon": "-69.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Laberinto",
+      "en": "Laberinto",
+      "slug": "laberinto-pe170104"
+    },
+    "code": {
+      "id": "PE170104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1701",
+      "level": 2,
+      "name": {
+        "local": "Tambopata",
+        "en": "Tambopata",
+        "slug": "tambopata-pe1701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1701",
+        "level": 2,
+        "name": {
+          "local": "Tambopata",
+          "en": "Tambopata",
+          "slug": "tambopata-pe1701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.396",
+      "lon": "-70.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Las Piedras",
+      "en": "Las Piedras",
+      "slug": "las-piedras-pe170103"
+    },
+    "code": {
+      "id": "PE170103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1701",
+      "level": 2,
+      "name": {
+        "local": "Tambopata",
+        "en": "Tambopata",
+        "slug": "tambopata-pe1701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1701",
+        "level": 2,
+        "name": {
+          "local": "Tambopata",
+          "en": "Tambopata",
+          "slug": "tambopata-pe1701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.979",
+      "lon": "-69.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambopata",
+      "en": "Tambopata",
+      "slug": "tambopata-pe170101"
+    },
+    "code": {
+      "id": "PE170101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1701",
+      "level": 2,
+      "name": {
+        "local": "Tambopata",
+        "en": "Tambopata",
+        "slug": "tambopata-pe1701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1701",
+        "level": 2,
+        "name": {
+          "local": "Tambopata",
+          "en": "Tambopata",
+          "slug": "tambopata-pe1701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.187",
+      "lon": "-69.848"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

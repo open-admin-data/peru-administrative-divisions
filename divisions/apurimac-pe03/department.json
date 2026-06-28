@@ -1,0 +1,34 @@
+{
+  "id": "PE03",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Apurimac",
+    "en": "Apurimac",
+    "slug": "apurimac-pe03"
+  },
+  "code": {
+    "id": "PE03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 7,
+    "district": 84
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-14.006",
+    "lon": "-72.84"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/apurimac-pe03/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

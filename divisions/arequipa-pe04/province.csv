@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE0401,Arequipa,Arequipa,arequipa-pe0401,PE0401,29,-16.361,-71.565
+PE0402,Camana,Camana,camana-pe0402,PE0402,8,-16.401,-72.946
+PE0403,Caraveli,Caraveli,caraveli-pe0403,PE0403,13,-15.752,-73.858
+PE0404,Castilla,Castilla,castilla-pe0404,PE0404,14,-15.634,-72.421
+PE0405,Caylloma,Caylloma,caylloma-pe0405,PE0405,20,-15.701,-71.568
+PE0406,Condesuyos,Condesuyos,condesuyos-pe0406,PE0406,8,-15.547,-72.867
+PE0407,Islay,Islay,islay-pe0407,PE0407,6,-16.98,-71.756
+PE0408,La Union,La Union,la-union-pe0408,PE0408,11,-15.108,-72.753

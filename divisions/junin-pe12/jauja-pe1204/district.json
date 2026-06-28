@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "PE120402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acolla",
+      "en": "Acolla",
+      "slug": "acolla-pe120402"
+    },
+    "code": {
+      "id": "PE120402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.678",
+      "lon": "-75.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Apata",
+      "en": "Apata",
+      "slug": "apata-pe120403"
+    },
+    "code": {
+      "id": "PE120403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.651",
+      "lon": "-75.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ataura",
+      "en": "Ataura",
+      "slug": "ataura-pe120404"
+    },
+    "code": {
+      "id": "PE120404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.797",
+      "lon": "-75.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canchayllo",
+      "en": "Canchayllo",
+      "slug": "canchayllo-pe120405"
+    },
+    "code": {
+      "id": "PE120405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.903",
+      "lon": "-75.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curicaca",
+      "en": "Curicaca",
+      "slug": "curicaca-pe120406"
+    },
+    "code": {
+      "id": "PE120406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.766",
+      "lon": "-75.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Mantaro",
+      "en": "El Mantaro",
+      "slug": "el-mantaro-pe120407"
+    },
+    "code": {
+      "id": "PE120407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.816",
+      "lon": "-75.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamali",
+      "en": "Huamali",
+      "slug": "huamali-pe120408"
+    },
+    "code": {
+      "id": "PE120408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.789",
+      "lon": "-75.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaripampa",
+      "en": "Huaripampa",
+      "slug": "huaripampa-pe120409"
+    },
+    "code": {
+      "id": "PE120409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.826",
+      "lon": "-75.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huertas",
+      "en": "Huertas",
+      "slug": "huertas-pe120410"
+    },
+    "code": {
+      "id": "PE120410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.766",
+      "lon": "-75.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120411",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Janjaillo",
+      "en": "Janjaillo",
+      "slug": "janjaillo-pe120411"
+    },
+    "code": {
+      "id": "PE120411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.765",
+      "lon": "-75.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jauja",
+      "en": "Jauja",
+      "slug": "jauja-pe120401"
+    },
+    "code": {
+      "id": "PE120401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.775",
+      "lon": "-75.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120412",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Julcan",
+      "en": "Julcan",
+      "slug": "julcan-pe120412"
+    },
+    "code": {
+      "id": "PE120412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.754",
+      "lon": "-75.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120413",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Leonor Ordoñez",
+      "en": "Leonor Ordonez",
+      "slug": "leonor-ordonez-pe120413"
+    },
+    "code": {
+      "id": "PE120413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.864",
+      "lon": "-75.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120414",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llocllapampa",
+      "en": "Llocllapampa",
+      "slug": "llocllapampa-pe120414"
+    },
+    "code": {
+      "id": "PE120414",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.83",
+      "lon": "-75.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120415",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marco",
+      "en": "Marco",
+      "slug": "marco-pe120415"
+    },
+    "code": {
+      "id": "PE120415",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.761",
+      "lon": "-75.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120416",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Masma",
+      "en": "Masma",
+      "slug": "masma-pe120416"
+    },
+    "code": {
+      "id": "PE120416",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.774",
+      "lon": "-75.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120417",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Masma Chicche",
+      "en": "Masma Chicche",
+      "slug": "masma-chicche-pe120417"
+    },
+    "code": {
+      "id": "PE120417",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.774",
+      "lon": "-75.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120418",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Molinos",
+      "en": "Molinos",
+      "slug": "molinos-pe120418"
+    },
+    "code": {
+      "id": "PE120418",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.595",
+      "lon": "-75.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120419",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Monobamba",
+      "en": "Monobamba",
+      "slug": "monobamba-pe120419"
+    },
+    "code": {
+      "id": "PE120419",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.442",
+      "lon": "-75.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120420",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muqui",
+      "en": "Muqui",
+      "slug": "muqui-pe120420"
+    },
+    "code": {
+      "id": "PE120420",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.837",
+      "lon": "-75.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120421",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muquiyauyo",
+      "en": "Muquiyauyo",
+      "slug": "muquiyauyo-pe120421"
+    },
+    "code": {
+      "id": "PE120421",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.836",
+      "lon": "-75.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120422",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paca",
+      "en": "Paca",
+      "slug": "paca-pe120422"
+    },
+    "code": {
+      "id": "PE120422",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.689",
+      "lon": "-75.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120423",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paccha",
+      "en": "Paccha",
+      "slug": "paccha-pe120423"
+    },
+    "code": {
+      "id": "PE120423",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.876",
+      "lon": "-75.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120424",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pancan",
+      "en": "Pancan",
+      "slug": "pancan-pe120424"
+    },
+    "code": {
+      "id": "PE120424",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.748",
+      "lon": "-75.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120425",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parco",
+      "en": "Parco",
+      "slug": "parco-pe120425"
+    },
+    "code": {
+      "id": "PE120425",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.824",
+      "lon": "-75.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120426",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomacancha",
+      "en": "Pomacancha",
+      "slug": "pomacancha-pe120426"
+    },
+    "code": {
+      "id": "PE120426",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.635",
+      "lon": "-75.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120427",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ricran",
+      "en": "Ricran",
+      "slug": "ricran-pe120427"
+    },
+    "code": {
+      "id": "PE120427",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.557",
+      "lon": "-75.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120428",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-pe120428"
+    },
+    "code": {
+      "id": "PE120428",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.833",
+      "lon": "-75.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120429",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Chunan",
+      "en": "San Pedro de Chunan",
+      "slug": "san-pedro-de-chunan-pe120429"
+    },
+    "code": {
+      "id": "PE120429",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.717",
+      "lon": "-75.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120430",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sausa",
+      "en": "Sausa",
+      "slug": "sausa-pe120430"
+    },
+    "code": {
+      "id": "PE120430",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.793",
+      "lon": "-75.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120431",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sincos",
+      "en": "Sincos",
+      "slug": "sincos-pe120431"
+    },
+    "code": {
+      "id": "PE120431",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.951",
+      "lon": "-75.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120432",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tunan Marca",
+      "en": "Tunan Marca",
+      "slug": "tunan-marca-pe120432"
+    },
+    "code": {
+      "id": "PE120432",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.697",
+      "lon": "-75.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120433",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauli",
+      "en": "Yauli",
+      "slug": "yauli-pe120433"
+    },
+    "code": {
+      "id": "PE120433",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.685",
+      "lon": "-75.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE120434",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauyos",
+      "en": "Yauyos",
+      "slug": "yauyos-pe120434"
+    },
+    "code": {
+      "id": "PE120434",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1204",
+      "level": 2,
+      "name": {
+        "local": "Jauja",
+        "en": "Jauja",
+        "slug": "jauja-pe1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE12",
+        "level": 1,
+        "name": {
+          "local": "Junin",
+          "en": "Junin",
+          "slug": "junin-pe12"
+        }
+      },
+      {
+        "id": "PE1204",
+        "level": 2,
+        "name": {
+          "local": "Jauja",
+          "en": "Jauja",
+          "slug": "jauja-pe1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.799",
+      "lon": "-75.513"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

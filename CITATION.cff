@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Peru Administrative Divisions Dataset"
+version: "2026.06"
+date-released: "2026-06-28"
+url: "https://github.com/open-admin-data/peru-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/peru-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - peru
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Peru's administrative hierarchy:
+  25 departments, 196 provinces, 1,873 districts.
+  Bilingual with coordinates and postal codes where available.

@@ -1,0 +1,47 @@
+{
+  "id": "PE0104",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Condorcanqui",
+    "en": "Condorcanqui",
+    "slug": "condorcanqui-pe0104"
+  },
+  "code": {
+    "id": "PE0104",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE01",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE01",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-pe01"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-4.2",
+    "lon": "-78.078"
+  },
+  "metadata": {},
+  "source": {}
+}

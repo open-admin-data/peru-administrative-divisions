@@ -1,0 +1,47 @@
+{
+  "id": "PE0610",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "San Marcos",
+    "en": "San Marcos",
+    "slug": "san-marcos-pe0610"
+  },
+  "code": {
+    "id": "PE0610",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE06",
+    "level": 1,
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.273",
+    "lon": "-78.041"
+  },
+  "metadata": {},
+  "source": {}
+}

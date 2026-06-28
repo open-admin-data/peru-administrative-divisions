@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE021502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bolognesi",
+      "en": "Bolognesi",
+      "slug": "bolognesi-pe021502"
+    },
+    "code": {
+      "id": "PE021502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.341",
+      "lon": "-78.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cabana",
+      "en": "Cabana",
+      "slug": "cabana-pe021501"
+    },
+    "code": {
+      "id": "PE021501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.41",
+      "lon": "-77.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Conchucos",
+      "en": "Conchucos",
+      "slug": "conchucos-pe021503"
+    },
+    "code": {
+      "id": "PE021503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.26",
+      "lon": "-77.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacaschuque",
+      "en": "Huacaschuque",
+      "slug": "huacaschuque-pe021504"
+    },
+    "code": {
+      "id": "PE021504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.303",
+      "lon": "-77.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huandoval",
+      "en": "Huandoval",
+      "slug": "huandoval-pe021505"
+    },
+    "code": {
+      "id": "PE021505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.329",
+      "lon": "-77.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lacabamba",
+      "en": "Lacabamba",
+      "slug": "lacabamba-pe021506"
+    },
+    "code": {
+      "id": "PE021506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.262",
+      "lon": "-77.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llapo",
+      "en": "Llapo",
+      "slug": "llapo-pe021507"
+    },
+    "code": {
+      "id": "PE021507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.514",
+      "lon": "-78.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pallasca",
+      "en": "Pallasca",
+      "slug": "pallasca-pe021508"
+    },
+    "code": {
+      "id": "PE021508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.262",
+      "lon": "-77.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampas",
+      "en": "Pampas",
+      "slug": "pampas-pe021509"
+    },
+    "code": {
+      "id": "PE021509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.159",
+      "lon": "-77.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe021510"
+    },
+    "code": {
+      "id": "PE021510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.572",
+      "lon": "-78.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tauca",
+      "en": "Tauca",
+      "slug": "tauca-pe021511"
+    },
+    "code": {
+      "id": "PE021511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0215",
+      "level": 2,
+      "name": {
+        "local": "Pallasca",
+        "en": "Pallasca",
+        "slug": "pallasca-pe0215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0215",
+        "level": 2,
+        "name": {
+          "local": "Pallasca",
+          "en": "Pallasca",
+          "slug": "pallasca-pe0215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.442",
+      "lon": "-78.065"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

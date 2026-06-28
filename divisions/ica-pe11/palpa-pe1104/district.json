@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE110402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llipata",
+      "en": "Llipata",
+      "slug": "llipata-pe110402"
+    },
+    "code": {
+      "id": "PE110402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1104",
+      "level": 2,
+      "name": {
+        "local": "Palpa",
+        "en": "Palpa",
+        "slug": "palpa-pe1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1104",
+        "level": 2,
+        "name": {
+          "local": "Palpa",
+          "en": "Palpa",
+          "slug": "palpa-pe1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.603",
+      "lon": "-75.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Palpa",
+      "en": "Palpa",
+      "slug": "palpa-pe110401"
+    },
+    "code": {
+      "id": "PE110401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1104",
+      "level": 2,
+      "name": {
+        "local": "Palpa",
+        "en": "Palpa",
+        "slug": "palpa-pe1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1104",
+        "level": 2,
+        "name": {
+          "local": "Palpa",
+          "en": "Palpa",
+          "slug": "palpa-pe1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.488",
+      "lon": "-75.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rio Grande",
+      "en": "Rio Grande",
+      "slug": "rio-grande-pe110403"
+    },
+    "code": {
+      "id": "PE110403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1104",
+      "level": 2,
+      "name": {
+        "local": "Palpa",
+        "en": "Palpa",
+        "slug": "palpa-pe1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1104",
+        "level": 2,
+        "name": {
+          "local": "Palpa",
+          "en": "Palpa",
+          "slug": "palpa-pe1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.376",
+      "lon": "-75.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pe110404"
+    },
+    "code": {
+      "id": "PE110404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1104",
+      "level": 2,
+      "name": {
+        "local": "Palpa",
+        "en": "Palpa",
+        "slug": "palpa-pe1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1104",
+        "level": 2,
+        "name": {
+          "local": "Palpa",
+          "en": "Palpa",
+          "slug": "palpa-pe1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.453",
+      "lon": "-75.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tibillo",
+      "en": "Tibillo",
+      "slug": "tibillo-pe110405"
+    },
+    "code": {
+      "id": "PE110405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1104",
+      "level": 2,
+      "name": {
+        "local": "Palpa",
+        "en": "Palpa",
+        "slug": "palpa-pe1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1104",
+        "level": 2,
+        "name": {
+          "local": "Palpa",
+          "en": "Palpa",
+          "slug": "palpa-pe1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.163",
+      "lon": "-75.155"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

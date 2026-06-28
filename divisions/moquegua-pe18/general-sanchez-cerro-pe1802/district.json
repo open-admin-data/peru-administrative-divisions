@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE180202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chojata",
+      "en": "Chojata",
+      "slug": "chojata-pe180202"
+    },
+    "code": {
+      "id": "PE180202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.446",
+      "lon": "-70.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coalaque",
+      "en": "Coalaque",
+      "slug": "coalaque-pe180203"
+    },
+    "code": {
+      "id": "PE180203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.579",
+      "lon": "-71.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ichuña",
+      "en": "Ichuna",
+      "slug": "ichuna-pe180204"
+    },
+    "code": {
+      "id": "PE180204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.202",
+      "lon": "-70.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Capilla",
+      "en": "La Capilla",
+      "slug": "la-capilla-pe180205"
+    },
+    "code": {
+      "id": "PE180205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.816",
+      "lon": "-71.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lloque",
+      "en": "Lloque",
+      "slug": "lloque-pe180206"
+    },
+    "code": {
+      "id": "PE180206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.298",
+      "lon": "-70.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Matalaque",
+      "en": "Matalaque",
+      "slug": "matalaque-pe180207"
+    },
+    "code": {
+      "id": "PE180207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.545",
+      "lon": "-70.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omate",
+      "en": "Omate",
+      "slug": "omate-pe180201"
+    },
+    "code": {
+      "id": "PE180201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.641",
+      "lon": "-70.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puquina",
+      "en": "Puquina",
+      "slug": "puquina-pe180208"
+    },
+    "code": {
+      "id": "PE180208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.66",
+      "lon": "-71.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quinistaquillas",
+      "en": "Quinistaquillas",
+      "slug": "quinistaquillas-pe180209"
+    },
+    "code": {
+      "id": "PE180209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.681",
+      "lon": "-70.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ubinas",
+      "en": "Ubinas",
+      "slug": "ubinas-pe180210"
+    },
+    "code": {
+      "id": "PE180210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.212",
+      "lon": "-70.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE180211",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yunga",
+      "en": "Yunga",
+      "slug": "yunga-pe180211"
+    },
+    "code": {
+      "id": "PE180211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1802",
+      "level": 2,
+      "name": {
+        "local": "General Sanchez Cerro",
+        "en": "General Sanchez Cerro",
+        "slug": "general-sanchez-cerro-pe1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE18",
+        "level": 1,
+        "name": {
+          "local": "Moquegua",
+          "en": "Moquegua",
+          "slug": "moquegua-pe18"
+        }
+      },
+      {
+        "id": "PE1802",
+        "level": 2,
+        "name": {
+          "local": "General Sanchez Cerro",
+          "en": "General Sanchez Cerro",
+          "slug": "general-sanchez-cerro-pe1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.218",
+      "lon": "-70.659"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE080201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acomayo",
+      "en": "Acomayo",
+      "slug": "acomayo-pe080201"
+    },
+    "code": {
+      "id": "PE080201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.902",
+      "lon": "-71.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acopia",
+      "en": "Acopia",
+      "slug": "acopia-pe080202"
+    },
+    "code": {
+      "id": "PE080202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.043",
+      "lon": "-71.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acos",
+      "en": "Acos",
+      "slug": "acos-pe080203"
+    },
+    "code": {
+      "id": "PE080203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.94",
+      "lon": "-71.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mosoc Llacta",
+      "en": "Mosoc Llacta",
+      "slug": "mosoc-llacta-pe080204"
+    },
+    "code": {
+      "id": "PE080204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.095",
+      "lon": "-71.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomacanchi",
+      "en": "Pomacanchi",
+      "slug": "pomacanchi-pe080205"
+    },
+    "code": {
+      "id": "PE080205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.052",
+      "lon": "-71.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rondocan",
+      "en": "Rondocan",
+      "slug": "rondocan-pe080206"
+    },
+    "code": {
+      "id": "PE080206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.784",
+      "lon": "-71.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sangarara",
+      "en": "Sangarara",
+      "slug": "sangarara-pe080207"
+    },
+    "code": {
+      "id": "PE080207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0802",
+      "level": 2,
+      "name": {
+        "local": "Acomayo",
+        "en": "Acomayo",
+        "slug": "acomayo-pe0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0802",
+        "level": 2,
+        "name": {
+          "local": "Acomayo",
+          "en": "Acomayo",
+          "slug": "acomayo-pe0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.953",
+      "lon": "-71.565"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

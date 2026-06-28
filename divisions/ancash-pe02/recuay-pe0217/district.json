@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE021702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Catac",
+      "en": "Catac",
+      "slug": "catac-pe021702"
+    },
+    "code": {
+      "id": "PE021702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.924",
+      "lon": "-77.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cotaparaco",
+      "en": "Cotaparaco",
+      "slug": "cotaparaco-pe021703"
+    },
+    "code": {
+      "id": "PE021703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.944",
+      "lon": "-77.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huayllapampa",
+      "en": "Huayllapampa",
+      "slug": "huayllapampa-pe021704"
+    },
+    "code": {
+      "id": "PE021704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.067",
+      "lon": "-77.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Llacllin",
+      "en": "Llacllin",
+      "slug": "llacllin-pe021705"
+    },
+    "code": {
+      "id": "PE021705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.137",
+      "lon": "-77.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marca",
+      "en": "Marca",
+      "slug": "marca-pe021706"
+    },
+    "code": {
+      "id": "PE021706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.072",
+      "lon": "-77.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampas Chico",
+      "en": "Pampas Chico",
+      "slug": "pampas-chico-pe021707"
+    },
+    "code": {
+      "id": "PE021707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.087",
+      "lon": "-77.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pararin",
+      "en": "Pararin",
+      "slug": "pararin-pe021708"
+    },
+    "code": {
+      "id": "PE021708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.12",
+      "lon": "-77.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Recuay",
+      "en": "Recuay",
+      "slug": "recuay-pe021701"
+    },
+    "code": {
+      "id": "PE021701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.714",
+      "lon": "-77.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021709",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tapacocha",
+      "en": "Tapacocha",
+      "slug": "tapacocha-pe021709"
+    },
+    "code": {
+      "id": "PE021709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.994",
+      "lon": "-77.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE021710",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ticapampa",
+      "en": "Ticapampa",
+      "slug": "ticapampa-pe021710"
+    },
+    "code": {
+      "id": "PE021710",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0217",
+      "level": 2,
+      "name": {
+        "local": "Recuay",
+        "en": "Recuay",
+        "slug": "recuay-pe0217"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0217",
+        "level": 2,
+        "name": {
+          "local": "Recuay",
+          "en": "Recuay",
+          "slug": "recuay-pe0217"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.734",
+      "lon": "-77.375"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE010602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chirimoto",
+      "en": "Chirimoto",
+      "slug": "chirimoto-pe010602"
+    },
+    "code": {
+      "id": "PE010602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.54",
+      "lon": "-77.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochamal",
+      "en": "Cochamal",
+      "slug": "cochamal-pe010603"
+    },
+    "code": {
+      "id": "PE010603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.369",
+      "lon": "-77.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huambo",
+      "en": "Huambo",
+      "slug": "huambo-pe010604"
+    },
+    "code": {
+      "id": "PE010604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.439",
+      "lon": "-77.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Limabamba",
+      "en": "Limabamba",
+      "slug": "limabamba-pe010605"
+    },
+    "code": {
+      "id": "PE010605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.553",
+      "lon": "-77.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Longar",
+      "en": "Longar",
+      "slug": "longar-pe010606"
+    },
+    "code": {
+      "id": "PE010606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.344",
+      "lon": "-77.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariscal Benavides",
+      "en": "Mariscal Benavides",
+      "slug": "mariscal-benavides-pe010607"
+    },
+    "code": {
+      "id": "PE010607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.294",
+      "lon": "-77.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Milpuc",
+      "en": "Milpuc",
+      "slug": "milpuc-pe010608"
+    },
+    "code": {
+      "id": "PE010608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.501",
+      "lon": "-77.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010609",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Omia",
+      "en": "Omia",
+      "slug": "omia-pe010609"
+    },
+    "code": {
+      "id": "PE010609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.403",
+      "lon": "-77.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Nicolas",
+      "en": "San Nicolas",
+      "slug": "san-nicolas-pe010601"
+    },
+    "code": {
+      "id": "PE010601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.372",
+      "lon": "-77.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010610",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe010610"
+    },
+    "code": {
+      "id": "PE010610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.456",
+      "lon": "-77.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010611",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Totora",
+      "en": "Totora",
+      "slug": "totora-pe010611"
+    },
+    "code": {
+      "id": "PE010611",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.494",
+      "lon": "-77.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE010612",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vista Alegre",
+      "en": "Vista Alegre",
+      "slug": "vista-alegre-pe010612"
+    },
+    "code": {
+      "id": "PE010612",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0106",
+      "level": 2,
+      "name": {
+        "local": "Rodriguez de Mendoza",
+        "en": "Rodriguez de Mendoza",
+        "slug": "rodriguez-de-mendoza-pe0106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE01",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-pe01"
+        }
+      },
+      {
+        "id": "PE0106",
+        "level": 2,
+        "name": {
+          "local": "Rodriguez de Mendoza",
+          "en": "Rodriguez de Mendoza",
+          "slug": "rodriguez-de-mendoza-pe0106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.191",
+      "lon": "-77.339"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

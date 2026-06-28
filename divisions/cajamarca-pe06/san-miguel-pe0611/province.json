@@ -1,0 +1,47 @@
+{
+  "id": "PE0611",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "San Miguel",
+    "en": "San Miguel",
+    "slug": "san-miguel-pe0611"
+  },
+  "code": {
+    "id": "PE0611",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE06",
+    "level": 1,
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE06",
+      "level": 1,
+      "name": {
+        "local": "Cajamarca",
+        "en": "Cajamarca",
+        "slug": "cajamarca-pe06"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.973",
+    "lon": "-79.02"
+  },
+  "metadata": {},
+  "source": {}
+}

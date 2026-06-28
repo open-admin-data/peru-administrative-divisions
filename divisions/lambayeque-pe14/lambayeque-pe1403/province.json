@@ -1,0 +1,47 @@
+{
+  "id": "PE1403",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Lambayeque",
+    "en": "Lambayeque",
+    "slug": "lambayeque-pe1403"
+  },
+  "code": {
+    "id": "PE1403",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE14",
+    "level": 1,
+    "name": {
+      "local": "Lambayeque",
+      "en": "Lambayeque",
+      "slug": "lambayeque-pe14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE14",
+      "level": 1,
+      "name": {
+        "local": "Lambayeque",
+        "en": "Lambayeque",
+        "slug": "lambayeque-pe14"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.15",
+    "lon": "-79.95"
+  },
+  "metadata": {},
+  "source": {}
+}

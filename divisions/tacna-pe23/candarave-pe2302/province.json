@@ -1,0 +1,47 @@
+{
+  "id": "PE2302",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Candarave",
+    "en": "Candarave",
+    "slug": "candarave-pe2302"
+  },
+  "code": {
+    "id": "PE2302",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE23",
+    "level": 1,
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE23",
+      "level": 1,
+      "name": {
+        "local": "Tacna",
+        "en": "Tacna",
+        "slug": "tacna-pe23"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.115",
+    "lon": "-70.294"
+  },
+  "metadata": {},
+  "source": {}
+}

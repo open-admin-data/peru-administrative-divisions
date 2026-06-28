@@ -1,0 +1,4 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1401,Chiclayo,Chiclayo,chiclayo-pe1401,PE1401,20,-6.829,-79.575
+PE1402,Ferreñafe,Ferrenafe,ferrenafe-pe1402,PE1402,6,-6.346,-79.476
+PE1403,Lambayeque,Lambayeque,lambayeque-pe1403,PE1403,12,-6.15,-79.95

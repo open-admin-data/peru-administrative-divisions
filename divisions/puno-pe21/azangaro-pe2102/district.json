@@ -1,0 +1,812 @@
+[
+  {
+    "id": "PE210202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Achaya",
+      "en": "Achaya",
+      "slug": "achaya-pe210202"
+    },
+    "code": {
+      "id": "PE210202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.237",
+      "lon": "-70.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arapa",
+      "en": "Arapa",
+      "slug": "arapa-pe210203"
+    },
+    "code": {
+      "id": "PE210203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.08",
+      "lon": "-70.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Asillo",
+      "en": "Asillo",
+      "slug": "asillo-pe210204"
+    },
+    "code": {
+      "id": "PE210204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.727",
+      "lon": "-70.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Azangaro",
+      "en": "Azangaro",
+      "slug": "azangaro-pe210201"
+    },
+    "code": {
+      "id": "PE210201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.862",
+      "lon": "-70.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caminaca",
+      "en": "Caminaca",
+      "slug": "caminaca-pe210205"
+    },
+    "code": {
+      "id": "PE210205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.295",
+      "lon": "-70.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chupa",
+      "en": "Chupa",
+      "slug": "chupa-pe210206"
+    },
+    "code": {
+      "id": "PE210206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.112",
+      "lon": "-69.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Domingo Choquehuanca",
+      "en": "Jose Domingo Choquehuanca",
+      "slug": "jose-domingo-choquehuanca-pe210207"
+    },
+    "code": {
+      "id": "PE210207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.035",
+      "lon": "-70.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muñani",
+      "en": "Munani",
+      "slug": "munani-pe210208"
+    },
+    "code": {
+      "id": "PE210208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.684",
+      "lon": "-69.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210209",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Potoni",
+      "en": "Potoni",
+      "slug": "potoni-pe210209"
+    },
+    "code": {
+      "id": "PE210209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.414",
+      "lon": "-70.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210210",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Saman",
+      "en": "Saman",
+      "slug": "saman-pe210210"
+    },
+    "code": {
+      "id": "PE210210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.294",
+      "lon": "-70.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210211",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Anton",
+      "en": "San Anton",
+      "slug": "san-anton-pe210211"
+    },
+    "code": {
+      "id": "PE210211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.52",
+      "lon": "-70.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210212",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose",
+      "en": "San Jose",
+      "slug": "san-jose-pe210212"
+    },
+    "code": {
+      "id": "PE210212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.67",
+      "lon": "-70.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210213",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Salinas",
+      "en": "San Juan de Salinas",
+      "slug": "san-juan-de-salinas-pe210213"
+    },
+    "code": {
+      "id": "PE210213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.997",
+      "lon": "-70.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210214",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago de Pupuja",
+      "en": "Santiago de Pupuja",
+      "slug": "santiago-de-pupuja-pe210214"
+    },
+    "code": {
+      "id": "PE210214",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.08",
+      "lon": "-70.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE210215",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tirapata",
+      "en": "Tirapata",
+      "slug": "tirapata-pe210215"
+    },
+    "code": {
+      "id": "PE210215",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2102",
+      "level": 2,
+      "name": {
+        "local": "Azangaro",
+        "en": "Azangaro",
+        "slug": "azangaro-pe2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      },
+      {
+        "id": "PE2102",
+        "level": 2,
+        "name": {
+          "local": "Azangaro",
+          "en": "Azangaro",
+          "slug": "azangaro-pe2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.925",
+      "lon": "-70.393"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

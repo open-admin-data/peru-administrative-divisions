@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE220102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calzada",
+      "en": "Calzada",
+      "slug": "calzada-pe220102"
+    },
+    "code": {
+      "id": "PE220102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2201",
+      "level": 2,
+      "name": {
+        "local": "Moyobamba",
+        "en": "Moyobamba",
+        "slug": "moyobamba-pe2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2201",
+        "level": 2,
+        "name": {
+          "local": "Moyobamba",
+          "en": "Moyobamba",
+          "slug": "moyobamba-pe2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.013",
+      "lon": "-77.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Habana",
+      "en": "Habana",
+      "slug": "habana-pe220103"
+    },
+    "code": {
+      "id": "PE220103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2201",
+      "level": 2,
+      "name": {
+        "local": "Moyobamba",
+        "en": "Moyobamba",
+        "slug": "moyobamba-pe2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2201",
+        "level": 2,
+        "name": {
+          "local": "Moyobamba",
+          "en": "Moyobamba",
+          "slug": "moyobamba-pe2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.089",
+      "lon": "-77.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jepelacio",
+      "en": "Jepelacio",
+      "slug": "jepelacio-pe220104"
+    },
+    "code": {
+      "id": "PE220104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2201",
+      "level": 2,
+      "name": {
+        "local": "Moyobamba",
+        "en": "Moyobamba",
+        "slug": "moyobamba-pe2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2201",
+        "level": 2,
+        "name": {
+          "local": "Moyobamba",
+          "en": "Moyobamba",
+          "slug": "moyobamba-pe2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.169",
+      "lon": "-76.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Moyobamba",
+      "en": "Moyobamba",
+      "slug": "moyobamba-pe220101"
+    },
+    "code": {
+      "id": "PE220101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2201",
+      "level": 2,
+      "name": {
+        "local": "Moyobamba",
+        "en": "Moyobamba",
+        "slug": "moyobamba-pe2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2201",
+        "level": 2,
+        "name": {
+          "local": "Moyobamba",
+          "en": "Moyobamba",
+          "slug": "moyobamba-pe2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.76",
+      "lon": "-77.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soritor",
+      "en": "Soritor",
+      "slug": "soritor-pe220105"
+    },
+    "code": {
+      "id": "PE220105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2201",
+      "level": 2,
+      "name": {
+        "local": "Moyobamba",
+        "en": "Moyobamba",
+        "slug": "moyobamba-pe2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2201",
+        "level": 2,
+        "name": {
+          "local": "Moyobamba",
+          "en": "Moyobamba",
+          "slug": "moyobamba-pe2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.264",
+      "lon": "-77.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yantalo",
+      "en": "Yantalo",
+      "slug": "yantalo-pe220106"
+    },
+    "code": {
+      "id": "PE220106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2201",
+      "level": 2,
+      "name": {
+        "local": "Moyobamba",
+        "en": "Moyobamba",
+        "slug": "moyobamba-pe2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2201",
+        "level": 2,
+        "name": {
+          "local": "Moyobamba",
+          "en": "Moyobamba",
+          "slug": "moyobamba-pe2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.973",
+      "lon": "-77.035"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

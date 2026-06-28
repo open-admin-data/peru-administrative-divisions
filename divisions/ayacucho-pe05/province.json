@@ -1,0 +1,519 @@
+[
+  {
+    "id": "PE0502",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cangallo",
+      "en": "Cangallo",
+      "slug": "cangallo-pe0502"
+    },
+    "code": {
+      "id": "PE0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.505",
+      "lon": "-74.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0501",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huamanga",
+      "en": "Huamanga",
+      "slug": "huamanga-pe0501"
+    },
+    "code": {
+      "id": "PE0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.262",
+      "lon": "-74.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0503",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huanca Sancos",
+      "en": "Huanca Sancos",
+      "slug": "huanca-sancos-pe0503"
+    },
+    "code": {
+      "id": "PE0503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.931",
+      "lon": "-74.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0504",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huanta",
+      "en": "Huanta",
+      "slug": "huanta-pe0504"
+    },
+    "code": {
+      "id": "PE0504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.609",
+      "lon": "-74.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0505",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Mar",
+      "en": "La Mar",
+      "slug": "la-mar-pe0505"
+    },
+    "code": {
+      "id": "PE0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.004",
+      "lon": "-73.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0506",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lucanas",
+      "en": "Lucanas",
+      "slug": "lucanas-pe0506"
+    },
+    "code": {
+      "id": "PE0506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.75",
+      "lon": "-74.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0507",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Parinacochas",
+      "en": "Parinacochas",
+      "slug": "parinacochas-pe0507"
+    },
+    "code": {
+      "id": "PE0507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.069",
+      "lon": "-73.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0508",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Paucar del Sara Sara",
+      "en": "Paucar del Sara Sara",
+      "slug": "paucar-del-sara-sara-pe0508"
+    },
+    "code": {
+      "id": "PE0508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.115",
+      "lon": "-73.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0509",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-pe0509"
+    },
+    "code": {
+      "id": "PE0509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.09",
+      "lon": "-73.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0510",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Victor Fajardo",
+      "en": "Victor Fajardo",
+      "slug": "victor-fajardo-pe0510"
+    },
+    "code": {
+      "id": "PE0510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.871",
+      "lon": "-74.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0511",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Vilcas Huaman",
+      "en": "Vilcas Huaman",
+      "slug": "vilcas-huaman-pe0511"
+    },
+    "code": {
+      "id": "PE0511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE05",
+      "level": 1,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-pe05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.674",
+      "lon": "-73.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PE0402",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Camana",
+    "en": "Camana",
+    "slug": "camana-pe0402"
+  },
+  "code": {
+    "id": "PE0402",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE04",
+    "level": 1,
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE04",
+      "level": 1,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe04"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-16.401",
+    "lon": "-72.946"
+  },
+  "metadata": {},
+  "source": {}
+}

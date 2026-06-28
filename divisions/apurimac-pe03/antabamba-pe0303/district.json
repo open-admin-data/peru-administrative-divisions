@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE030301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Antabamba",
+      "en": "Antabamba",
+      "slug": "antabamba-pe030301"
+    },
+    "code": {
+      "id": "PE030301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.518",
+      "lon": "-72.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Oro",
+      "en": "El Oro",
+      "slug": "el-oro-pe030302"
+    },
+    "code": {
+      "id": "PE030302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.164",
+      "lon": "-73.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaquirca",
+      "en": "Huaquirca",
+      "slug": "huaquirca-pe030303"
+    },
+    "code": {
+      "id": "PE030303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.361",
+      "lon": "-72.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Juan Espinoza Medrano",
+      "en": "Juan Espinoza Medrano",
+      "slug": "juan-espinoza-medrano-pe030304"
+    },
+    "code": {
+      "id": "PE030304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.566",
+      "lon": "-72.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oropesa",
+      "en": "Oropesa",
+      "slug": "oropesa-pe030305"
+    },
+    "code": {
+      "id": "PE030305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.457",
+      "lon": "-72.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachaconas",
+      "en": "Pachaconas",
+      "slug": "pachaconas-pe030306"
+    },
+    "code": {
+      "id": "PE030306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.224",
+      "lon": "-72.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sabaino",
+      "en": "Sabaino",
+      "slug": "sabaino-pe030307"
+    },
+    "code": {
+      "id": "PE030307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0303",
+      "level": 2,
+      "name": {
+        "local": "Antabamba",
+        "en": "Antabamba",
+        "slug": "antabamba-pe0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0303",
+        "level": 2,
+        "name": {
+          "local": "Antabamba",
+          "en": "Antabamba",
+          "slug": "antabamba-pe0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.326",
+      "lon": "-73.015"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

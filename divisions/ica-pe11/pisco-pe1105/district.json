@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE110502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancano",
+      "en": "Huancano",
+      "slug": "huancano-pe110502"
+    },
+    "code": {
+      "id": "PE110502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.551",
+      "lon": "-75.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Humay",
+      "en": "Humay",
+      "slug": "humay-pe110503"
+    },
+    "code": {
+      "id": "PE110503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.734",
+      "lon": "-75.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-pe110504"
+    },
+    "code": {
+      "id": "PE110504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.648",
+      "lon": "-76.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paracas",
+      "en": "Paracas",
+      "slug": "paracas-pe110505"
+    },
+    "code": {
+      "id": "PE110505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.09",
+      "lon": "-76.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pisco",
+      "en": "Pisco",
+      "slug": "pisco-pe110501"
+    },
+    "code": {
+      "id": "PE110501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.705",
+      "lon": "-76.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Andres",
+      "en": "San Andres",
+      "slug": "san-andres-pe110506"
+    },
+    "code": {
+      "id": "PE110506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.808",
+      "lon": "-76.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Clemente",
+      "en": "San Clemente",
+      "slug": "san-clemente-pe110507"
+    },
+    "code": {
+      "id": "PE110507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.637",
+      "lon": "-76.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tupac Amaru Inca",
+      "en": "Tupac Amaru Inca",
+      "slug": "tupac-amaru-inca-pe110508"
+    },
+    "code": {
+      "id": "PE110508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1105",
+      "level": 2,
+      "name": {
+        "local": "Pisco",
+        "en": "Pisco",
+        "slug": "pisco-pe1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1105",
+        "level": 2,
+        "name": {
+          "local": "Pisco",
+          "en": "Pisco",
+          "slug": "pisco-pe1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.73",
+      "lon": "-76.119"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

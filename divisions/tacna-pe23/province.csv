@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE2302,Candarave,Candarave,candarave-pe2302,PE2302,6,-17.115,-70.294
+PE2303,Jorge Basadre,Jorge Basadre,jorge-basadre-pe2303,PE2303,3,-17.585,-70.714
+PE2301,Tacna,Tacna,tacna-pe2301,PE2301,11,-17.872,-70.295
+PE2304,Tarata,Tarata,tarata-pe2304,PE2304,8,-17.406,-69.942

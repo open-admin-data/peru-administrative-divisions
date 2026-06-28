@@ -1,0 +1,852 @@
+[
+  {
+    "id": "PE01",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-pe01"
+    },
+    "code": {
+      "id": "PE01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 7,
+      "district": 84
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.987",
+      "lon": "-78.219"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/amazonas-pe01/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE02",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ancash",
+      "en": "Ancash",
+      "slug": "ancash-pe02"
+    },
+    "code": {
+      "id": "PE02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 20,
+      "district": 166
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.418",
+      "lon": "-77.674"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/ancash-pe02/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE03",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Apurimac",
+      "en": "Apurimac",
+      "slug": "apurimac-pe03"
+    },
+    "code": {
+      "id": "PE03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 7,
+      "district": 84
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.006",
+      "lon": "-72.84"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/apurimac-pe03/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE04",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe04"
+    },
+    "code": {
+      "id": "PE04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 8,
+      "district": 109
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.959",
+      "lon": "-72.444"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/arequipa-pe04/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE05",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-pe05"
+    },
+    "code": {
+      "id": "PE05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 11,
+      "district": 119
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.9",
+      "lon": "-74.232"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/ayacucho-pe05/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE06",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cajamarca",
+      "en": "Cajamarca",
+      "slug": "cajamarca-pe06"
+    },
+    "code": {
+      "id": "PE06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 13,
+      "district": 127
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.194",
+      "lon": "-78.84"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/cajamarca-pe06/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE07",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Callao",
+      "en": "Callao",
+      "slug": "callao-pe07"
+    },
+    "code": {
+      "id": "PE07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 1,
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.949",
+      "lon": "-77.129"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/callao-pe07/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE08",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cusco",
+      "en": "Cusco",
+      "slug": "cusco-pe08"
+    },
+    "code": {
+      "id": "PE08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 13,
+      "district": 112
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.335",
+      "lon": "-71.856"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/cusco-pe08/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE09",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Huancavelica",
+      "en": "Huancavelica",
+      "slug": "huancavelica-pe09"
+    },
+    "code": {
+      "id": "PE09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 7,
+      "district": 100
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.057",
+      "lon": "-75.015"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/huancavelica-pe09/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE10",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Huanuco",
+      "en": "Huanuco",
+      "slug": "huanuco-pe10"
+    },
+    "code": {
+      "id": "PE10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 11,
+      "district": 84
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.397",
+      "lon": "-76.303"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/huanuco-pe10/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE11",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ica",
+      "en": "Ica",
+      "slug": "ica-pe11"
+    },
+    "code": {
+      "id": "PE11",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 5,
+      "district": 43
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.204",
+      "lon": "-75.633"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/ica-pe11/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE12",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Junin",
+      "en": "Junin",
+      "slug": "junin-pe12"
+    },
+    "code": {
+      "id": "PE12",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 9,
+      "district": 123
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.669",
+      "lon": "-74.906"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/junin-pe12/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE13",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    },
+    "code": {
+      "id": "PE13",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 12,
+      "district": 83
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.956",
+      "lon": "-78.329"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/la-libertad-pe13/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE14",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lambayeque",
+      "en": "Lambayeque",
+      "slug": "lambayeque-pe14"
+    },
+    "code": {
+      "id": "PE14",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 3,
+      "district": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.328",
+      "lon": "-80.012"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/lambayeque-pe14/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE15",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lima",
+      "en": "Lima",
+      "slug": "lima-pe15"
+    },
+    "code": {
+      "id": "PE15",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 10,
+      "district": 171
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.799",
+      "lon": "-76.653"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/lima-pe15/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE16",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Loreto",
+      "en": "Loreto",
+      "slug": "loreto-pe16"
+    },
+    "code": {
+      "id": "PE16",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 8,
+      "district": 53
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.377",
+      "lon": "-74.39"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/loreto-pe16/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE17",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Madre de Dios",
+      "en": "Madre de Dios",
+      "slug": "madre-de-dios-pe17"
+    },
+    "code": {
+      "id": "PE17",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 3,
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.608",
+      "lon": "-70.741"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/madre-de-dios-pe17/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE18",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Moquegua",
+      "en": "Moquegua",
+      "slug": "moquegua-pe18"
+    },
+    "code": {
+      "id": "PE18",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 3,
+      "district": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.899",
+      "lon": "-70.937"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/moquegua-pe18/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE19",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pasco",
+      "en": "Pasco",
+      "slug": "pasco-pe19"
+    },
+    "code": {
+      "id": "PE19",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 3,
+      "district": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.301",
+      "lon": "-75.052"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/pasco-pe19/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE20",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe20"
+    },
+    "code": {
+      "id": "PE20",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 8,
+      "district": 65
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.227",
+      "lon": "-80.267"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/piura-pe20/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE21",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe21"
+    },
+    "code": {
+      "id": "PE21",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 13,
+      "district": 110
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.15",
+      "lon": "-70.093"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/puno-pe21/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE22",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Martin",
+      "en": "San Martin",
+      "slug": "san-martin-pe22"
+    },
+    "code": {
+      "id": "PE22",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 10,
+      "district": 77
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.101",
+      "lon": "-76.868"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/san-martin-pe22/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE23",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tacna",
+      "en": "Tacna",
+      "slug": "tacna-pe23"
+    },
+    "code": {
+      "id": "PE23",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 4,
+      "district": 28
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-17.561",
+      "lon": "-70.208"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/tacna-pe23/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE24",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tumbes",
+      "en": "Tumbes",
+      "slug": "tumbes-pe24"
+    },
+    "code": {
+      "id": "PE24",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 3,
+      "district": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.807",
+      "lon": "-80.488"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/tumbes-pe24/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  },
+  {
+    "id": "PE25",
+    "level": 1,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ucayali",
+      "en": "Ucayali",
+      "slug": "ucayali-pe25"
+    },
+    "code": {
+      "id": "PE25",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "province": 4,
+      "district": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.355",
+      "lon": "-73.901"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pe/departments/ucayali-pe25/",
+      "api": "https://openadmindata.org/api/pe/"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PE24",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tumbes",
+    "en": "Tumbes",
+    "slug": "tumbes-pe24"
+  },
+  "code": {
+    "id": "PE24",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 3,
+    "district": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-3.807",
+    "lon": "-80.488"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/tumbes-pe24/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

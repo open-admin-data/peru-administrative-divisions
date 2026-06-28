@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE050702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chumpi",
+      "en": "Chumpi",
+      "slug": "chumpi-pe050702"
+    },
+    "code": {
+      "id": "PE050702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.103",
+      "lon": "-73.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coracora",
+      "en": "Coracora",
+      "slug": "coracora-pe050701"
+    },
+    "code": {
+      "id": "PE050701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.802",
+      "lon": "-73.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coronel Castañeda",
+      "en": "Coronel Castaneda",
+      "slug": "coronel-castaneda-pe050703"
+    },
+    "code": {
+      "id": "PE050703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.773",
+      "lon": "-73.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pacapausa",
+      "en": "Pacapausa",
+      "slug": "pacapausa-pe050704"
+    },
+    "code": {
+      "id": "PE050704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.963",
+      "lon": "-73.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pullo",
+      "en": "Pullo",
+      "slug": "pullo-pe050705"
+    },
+    "code": {
+      "id": "PE050705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.379",
+      "lon": "-74.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050706",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Puyusca",
+      "en": "Puyusca",
+      "slug": "puyusca-pe050706"
+    },
+    "code": {
+      "id": "PE050706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.278",
+      "lon": "-73.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050707",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco de Ravacayco",
+      "en": "San Francisco de Ravacayco",
+      "slug": "san-francisco-de-ravacayco-pe050707"
+    },
+    "code": {
+      "id": "PE050707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.993",
+      "lon": "-73.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050708",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Upahuacho",
+      "en": "Upahuacho",
+      "slug": "upahuacho-pe050708"
+    },
+    "code": {
+      "id": "PE050708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0507",
+      "level": 2,
+      "name": {
+        "local": "Parinacochas",
+        "en": "Parinacochas",
+        "slug": "parinacochas-pe0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0507",
+        "level": 2,
+        "name": {
+          "local": "Parinacochas",
+          "en": "Parinacochas",
+          "slug": "parinacochas-pe0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.895",
+      "lon": "-73.488"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

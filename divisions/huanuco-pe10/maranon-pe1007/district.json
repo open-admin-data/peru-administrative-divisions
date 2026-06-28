@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PE100702",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cholon",
+      "en": "Cholon",
+      "slug": "cholon-pe100702"
+    },
+    "code": {
+      "id": "PE100702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1007",
+      "level": 2,
+      "name": {
+        "local": "Marañon",
+        "en": "Maranon",
+        "slug": "maranon-pe1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1007",
+        "level": 2,
+        "name": {
+          "local": "Marañon",
+          "en": "Maranon",
+          "slug": "maranon-pe1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.647",
+      "lon": "-76.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100701",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huacrachuco",
+      "en": "Huacrachuco",
+      "slug": "huacrachuco-pe100701"
+    },
+    "code": {
+      "id": "PE100701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1007",
+      "level": 2,
+      "name": {
+        "local": "Marañon",
+        "en": "Maranon",
+        "slug": "maranon-pe1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1007",
+        "level": 2,
+        "name": {
+          "local": "Marañon",
+          "en": "Maranon",
+          "slug": "maranon-pe1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.606",
+      "lon": "-77.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100704",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Morada",
+      "en": "La Morada",
+      "slug": "la-morada-pe100704"
+    },
+    "code": {
+      "id": "PE100704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1007",
+      "level": 2,
+      "name": {
+        "local": "Marañon",
+        "en": "Maranon",
+        "slug": "maranon-pe1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1007",
+        "level": 2,
+        "name": {
+          "local": "Marañon",
+          "en": "Maranon",
+          "slug": "maranon-pe1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.842",
+      "lon": "-76.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100703",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Buenaventura",
+      "en": "San Buenaventura",
+      "slug": "san-buenaventura-pe100703"
+    },
+    "code": {
+      "id": "PE100703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1007",
+      "level": 2,
+      "name": {
+        "local": "Marañon",
+        "en": "Maranon",
+        "slug": "maranon-pe1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1007",
+        "level": 2,
+        "name": {
+          "local": "Marañon",
+          "en": "Maranon",
+          "slug": "maranon-pe1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.776",
+      "lon": "-77.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100705",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa de Alto Yanajanca",
+      "en": "Santa Rosa de Alto Yanajanca",
+      "slug": "santa-rosa-de-alto-yanajanca-pe100705"
+    },
+    "code": {
+      "id": "PE100705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1007",
+      "level": 2,
+      "name": {
+        "local": "Marañon",
+        "en": "Maranon",
+        "slug": "maranon-pe1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1007",
+        "level": 2,
+        "name": {
+          "local": "Marañon",
+          "en": "Maranon",
+          "slug": "maranon-pe1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.776",
+      "lon": "-76.511"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

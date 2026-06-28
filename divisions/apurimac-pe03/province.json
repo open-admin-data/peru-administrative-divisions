@@ -1,0 +1,331 @@
+[
+  {
+    "id": "PE0301",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Abancay",
+      "en": "Abancay",
+      "slug": "abancay-pe0301"
+    },
+    "code": {
+      "id": "PE0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.777",
+      "lon": "-72.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0302",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Andahuaylas",
+      "en": "Andahuaylas",
+      "slug": "andahuaylas-pe0302"
+    },
+    "code": {
+      "id": "PE0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.978",
+      "lon": "-73.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0303",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Antabamba",
+      "en": "Antabamba",
+      "slug": "antabamba-pe0303"
+    },
+    "code": {
+      "id": "PE0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.434",
+      "lon": "-72.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0304",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Aymaraes",
+      "en": "Aymaraes",
+      "slug": "aymaraes-pe0304"
+    },
+    "code": {
+      "id": "PE0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.321",
+      "lon": "-73.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0306",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chincheros",
+      "en": "Chincheros",
+      "slug": "chincheros-pe0306"
+    },
+    "code": {
+      "id": "PE0306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.454",
+      "lon": "-73.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0305",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Cotabambas",
+      "en": "Cotabambas",
+      "slug": "cotabambas-pe0305"
+    },
+    "code": {
+      "id": "PE0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.041",
+      "lon": "-72.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE0307",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Grau",
+      "en": "Grau",
+      "slug": "grau-pe0307"
+    },
+    "code": {
+      "id": "PE0307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE03",
+      "level": 1,
+      "name": {
+        "local": "Apurimac",
+        "en": "Apurimac",
+        "slug": "apurimac-pe03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.046",
+      "lon": "-72.609"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

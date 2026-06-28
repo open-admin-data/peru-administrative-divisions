@@ -1,0 +1,34 @@
+{
+  "id": "PE21",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Puno",
+    "en": "Puno",
+    "slug": "puno-pe21"
+  },
+  "code": {
+    "id": "PE21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 13,
+    "district": 110
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-15.15",
+    "lon": "-70.093"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/puno-pe21/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

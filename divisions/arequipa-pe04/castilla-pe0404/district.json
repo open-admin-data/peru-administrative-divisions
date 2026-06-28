@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PE040402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andagua",
+      "en": "Andagua",
+      "slug": "andagua-pe040402"
+    },
+    "code": {
+      "id": "PE040402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.493",
+      "lon": "-72.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aplao",
+      "en": "Aplao",
+      "slug": "aplao-pe040401"
+    },
+    "code": {
+      "id": "PE040401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.017",
+      "lon": "-72.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayo",
+      "en": "Ayo",
+      "slug": "ayo-pe040403"
+    },
+    "code": {
+      "id": "PE040403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.634",
+      "lon": "-72.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chachas",
+      "en": "Chachas",
+      "slug": "chachas-pe040404"
+    },
+    "code": {
+      "id": "PE040404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.19",
+      "lon": "-72.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilcaymarca",
+      "en": "Chilcaymarca",
+      "slug": "chilcaymarca-pe040405"
+    },
+    "code": {
+      "id": "PE040405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.345",
+      "lon": "-72.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Choco",
+      "en": "Choco",
+      "slug": "choco-pe040406"
+    },
+    "code": {
+      "id": "PE040406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.424",
+      "lon": "-72.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huancarqui",
+      "en": "Huancarqui",
+      "slug": "huancarqui-pe040407"
+    },
+    "code": {
+      "id": "PE040407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.013",
+      "lon": "-72.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Machaguay",
+      "en": "Machaguay",
+      "slug": "machaguay-pe040408"
+    },
+    "code": {
+      "id": "PE040408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.619",
+      "lon": "-72.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040409",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Orcopampa",
+      "en": "Orcopampa",
+      "slug": "orcopampa-pe040409"
+    },
+    "code": {
+      "id": "PE040409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.136",
+      "lon": "-72.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040410",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampacolca",
+      "en": "Pampacolca",
+      "slug": "pampacolca-pe040410"
+    },
+    "code": {
+      "id": "PE040410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.677",
+      "lon": "-72.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040411",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tipan",
+      "en": "Tipan",
+      "slug": "tipan-pe040411"
+    },
+    "code": {
+      "id": "PE040411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.745",
+      "lon": "-72.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040412",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uñon",
+      "en": "Unon",
+      "slug": "unon-pe040412"
+    },
+    "code": {
+      "id": "PE040412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.742",
+      "lon": "-72.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040413",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uraca",
+      "en": "Uraca",
+      "slug": "uraca-pe040413"
+    },
+    "code": {
+      "id": "PE040413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.26",
+      "lon": "-72.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040414",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Viraco",
+      "en": "Viraco",
+      "slug": "viraco-pe040414"
+    },
+    "code": {
+      "id": "PE040414",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0404",
+      "level": 2,
+      "name": {
+        "local": "Castilla",
+        "en": "Castilla",
+        "slug": "castilla-pe0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0404",
+        "level": 2,
+        "name": {
+          "local": "Castilla",
+          "en": "Castilla",
+          "slug": "castilla-pe0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.62",
+      "lon": "-72.573"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

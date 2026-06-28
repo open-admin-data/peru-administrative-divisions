@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PE050510",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anchihuay",
+      "en": "Anchihuay",
+      "slug": "anchihuay-pe050510"
+    },
+    "code": {
+      "id": "PE050510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.939",
+      "lon": "-73.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050502",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anco",
+      "en": "Anco",
+      "slug": "anco-pe050502"
+    },
+    "code": {
+      "id": "PE050502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.044",
+      "lon": "-73.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050503",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ayna",
+      "en": "Ayna",
+      "slug": "ayna-pe050503"
+    },
+    "code": {
+      "id": "PE050503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.699",
+      "lon": "-73.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050504",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chilcas",
+      "en": "Chilcas",
+      "slug": "chilcas-pe050504"
+    },
+    "code": {
+      "id": "PE050504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.174",
+      "lon": "-73.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050505",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chungui",
+      "en": "Chungui",
+      "slug": "chungui-pe050505"
+    },
+    "code": {
+      "id": "PE050505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.243",
+      "lon": "-73.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050506",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Luis Carranza",
+      "en": "Luis Carranza",
+      "slug": "luis-carranza-pe050506"
+    },
+    "code": {
+      "id": "PE050506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.243",
+      "lon": "-73.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050511",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oronccoy",
+      "en": "Oronccoy",
+      "slug": "oronccoy-pe050511"
+    },
+    "code": {
+      "id": "PE050511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.329",
+      "lon": "-73.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050509",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Samugari",
+      "en": "Samugari",
+      "slug": "samugari-pe050509"
+    },
+    "code": {
+      "id": "PE050509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.84",
+      "lon": "-73.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050501",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pe050501"
+    },
+    "code": {
+      "id": "PE050501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.037",
+      "lon": "-73.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050507",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pe050507"
+    },
+    "code": {
+      "id": "PE050507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.761",
+      "lon": "-73.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE050508",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambo",
+      "en": "Tambo",
+      "slug": "tambo-pe050508"
+    },
+    "code": {
+      "id": "PE050508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0505",
+      "level": 2,
+      "name": {
+        "local": "La Mar",
+        "en": "La Mar",
+        "slug": "la-mar-pe0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE05",
+        "level": 1,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-pe05"
+        }
+      },
+      {
+        "id": "PE0505",
+        "level": 2,
+        "name": {
+          "local": "La Mar",
+          "en": "La Mar",
+          "slug": "la-mar-pe0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.922",
+      "lon": "-74.021"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

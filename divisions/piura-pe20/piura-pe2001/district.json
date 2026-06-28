@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PE200104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Castilla",
+      "en": "Castilla",
+      "slug": "castilla-pe200104"
+    },
+    "code": {
+      "id": "PE200104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.112",
+      "lon": "-80.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Catacaos",
+      "en": "Catacaos",
+      "slug": "catacaos-pe200105"
+    },
+    "code": {
+      "id": "PE200105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.473",
+      "lon": "-80.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cura Mori",
+      "en": "Cura Mori",
+      "slug": "cura-mori-pe200107"
+    },
+    "code": {
+      "id": "PE200107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.364",
+      "lon": "-80.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "El Tallan",
+      "en": "El Tallan",
+      "slug": "el-tallan-pe200108"
+    },
+    "code": {
+      "id": "PE200108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.44",
+      "lon": "-80.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Arena",
+      "en": "La Arena",
+      "slug": "la-arena-pe200109"
+    },
+    "code": {
+      "id": "PE200109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.313",
+      "lon": "-80.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Union",
+      "en": "La Union",
+      "slug": "la-union-pe200110"
+    },
+    "code": {
+      "id": "PE200110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.328",
+      "lon": "-80.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Las Lomas",
+      "en": "Las Lomas",
+      "slug": "las-lomas-pe200111"
+    },
+    "code": {
+      "id": "PE200111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.708",
+      "lon": "-80.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Piura",
+      "en": "Piura",
+      "slug": "piura-pe200101"
+    },
+    "code": {
+      "id": "PE200101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.101",
+      "lon": "-80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tambo Grande",
+      "en": "Tambo Grande",
+      "slug": "tambo-grande-pe200114"
+    },
+    "code": {
+      "id": "PE200114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.916",
+      "lon": "-80.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200115",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Veintiseis de Octubre",
+      "en": "Veintiseis de Octubre",
+      "slug": "veintiseis-de-octubre-pe200115"
+    },
+    "code": {
+      "id": "PE200115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2001",
+      "level": 2,
+      "name": {
+        "local": "Piura",
+        "en": "Piura",
+        "slug": "piura-pe2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2001",
+        "level": 2,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.168",
+      "lon": "-80.686"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

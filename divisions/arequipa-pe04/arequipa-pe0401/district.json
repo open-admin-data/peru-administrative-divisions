@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "PE040102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Selva Alegre",
+      "en": "Alto Selva Alegre",
+      "slug": "alto-selva-alegre-pe040102"
+    },
+    "code": {
+      "id": "PE040102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.338",
+      "lon": "-71.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arequipa",
+      "en": "Arequipa",
+      "slug": "arequipa-pe040101"
+    },
+    "code": {
+      "id": "PE040101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.404",
+      "lon": "-71.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cayma",
+      "en": "Cayma",
+      "slug": "cayma-pe040103"
+    },
+    "code": {
+      "id": "PE040103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.279",
+      "lon": "-71.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cerro Colorado",
+      "en": "Cerro Colorado",
+      "slug": "cerro-colorado-pe040104"
+    },
+    "code": {
+      "id": "PE040104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.298",
+      "lon": "-71.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Characato",
+      "en": "Characato",
+      "slug": "characato-pe040105"
+    },
+    "code": {
+      "id": "PE040105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.449",
+      "lon": "-71.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chiguata",
+      "en": "Chiguata",
+      "slug": "chiguata-pe040106"
+    },
+    "code": {
+      "id": "PE040106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.37",
+      "lon": "-71.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jacobo Hunter",
+      "en": "Jacobo Hunter",
+      "slug": "jacobo-hunter-pe040107"
+    },
+    "code": {
+      "id": "PE040107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.459",
+      "lon": "-71.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040129",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Luis Bustamante y Rivero",
+      "en": "Jose Luis Bustamante y Rivero",
+      "slug": "jose-luis-bustamante-y-rivero-pe040129"
+    },
+    "code": {
+      "id": "PE040129",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.433",
+      "lon": "-71.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Joya",
+      "en": "La Joya",
+      "slug": "la-joya-pe040108"
+    },
+    "code": {
+      "id": "PE040108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.589",
+      "lon": "-71.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariano Melgar",
+      "en": "Mariano Melgar",
+      "slug": "mariano-melgar-pe040109"
+    },
+    "code": {
+      "id": "PE040109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.366",
+      "lon": "-71.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miraflores",
+      "en": "Miraflores",
+      "slug": "miraflores-pe040110"
+    },
+    "code": {
+      "id": "PE040110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.35",
+      "lon": "-71.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mollebaya",
+      "en": "Mollebaya",
+      "slug": "mollebaya-pe040111"
+    },
+    "code": {
+      "id": "PE040111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.506",
+      "lon": "-71.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucarpata",
+      "en": "Paucarpata",
+      "slug": "paucarpata-pe040112"
+    },
+    "code": {
+      "id": "PE040112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.421",
+      "lon": "-71.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pocsi",
+      "en": "Pocsi",
+      "slug": "pocsi-pe040113"
+    },
+    "code": {
+      "id": "PE040113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.493",
+      "lon": "-71.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Polobaya",
+      "en": "Polobaya",
+      "slug": "polobaya-pe040114"
+    },
+    "code": {
+      "id": "PE040114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.624",
+      "lon": "-71.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040115",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quequeña",
+      "en": "Quequena",
+      "slug": "quequena-pe040115"
+    },
+    "code": {
+      "id": "PE040115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.544",
+      "lon": "-71.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040116",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sabandia",
+      "en": "Sabandia",
+      "slug": "sabandia-pe040116"
+    },
+    "code": {
+      "id": "PE040116",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.452",
+      "lon": "-71.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040117",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sachaca",
+      "en": "Sachaca",
+      "slug": "sachaca-pe040117"
+    },
+    "code": {
+      "id": "PE040117",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.426",
+      "lon": "-71.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040118",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Siguas",
+      "en": "San Juan de Siguas",
+      "slug": "san-juan-de-siguas-pe040118"
+    },
+    "code": {
+      "id": "PE040118",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.412",
+      "lon": "-72.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040119",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan de Tarucani",
+      "en": "San Juan de Tarucani",
+      "slug": "san-juan-de-tarucani-pe040119"
+    },
+    "code": {
+      "id": "PE040119",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.21",
+      "lon": "-71.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040120",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Isabel de Siguas",
+      "en": "Santa Isabel de Siguas",
+      "slug": "santa-isabel-de-siguas-pe040120"
+    },
+    "code": {
+      "id": "PE040120",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.267",
+      "lon": "-72.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040121",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rita de Siguas",
+      "en": "Santa Rita de Siguas",
+      "slug": "santa-rita-de-siguas-pe040121"
+    },
+    "code": {
+      "id": "PE040121",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.508",
+      "lon": "-72.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040122",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Socabaya",
+      "en": "Socabaya",
+      "slug": "socabaya-pe040122"
+    },
+    "code": {
+      "id": "PE040122",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.471",
+      "lon": "-71.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040123",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tiabaya",
+      "en": "Tiabaya",
+      "slug": "tiabaya-pe040123"
+    },
+    "code": {
+      "id": "PE040123",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.464",
+      "lon": "-71.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040124",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uchumayo",
+      "en": "Uchumayo",
+      "slug": "uchumayo-pe040124"
+    },
+    "code": {
+      "id": "PE040124",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.462",
+      "lon": "-71.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040125",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vitor",
+      "en": "Vitor",
+      "slug": "vitor-pe040125"
+    },
+    "code": {
+      "id": "PE040125",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.471",
+      "lon": "-71.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040126",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanahuara",
+      "en": "Yanahuara",
+      "slug": "yanahuara-pe040126"
+    },
+    "code": {
+      "id": "PE040126",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.388",
+      "lon": "-71.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040127",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yarabamba",
+      "en": "Yarabamba",
+      "slug": "yarabamba-pe040127"
+    },
+    "code": {
+      "id": "PE040127",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.63",
+      "lon": "-71.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE040128",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yura",
+      "en": "Yura",
+      "slug": "yura-pe040128"
+    },
+    "code": {
+      "id": "PE040128",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0401",
+      "level": 2,
+      "name": {
+        "local": "Arequipa",
+        "en": "Arequipa",
+        "slug": "arequipa-pe0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE04",
+        "level": 1,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe04"
+        }
+      },
+      {
+        "id": "PE0401",
+        "level": 2,
+        "name": {
+          "local": "Arequipa",
+          "en": "Arequipa",
+          "slug": "arequipa-pe0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.16",
+      "lon": "-71.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

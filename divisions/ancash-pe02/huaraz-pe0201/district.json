@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE020102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cochabamba",
+      "en": "Cochabamba",
+      "slug": "cochabamba-pe020102"
+    },
+    "code": {
+      "id": "PE020102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.464",
+      "lon": "-77.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Colcabamba",
+      "en": "Colcabamba",
+      "slug": "colcabamba-pe020103"
+    },
+    "code": {
+      "id": "PE020103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.584",
+      "lon": "-77.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanchay",
+      "en": "Huanchay",
+      "slug": "huanchay-pe020104"
+    },
+    "code": {
+      "id": "PE020104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.733",
+      "lon": "-77.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaraz",
+      "en": "Huaraz",
+      "slug": "huaraz-pe020101"
+    },
+    "code": {
+      "id": "PE020101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.583",
+      "lon": "-77.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-pe020105"
+    },
+    "code": {
+      "id": "PE020105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.475",
+      "lon": "-77.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jangas",
+      "en": "Jangas",
+      "slug": "jangas-pe020106"
+    },
+    "code": {
+      "id": "PE020106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.444",
+      "lon": "-77.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe020107"
+    },
+    "code": {
+      "id": "PE020107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.631",
+      "lon": "-77.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olleros",
+      "en": "Olleros",
+      "slug": "olleros-pe020108"
+    },
+    "code": {
+      "id": "PE020108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.608",
+      "lon": "-77.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pampas Grande",
+      "en": "Pampas Grande",
+      "slug": "pampas-grande-pe020109"
+    },
+    "code": {
+      "id": "PE020109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.652",
+      "lon": "-77.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pariacoto",
+      "en": "Pariacoto",
+      "slug": "pariacoto-pe020110"
+    },
+    "code": {
+      "id": "PE020110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.47",
+      "lon": "-77.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pira",
+      "en": "Pira",
+      "slug": "pira-pe020111"
+    },
+    "code": {
+      "id": "PE020111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.505",
+      "lon": "-77.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE020112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tarica",
+      "en": "Tarica",
+      "slug": "tarica-pe020112"
+    },
+    "code": {
+      "id": "PE020112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0201",
+      "level": 2,
+      "name": {
+        "local": "Huaraz",
+        "en": "Huaraz",
+        "slug": "huaraz-pe0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE02",
+        "level": 1,
+        "name": {
+          "local": "Ancash",
+          "en": "Ancash",
+          "slug": "ancash-pe02"
+        }
+      },
+      {
+        "id": "PE0201",
+        "level": 2,
+        "name": {
+          "local": "Huaraz",
+          "en": "Huaraz",
+          "slug": "huaraz-pe0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.395",
+      "lon": "-77.492"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

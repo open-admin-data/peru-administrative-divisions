@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE080401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calca",
+      "en": "Calca",
+      "slug": "calca-pe080401"
+    },
+    "code": {
+      "id": "PE080401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.289",
+      "lon": "-71.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Coya",
+      "en": "Coya",
+      "slug": "coya-pe080402"
+    },
+    "code": {
+      "id": "PE080402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.398",
+      "lon": "-71.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lamay",
+      "en": "Lamay",
+      "slug": "lamay-pe080403"
+    },
+    "code": {
+      "id": "PE080403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.326",
+      "lon": "-71.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lares",
+      "en": "Lares",
+      "slug": "lares-pe080404"
+    },
+    "code": {
+      "id": "PE080404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.067",
+      "lon": "-72.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pisac",
+      "en": "Pisac",
+      "slug": "pisac-pe080405"
+    },
+    "code": {
+      "id": "PE080405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.388",
+      "lon": "-71.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Salvador",
+      "en": "San Salvador",
+      "slug": "san-salvador-pe080406"
+    },
+    "code": {
+      "id": "PE080406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.499",
+      "lon": "-71.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taray",
+      "en": "Taray",
+      "slug": "taray-pe080407"
+    },
+    "code": {
+      "id": "PE080407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.458",
+      "lon": "-71.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE080408",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanatile",
+      "en": "Yanatile",
+      "slug": "yanatile-pe080408"
+    },
+    "code": {
+      "id": "PE080408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0804",
+      "level": 2,
+      "name": {
+        "local": "Calca",
+        "en": "Calca",
+        "slug": "calca-pe0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE08",
+        "level": 1,
+        "name": {
+          "local": "Cusco",
+          "en": "Cusco",
+          "slug": "cusco-pe08"
+        }
+      },
+      {
+        "id": "PE0804",
+        "level": 2,
+        "name": {
+          "local": "Calca",
+          "en": "Calca",
+          "slug": "calca-pe0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.766",
+      "lon": "-72.136"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,12 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1002,Ambo,Ambo,ambo-pe1002,PE1002,8,-10.223,-76.242
+PE1003,Dos de Mayo,Dos de Mayo,dos-de-mayo-pe1003,PE1003,9,-9.7,-76.832
+PE1004,Huacaybamba,Huacaybamba,huacaybamba-pe1004,PE1004,4,-9.003,-76.842
+PE1005,Huamalies,Huamalies,huamalies-pe1005,PE1005,11,-9.407,-76.625
+PE1001,Huanuco,Huanuco,huanuco-pe1001,PE1001,13,-9.851,-76.283
+PE1010,Lauricocha,Lauricocha,lauricocha-pe1010,PE1010,7,-10.173,-76.722
+PE1006,Leoncio Prado,Leoncio Prado,leoncio-prado-pe1006,PE1006,10,-8.961,-76.062
+PE1007,Marañon,Maranon,maranon-pe1007,PE1007,5,-8.733,-76.741
+PE1008,Pachitea,Pachitea,pachitea-pe1008,PE1008,4,-9.94,-75.894
+PE1009,Puerto Inca,Puerto Inca,puerto-inca-pe1009,PE1009,5,-9.27,-74.931
+PE1011,Yarowilca,Yarowilca,yarowilca-pe1011,PE1011,8,-9.813,-76.608

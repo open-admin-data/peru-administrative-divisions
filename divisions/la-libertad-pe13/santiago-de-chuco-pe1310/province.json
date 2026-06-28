@@ -1,0 +1,47 @@
+{
+  "id": "PE1310",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Santiago de Chuco",
+    "en": "Santiago de Chuco",
+    "slug": "santiago-de-chuco-pe1310"
+  },
+  "code": {
+    "id": "PE1310",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.267",
+    "lon": "-78.198"
+  },
+  "metadata": {},
+  "source": {}
+}

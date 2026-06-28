@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE190202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chacayan",
+      "en": "Chacayan",
+      "slug": "chacayan-pe190202"
+    },
+    "code": {
+      "id": "PE190202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.472",
+      "lon": "-76.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Goyllarisquizga",
+      "en": "Goyllarisquizga",
+      "slug": "goyllarisquizga-pe190203"
+    },
+    "code": {
+      "id": "PE190203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.488",
+      "lon": "-76.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucar",
+      "en": "Paucar",
+      "slug": "paucar-pe190204"
+    },
+    "code": {
+      "id": "PE190204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.351",
+      "lon": "-76.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Pillao",
+      "en": "San Pedro de Pillao",
+      "slug": "san-pedro-de-pillao-pe190205"
+    },
+    "code": {
+      "id": "PE190205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.419",
+      "lon": "-76.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Ana de Tusi",
+      "en": "Santa Ana de Tusi",
+      "slug": "santa-ana-de-tusi-pe190206"
+    },
+    "code": {
+      "id": "PE190206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.459",
+      "lon": "-76.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tapuc",
+      "en": "Tapuc",
+      "slug": "tapuc-pe190207"
+    },
+    "code": {
+      "id": "PE190207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.419",
+      "lon": "-76.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Vilcabamba",
+      "en": "Vilcabamba",
+      "slug": "vilcabamba-pe190208"
+    },
+    "code": {
+      "id": "PE190208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.534",
+      "lon": "-76.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE190201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanahuanca",
+      "en": "Yanahuanca",
+      "slug": "yanahuanca-pe190201"
+    },
+    "code": {
+      "id": "PE190201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1902",
+      "level": 2,
+      "name": {
+        "local": "Daniel Alcides Carrion",
+        "en": "Daniel Alcides Carrion",
+        "slug": "daniel-alcides-carrion-pe1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE19",
+        "level": 1,
+        "name": {
+          "local": "Pasco",
+          "en": "Pasco",
+          "slug": "pasco-pe19"
+        }
+      },
+      {
+        "id": "PE1902",
+        "level": 2,
+        "name": {
+          "local": "Daniel Alcides Carrion",
+          "en": "Daniel Alcides Carrion",
+          "slug": "daniel-alcides-carrion-pe1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.576",
+      "lon": "-76.589"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

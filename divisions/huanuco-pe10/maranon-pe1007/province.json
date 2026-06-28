@@ -1,0 +1,47 @@
+{
+  "id": "PE1007",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Marañon",
+    "en": "Maranon",
+    "slug": "maranon-pe1007"
+  },
+  "code": {
+    "id": "PE1007",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE10",
+    "level": 1,
+    "name": {
+      "local": "Huanuco",
+      "en": "Huanuco",
+      "slug": "huanuco-pe10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE10",
+      "level": 1,
+      "name": {
+        "local": "Huanuco",
+        "en": "Huanuco",
+        "slug": "huanuco-pe10"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.733",
+    "lon": "-76.741"
+  },
+  "metadata": {},
+  "source": {}
+}

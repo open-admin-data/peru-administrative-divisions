@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE200602",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bellavista",
+      "en": "Bellavista",
+      "slug": "bellavista-pe200602"
+    },
+    "code": {
+      "id": "PE200602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.889",
+      "lon": "-80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200603",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ignacio Escudero",
+      "en": "Ignacio Escudero",
+      "slug": "ignacio-escudero-pe200603"
+    },
+    "code": {
+      "id": "PE200603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.829",
+      "lon": "-80.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200604",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lancones",
+      "en": "Lancones",
+      "slug": "lancones-pe200604"
+    },
+    "code": {
+      "id": "PE200604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.404",
+      "lon": "-80.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200605",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcavelica",
+      "en": "Marcavelica",
+      "slug": "marcavelica-pe200605"
+    },
+    "code": {
+      "id": "PE200605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.536",
+      "lon": "-80.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200606",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miguel Checa",
+      "en": "Miguel Checa",
+      "slug": "miguel-checa-pe200606"
+    },
+    "code": {
+      "id": "PE200606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.074",
+      "lon": "-80.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200607",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Querecotillo",
+      "en": "Querecotillo",
+      "slug": "querecotillo-pe200607"
+    },
+    "code": {
+      "id": "PE200607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.743",
+      "lon": "-80.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200608",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salitral",
+      "en": "Salitral",
+      "slug": "salitral-pe200608"
+    },
+    "code": {
+      "id": "PE200608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.841",
+      "lon": "-80.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE200601",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sullana",
+      "en": "Sullana",
+      "slug": "sullana-pe200601"
+    },
+    "code": {
+      "id": "PE200601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2006",
+      "level": 2,
+      "name": {
+        "local": "Sullana",
+        "en": "Sullana",
+        "slug": "sullana-pe2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE20",
+        "level": 1,
+        "name": {
+          "local": "Piura",
+          "en": "Piura",
+          "slug": "piura-pe20"
+        }
+      },
+      {
+        "id": "PE2006",
+        "level": 2,
+        "name": {
+          "local": "Sullana",
+          "en": "Sullana",
+          "slug": "sullana-pe2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.845",
+      "lon": "-80.59"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

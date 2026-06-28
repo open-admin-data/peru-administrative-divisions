@@ -1,0 +1,380 @@
+# Apurimac — Peru Administrative Divisions
+
+> 7 provinces, 84 districts
+> Code: PE03
+> Coordinates: -14.006, -72.84
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Abancay
+
+Code: PE0301, Coordinates: -13.777, -72.919
+Districts: 9
+
+#### Abancay
+
+Code: PE030101, Coordinates: -13.633, -72.855
+
+#### Chacoche
+
+Code: PE030102, Coordinates: -13.997, -72.969
+
+#### Circa
+
+Code: PE030103, Coordinates: -13.975, -72.851
+
+#### Curahuasi
+
+Code: PE030104, Coordinates: -13.634, -72.573
+
+#### Huanipaca
+
+Code: PE030105, Coordinates: -13.479, -72.987
+
+#### Lambrama
+
+Code: PE030106, Coordinates: -13.825, -72.776
+
+#### Pichirhua
+
+Code: PE030107, Coordinates: -13.776, -73.047
+
+#### San Pedro de Cachora
+
+Code: PE030108, Coordinates: -13.487, -72.799
+
+#### Tamburco
+
+Code: PE030109, Coordinates: -13.588, -72.867
+
+### Andahuaylas
+
+Code: PE0302, Coordinates: -13.978, -73.5
+Districts: 20
+
+#### Andahuaylas
+
+Code: PE030201, Coordinates: -13.766, -73.409
+
+#### Andarapa
+
+Code: PE030202, Coordinates: -13.498, -73.392
+
+#### Chiara
+
+Code: PE030203, Coordinates: -13.884, -73.622
+
+#### Huancarama
+
+Code: PE030204, Coordinates: -13.646, -73.031
+
+#### Huancaray
+
+Code: PE030205, Coordinates: -13.768, -73.549
+
+#### Huayana
+
+Code: PE030206, Coordinates: -13.99, -73.549
+
+#### Jose Maria Arguedas
+
+Code: PE030220, Coordinates: -13.805, -73.327
+
+#### Kaquiabamba
+
+Code: PE030219, Coordinates: -13.517, -73.278
+
+#### Kishuara
+
+Code: PE030207, Coordinates: -13.662, -73.163
+
+#### Pacobamba
+
+Code: PE030208, Coordinates: -13.527, -73.105
+
+#### Pacucha
+
+Code: PE030209, Coordinates: -13.6, -73.319
+
+#### Pampachiri
+
+Code: PE030210, Coordinates: -14.325, -73.457
+
+#### Pomacocha
+
+Code: PE030211, Coordinates: -14.098, -73.437
+
+#### San Antonio de Cachi
+
+Code: PE030212, Coordinates: -13.795, -73.661
+
+#### San Jeronimo
+
+Code: PE030213, Coordinates: -13.717, -73.264
+
+#### San Miguel de Chaccrampa
+
+Code: PE030214, Coordinates: -13.964, -73.599
+
+#### Santa Maria de Chicmo
+
+Code: PE030215, Coordinates: -13.667, -73.537
+
+#### Talavera
+
+Code: PE030216, Coordinates: -13.612, -73.452
+
+#### Tumay Huaraca
+
+Code: PE030217, Coordinates: -13.969, -73.438
+
+#### Turpo
+
+Code: PE030218, Coordinates: -13.784, -73.478
+
+### Antabamba
+
+Code: PE0303, Coordinates: -14.434, -72.678
+Districts: 7
+
+#### Antabamba
+
+Code: PE030301, Coordinates: -14.518, -72.746
+
+#### El Oro
+
+Code: PE030302, Coordinates: -14.164, -73.043
+
+#### Huaquirca
+
+Code: PE030303, Coordinates: -14.361, -72.767
+
+#### Juan Espinoza Medrano
+
+Code: PE030304, Coordinates: -14.566, -72.906
+
+#### Oropesa
+
+Code: PE030305, Coordinates: -14.457, -72.505
+
+#### Pachaconas
+
+Code: PE030306, Coordinates: -14.224, -72.979
+
+#### Sabaino
+
+Code: PE030307, Coordinates: -14.326, -73.015
+
+### Aymaraes
+
+Code: PE0304, Coordinates: -14.321, -73.228
+Districts: 17
+
+#### Capaya
+
+Code: PE030402, Coordinates: -14.114, -73.354
+
+#### Caraybamba
+
+Code: PE030403, Coordinates: -14.428, -73.083
+
+#### Chalhuanca
+
+Code: PE030401, Coordinates: -14.292, -73.217
+
+#### Chapimarca
+
+Code: PE030404, Coordinates: -13.993, -73.1
+
+#### Colcabamba
+
+Code: PE030405, Coordinates: -13.975, -73.273
+
+#### Cotaruse
+
+Code: PE030406, Coordinates: -14.596, -73.271
+
+#### Ihuayllo
+
+Code: PE030407, Coordinates: -14.086, -73.247
+
+#### Justo Apu Sahuaraura
+
+Code: PE030408, Coordinates: -14.106, -73.196
+
+#### Lucre
+
+Code: PE030409, Coordinates: -13.905, -73.264
+
+#### Pocohuanca
+
+Code: PE030410, Coordinates: -14.229, -73.088
+
+#### San Juan de Chacña (San Juan de Chacna)
+
+Code: PE030411, Coordinates: -13.883, -73.205
+
+#### Sañayca (Sanayca)
+
+Code: PE030412, Coordinates: -14.299, -73.349
+
+#### Soraya
+
+Code: PE030413, Coordinates: -14.167, -73.282
+
+#### Tapairihua
+
+Code: PE030414, Coordinates: -14.109, -73.101
+
+#### Tintay
+
+Code: PE030415, Coordinates: -13.889, -73.127
+
+#### Toraya
+
+Code: PE030416, Coordinates: -14.032, -73.318
+
+#### Yanaca
+
+Code: PE030417, Coordinates: -14.218, -73.173
+
+### Chincheros
+
+Code: PE0306, Coordinates: -13.454, -73.649
+Districts: 11
+
+#### Anco-Huallo
+
+Code: PE030602, Coordinates: -13.547, -73.667
+
+#### Chincheros
+
+Code: PE030601, Coordinates: -13.519, -73.76
+
+#### Cocharcas
+
+Code: PE030603, Coordinates: -13.619, -73.745
+
+#### El Porvenir
+
+Code: PE030610, Coordinates: -13.389, -73.55
+
+#### Huaccana
+
+Code: PE030604, Coordinates: -13.338, -73.678
+
+#### Los Chankas
+
+Code: PE030611, Coordinates: -13.39, -73.783
+
+#### Ocobamba
+
+Code: PE030605, Coordinates: -13.5, -73.532
+
+#### Ongoy
+
+Code: PE030606, Coordinates: -13.414, -73.649
+
+#### Ranracancha
+
+Code: PE030608, Coordinates: -13.551, -73.6
+
+#### Rocchacc
+
+Code: PE030609, Coordinates: -13.458, -73.622
+
+#### Uranmarca
+
+Code: PE030607, Coordinates: -13.665, -73.657
+
+### Cotabambas
+
+Code: PE0305, Coordinates: -14.041, -72.24
+Districts: 6
+
+#### Challhuahuacho
+
+Code: PE030506, Coordinates: -14.178, -72.303
+
+#### Cotabambas
+
+Code: PE030502, Coordinates: -13.76, -72.346
+
+#### Coyllurqui
+
+Code: PE030503, Coordinates: -13.923, -72.387
+
+#### Haquira
+
+Code: PE030504, Coordinates: -14.275, -72.253
+
+#### Mara
+
+Code: PE030505, Coordinates: -14.017, -72.083
+
+#### Tambobamba
+
+Code: PE030501, Coordinates: -13.899, -72.204
+
+### Grau
+
+Code: PE0307, Coordinates: -14.046, -72.609
+Districts: 14
+
+#### Chuquibambilla
+
+Code: PE030701, Coordinates: -14.104, -72.764
+
+#### Curasco
+
+Code: PE030714, Coordinates: -14.104, -72.543
+
+#### Curpahuasi
+
+Code: PE030702, Coordinates: -13.966, -72.65
+
+#### Gamarra
+
+Code: PE030703, Coordinates: -13.848, -72.557
+
+#### Huayllati
+
+Code: PE030704, Coordinates: -13.957, -72.5
+
+#### Mamara
+
+Code: PE030705, Coordinates: -14.214, -72.567
+
+#### Micaela Bastidas
+
+Code: PE030706, Coordinates: -14.135, -72.592
+
+#### Pataypampa
+
+Code: PE030707, Coordinates: -14.222, -72.752
+
+#### Progreso
+
+Code: PE030708, Coordinates: -14.104, -72.436
+
+#### San Antonio
+
+Code: PE030709, Coordinates: -14.179, -72.6
+
+#### Santa Rosa
+
+Code: PE030710, Coordinates: -14.122, -72.66
+
+#### Turpay
+
+Code: PE030711, Coordinates: -14.221, -72.644
+
+#### Vilcabamba
+
+Code: PE030712, Coordinates: -14.078, -72.635
+
+#### Virundo
+
+Code: PE030713, Coordinates: -14.293, -72.666
+

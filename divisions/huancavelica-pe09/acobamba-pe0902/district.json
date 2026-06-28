@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PE090201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Acobamba",
+      "en": "Acobamba",
+      "slug": "acobamba-pe090201"
+    },
+    "code": {
+      "id": "PE090201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.83",
+      "lon": "-74.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Andabamba",
+      "en": "Andabamba",
+      "slug": "andabamba-pe090202"
+    },
+    "code": {
+      "id": "PE090202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.654",
+      "lon": "-74.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anta",
+      "en": "Anta",
+      "slug": "anta-pe090203"
+    },
+    "code": {
+      "id": "PE090203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.827",
+      "lon": "-74.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Caja",
+      "en": "Caja",
+      "slug": "caja-pe090204"
+    },
+    "code": {
+      "id": "PE090204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.876",
+      "lon": "-74.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marcas",
+      "en": "Marcas",
+      "slug": "marcas-pe090205"
+    },
+    "code": {
+      "id": "PE090205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.882",
+      "lon": "-74.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Paucara",
+      "en": "Paucara",
+      "slug": "paucara-pe090206"
+    },
+    "code": {
+      "id": "PE090206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.727",
+      "lon": "-74.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090207",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pomacocha",
+      "en": "Pomacocha",
+      "slug": "pomacocha-pe090207"
+    },
+    "code": {
+      "id": "PE090207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.86",
+      "lon": "-74.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE090208",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rosario",
+      "en": "Rosario",
+      "slug": "rosario-pe090208"
+    },
+    "code": {
+      "id": "PE090208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0902",
+      "level": 2,
+      "name": {
+        "local": "Acobamba",
+        "en": "Acobamba",
+        "slug": "acobamba-pe0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE09",
+        "level": 1,
+        "name": {
+          "local": "Huancavelica",
+          "en": "Huancavelica",
+          "slug": "huancavelica-pe09"
+        }
+      },
+      {
+        "id": "PE0902",
+        "level": 2,
+        "name": {
+          "local": "Acobamba",
+          "en": "Acobamba",
+          "slug": "acobamba-pe0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.739",
+      "lon": "-74.595"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

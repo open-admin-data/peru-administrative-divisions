@@ -1,0 +1,47 @@
+{
+  "id": "PE1311",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Gran Chimu",
+    "en": "Gran Chimu",
+    "slug": "gran-chimu-pe1311"
+  },
+  "code": {
+    "id": "PE1311",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE13",
+    "level": 1,
+    "name": {
+      "local": "La Libertad",
+      "en": "La Libertad",
+      "slug": "la-libertad-pe13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE13",
+      "level": 1,
+      "name": {
+        "local": "La Libertad",
+        "en": "La Libertad",
+        "slug": "la-libertad-pe13"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.596",
+    "lon": "-78.588"
+  },
+  "metadata": {},
+  "source": {}
+}

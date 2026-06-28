@@ -1,0 +1,261 @@
+# Loreto — Peru Administrative Divisions
+
+> 8 provinces, 53 districts
+> Code: PE16
+> Coordinates: -4.377, -74.39
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Alto Amazonas
+
+Code: PE1602, Coordinates: -4.914, -75.801
+Districts: 6
+
+#### Balsapuerto
+
+Code: PE160202, Coordinates: -5.726, -76.596
+
+#### Jeberos
+
+Code: PE160205, Coordinates: -5.33, -76.238
+
+#### Lagunas
+
+Code: PE160206, Coordinates: -4.589, -76.056
+
+#### Santa Cruz
+
+Code: PE160210, Coordinates: -5.659, -75.717
+
+#### Teniente Cesar Lopez Rojas
+
+Code: PE160211, Coordinates: -5.971, -75.805
+
+#### Yurimaguas
+
+Code: PE160201, Coordinates: -5.839, -76.107
+
+### Datem del Marañon (Datem del Maranon)
+
+Code: PE1607, Coordinates: -4.129, -76.931
+Districts: 6
+
+#### Andoas
+
+Code: PE160706, Coordinates: -3.375, -76.64
+
+#### Barranca
+
+Code: PE160701, Coordinates: -4.965, -77.244
+
+#### Cahuapanas
+
+Code: PE160702, Coordinates: -5.297, -76.912
+
+#### Manseriche
+
+Code: PE160703, Coordinates: -4.673, -77.491
+
+#### Morona
+
+Code: PE160704, Coordinates: -3.815, -77.357
+
+#### Pastaza
+
+Code: PE160705, Coordinates: -4.059, -76.92
+
+### Loreto
+
+Code: PE1603, Coordinates: -3.761, -75.298
+Districts: 5
+
+#### Nauta
+
+Code: PE160301, Coordinates: -4.423, -74.223
+
+#### Parinari
+
+Code: PE160302, Coordinates: -4.833, -74.557
+
+#### Tigre
+
+Code: PE160303, Coordinates: -3.055, -75.212
+
+#### Trompeteros
+
+Code: PE160304, Coordinates: -3.1, -75.874
+
+#### Urarinas
+
+Code: PE160305, Coordinates: -4.291, -75.447
+
+### Mariscal Ramon Castilla
+
+Code: PE1604, Coordinates: -3.972, -71.226
+Districts: 4
+
+#### Pebas
+
+Code: PE160402, Coordinates: -3.484, -71.845
+
+#### Ramon Castilla
+
+Code: PE160401, Coordinates: -3.667, -70.905
+
+#### San Pablo
+
+Code: PE160404, Coordinates: -3.716, -71.397
+
+#### Yavari
+
+Code: PE160403, Coordinates: -4.583, -72.493
+
+### Maynas
+
+Code: PE1601, Coordinates: -2.675, -74.121
+Districts: 11
+
+#### Alto Nanay
+
+Code: PE160102, Coordinates: -3.268, -74.31
+
+#### Belen
+
+Code: PE160112, Coordinates: -3.852, -73.264
+
+#### Fernando Lores
+
+Code: PE160103, Coordinates: -4.259, -73.063
+
+#### Indiana
+
+Code: PE160104, Coordinates: -3.888, -72.88
+
+#### Iquitos
+
+Code: PE160101, Coordinates: -3.786, -73.461
+
+#### Las Amazonas
+
+Code: PE160105, Coordinates: -3.604, -72.479
+
+#### Mazan
+
+Code: PE160106, Coordinates: -2.96, -73.885
+
+#### Napo
+
+Code: PE160107, Coordinates: -2.05, -74.535
+
+#### Punchana
+
+Code: PE160108, Coordinates: -3.511, -73.488
+
+#### San Juan Bautista
+
+Code: PE160113, Coordinates: -4.09, -73.527
+
+#### Torres Causana
+
+Code: PE160110, Coordinates: -1.309, -74.934
+
+### Putumayo
+
+Code: PE1608, Coordinates: -1.731, -73.657
+Districts: 4
+
+#### Putumayo
+
+Code: PE160801, Coordinates: -2.303, -73.416
+
+#### Rosa Panduro
+
+Code: PE160802, Coordinates: -1.61, -73.714
+
+#### Teniente Manuel Clavero
+
+Code: PE160803, Coordinates: -0.745, -74.763
+
+#### Yaguas
+
+Code: PE160804, Coordinates: -2.816, -71.101
+
+### Requena
+
+Code: PE1605, Coordinates: -5.99, -73.943
+Districts: 11
+
+#### Alto Tapiche
+
+Code: PE160502, Coordinates: -6.74, -74.266
+
+#### Capelo
+
+Code: PE160503, Coordinates: -5.379, -74.167
+
+#### Emilio San Martin
+
+Code: PE160504, Coordinates: -6.274, -74.531
+
+#### Jenaro Herrera
+
+Code: PE160510, Coordinates: -4.988, -73.659
+
+#### Maquia
+
+Code: PE160505, Coordinates: -6.429, -74.798
+
+#### Puinahua
+
+Code: PE160506, Coordinates: -5.602, -74.931
+
+#### Requena
+
+Code: PE160501, Coordinates: -5.365, -73.864
+
+#### Saquena
+
+Code: PE160507, Coordinates: -4.774, -73.387
+
+#### Soplin
+
+Code: PE160508, Coordinates: -6.267, -73.656
+
+#### Tapiche
+
+Code: PE160509, Coordinates: -6.03, -73.944
+
+#### Yaquerana
+
+Code: PE160511, Coordinates: -6.042, -73.411
+
+### Ucayali
+
+Code: PE1606, Coordinates: -7.291, -75.515
+Districts: 6
+
+#### Contamana
+
+Code: PE160601, Coordinates: -7.928, -75.523
+
+#### Inahuaya
+
+Code: PE160602, Coordinates: -7.051, -75.338
+
+#### Padre Marquez
+
+Code: PE160603, Coordinates: -7.866, -74.899
+
+#### Pampa Hermosa
+
+Code: PE160604, Coordinates: -7.38, -75.801
+
+#### Sarayacu
+
+Code: PE160605, Coordinates: -6.397, -75.218
+
+#### Vargas Guerra
+
+Code: PE160606, Coordinates: -6.977, -74.958
+

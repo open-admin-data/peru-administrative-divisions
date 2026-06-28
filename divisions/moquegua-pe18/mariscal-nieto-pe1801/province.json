@@ -1,0 +1,47 @@
+{
+  "id": "PE1801",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Mariscal Nieto",
+    "en": "Mariscal Nieto",
+    "slug": "mariscal-nieto-pe1801"
+  },
+  "code": {
+    "id": "PE1801",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE18",
+    "level": 1,
+    "name": {
+      "local": "Moquegua",
+      "en": "Moquegua",
+      "slug": "moquegua-pe18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE18",
+      "level": 1,
+      "name": {
+        "local": "Moquegua",
+        "en": "Moquegua",
+        "slug": "moquegua-pe18"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-17.055",
+    "lon": "-70.884"
+  },
+  "metadata": {},
+  "source": {}
+}

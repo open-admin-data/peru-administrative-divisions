@@ -1,0 +1,540 @@
+# Ayacucho — Peru Administrative Divisions
+
+> 11 provinces, 119 districts
+> Code: PE05
+> Coordinates: -13.9, -74.232
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Cangallo
+
+Code: PE0502, Coordinates: -13.505, -74.5
+Districts: 6
+
+#### Cangallo
+
+Code: PE050201, Coordinates: -13.597, -74.112
+
+#### Chuschi
+
+Code: PE050202, Coordinates: -13.49, -74.429
+
+#### Los Morochucos
+
+Code: PE050203, Coordinates: -13.496, -74.218
+
+#### Maria Parado de Bellido
+
+Code: PE050204, Coordinates: -13.559, -74.296
+
+#### Paras
+
+Code: PE050205, Coordinates: -13.461, -74.74
+
+#### Totos
+
+Code: PE050206, Coordinates: -13.56, -74.5
+
+### Huamanga
+
+Code: PE0501, Coordinates: -13.262, -74.289
+Districts: 16
+
+#### Acocro
+
+Code: PE050102, Coordinates: -13.302, -74.015
+
+#### Acos Vinchos
+
+Code: PE050103, Coordinates: -13.12, -74.068
+
+#### Andres Avelino Caceres Dorregaray
+
+Code: PE050116, Coordinates: -13.154, -74.2
+
+#### Ayacucho
+
+Code: PE050101, Coordinates: -13.137, -74.253
+
+#### Carmen Alto
+
+Code: PE050104, Coordinates: -13.205, -74.243
+
+#### Chiara
+
+Code: PE050105, Coordinates: -13.37, -74.17
+
+#### Jesus Nazareno
+
+Code: PE050115, Coordinates: -13.123, -74.202
+
+#### Ocros
+
+Code: PE050106, Coordinates: -13.38, -73.901
+
+#### Pacaycasa
+
+Code: PE050107, Coordinates: -13.045, -74.236
+
+#### Quinua
+
+Code: PE050108, Coordinates: -13.059, -74.132
+
+#### San Jose de Ticllas
+
+Code: PE050109, Coordinates: -13.119, -74.324
+
+#### San Juan Bautista
+
+Code: PE050110, Coordinates: -13.203, -74.214
+
+#### Santiago de Pischa
+
+Code: PE050111, Coordinates: -13.076, -74.357
+
+#### Socos
+
+Code: PE050112, Coordinates: -13.261, -74.273
+
+#### Tambillo
+
+Code: PE050113, Coordinates: -13.196, -74.143
+
+#### Vinchos
+
+Code: PE050114, Coordinates: -13.302, -74.489
+
+### Huanca Sancos
+
+Code: PE0503, Coordinates: -13.931, -74.446
+Districts: 4
+
+#### Carapo
+
+Code: PE050302, Coordinates: -13.814, -74.298
+
+#### Sacsamarca
+
+Code: PE050303, Coordinates: -13.97, -74.216
+
+#### Sancos
+
+Code: PE050301, Coordinates: -13.974, -74.548
+
+#### Santiago de Lucanamarca
+
+Code: PE050304, Coordinates: -13.829, -74.504
+
+### Huanta
+
+Code: PE0504, Coordinates: -12.609, -74.088
+Districts: 12
+
+#### Ayahuanco
+
+Code: PE050402, Coordinates: -12.529, -74.3
+
+#### Canayre
+
+Code: PE050409, Coordinates: -12.327, -74.042
+
+#### Chaca
+
+Code: PE050412, Coordinates: -12.785, -74.189
+
+#### Huamanguilla
+
+Code: PE050403, Coordinates: -12.983, -74.139
+
+#### Huanta
+
+Code: PE050401, Coordinates: -12.901, -74.187
+
+#### Iguain
+
+Code: PE050404, Coordinates: -12.977, -74.206
+
+#### Llochegua
+
+Code: PE050408, Coordinates: -12.455, -74.161
+
+#### Luricocha
+
+Code: PE050405, Coordinates: -12.855, -74.277
+
+#### Pucacolpa
+
+Code: PE050411, Coordinates: -12.311, -74.352
+
+#### Santillana
+
+Code: PE050406, Coordinates: -12.662, -74.265
+
+#### Sivia
+
+Code: PE050407, Coordinates: -12.6, -73.995
+
+#### Uchuraccay
+
+Code: PE050410, Coordinates: -12.767, -74.074
+
+### La Mar
+
+Code: PE0505, Coordinates: -13.004, -73.795
+Districts: 11
+
+#### Anchihuay
+
+Code: PE050510, Coordinates: -12.939, -73.664
+
+#### Anco
+
+Code: PE050502, Coordinates: -13.044, -73.641
+
+#### Ayna
+
+Code: PE050503, Coordinates: -12.699, -73.861
+
+#### Chilcas
+
+Code: PE050504, Coordinates: -13.174, -73.848
+
+#### Chungui
+
+Code: PE050505, Coordinates: -13.243, -73.631
+
+#### Luis Carranza
+
+Code: PE050506, Coordinates: -13.243, -73.881
+
+#### Oronccoy
+
+Code: PE050511, Coordinates: -13.329, -73.406
+
+#### Samugari
+
+Code: PE050509, Coordinates: -12.84, -73.679
+
+#### San Miguel
+
+Code: PE050501, Coordinates: -13.037, -73.95
+
+#### Santa Rosa
+
+Code: PE050507, Coordinates: -12.761, -73.786
+
+#### Tambo
+
+Code: PE050508, Coordinates: -12.922, -74.021
+
+### Lucanas
+
+Code: PE0506, Coordinates: -14.75, -74.292
+Districts: 21
+
+#### Aucara
+
+Code: PE050602, Coordinates: -14.161, -74.185
+
+#### Cabana
+
+Code: PE050603, Coordinates: -14.374, -74.088
+
+#### Carmen Salcedo
+
+Code: PE050604, Coordinates: -14.453, -73.964
+
+#### Chaviña (Chavina)
+
+Code: PE050605, Coordinates: -14.951, -73.91
+
+#### Chipao
+
+Code: PE050606, Coordinates: -14.48, -73.708
+
+#### Huac-Huas
+
+Code: PE050607, Coordinates: -14.172, -74.992
+
+#### Laramate
+
+Code: PE050608, Coordinates: -14.278, -74.826
+
+#### Leoncio Prado
+
+Code: PE050609, Coordinates: -14.689, -74.645
+
+#### Llauta
+
+Code: PE050610, Coordinates: -14.251, -74.933
+
+#### Lucanas
+
+Code: PE050611, Coordinates: -14.502, -74.297
+
+#### Ocaña (Ocana)
+
+Code: PE050612, Coordinates: -14.431, -74.885
+
+#### Otoca
+
+Code: PE050613, Coordinates: -14.495, -74.646
+
+#### Puquio
+
+Code: PE050601, Coordinates: -14.686, -73.994
+
+#### Saisa
+
+Code: PE050614, Coordinates: -14.942, -74.35
+
+#### San Cristobal
+
+Code: PE050615, Coordinates: -14.808, -74.22
+
+#### San Juan
+
+Code: PE050616, Coordinates: -14.655, -74.193
+
+#### San Pedro
+
+Code: PE050617, Coordinates: -14.966, -74.204
+
+#### San Pedro de Palco
+
+Code: PE050618, Coordinates: -14.295, -74.467
+
+#### Sancos
+
+Code: PE050619, Coordinates: -15.161, -74.165
+
+#### Santa Ana de Huaycahuacho
+
+Code: PE050620, Coordinates: -14.224, -73.93
+
+#### Santa Lucia
+
+Code: PE050621, Coordinates: -14.92, -74.559
+
+### Parinacochas
+
+Code: PE0507, Coordinates: -15.069, -73.67
+Districts: 8
+
+#### Chumpi
+
+Code: PE050702, Coordinates: -15.103, -73.688
+
+#### Coracora
+
+Code: PE050701, Coordinates: -14.802, -73.783
+
+#### Coronel Castañeda (Coronel Castaneda)
+
+Code: PE050703, Coordinates: -14.773, -73.183
+
+#### Pacapausa
+
+Code: PE050704, Coordinates: -14.963, -73.376
+
+#### Pullo
+
+Code: PE050705, Coordinates: -15.379, -74.055
+
+#### Puyusca
+
+Code: PE050706, Coordinates: -15.278, -73.568
+
+#### San Francisco de Ravacayco
+
+Code: PE050707, Coordinates: -14.993, -73.356
+
+#### Upahuacho
+
+Code: PE050708, Coordinates: -14.895, -73.488
+
+### Paucar del Sara Sara
+
+Code: PE0508, Coordinates: -15.115, -73.286
+Districts: 10
+
+#### Colta
+
+Code: PE050802, Coordinates: -15.14, -73.266
+
+#### Corculla
+
+Code: PE050803, Coordinates: -15.262, -73.216
+
+#### Lampa
+
+Code: PE050804, Coordinates: -15.145, -73.455
+
+#### Marcabamba
+
+Code: PE050805, Coordinates: -15.092, -73.389
+
+#### Oyolo
+
+Code: PE050806, Coordinates: -15.034, -73.077
+
+#### Pararca
+
+Code: PE050807, Coordinates: -15.21, -73.454
+
+#### Pausa
+
+Code: PE050801, Coordinates: -15.309, -73.361
+
+#### San Javier de Alpabamba
+
+Code: PE050808, Coordinates: -15.051, -73.295
+
+#### San Jose de Ushua
+
+Code: PE050809, Coordinates: -15.228, -73.185
+
+#### Sara Sara
+
+Code: PE050810, Coordinates: -15.267, -73.454
+
+### Sucre
+
+Code: PE0509, Coordinates: -14.09, -73.759
+Districts: 11
+
+#### Belen
+
+Code: PE050902, Coordinates: -13.799, -73.768
+
+#### Chalcos
+
+Code: PE050903, Coordinates: -13.856, -73.755
+
+#### Chilcayoc
+
+Code: PE050904, Coordinates: -13.889, -73.724
+
+#### Huacaña (Huacana)
+
+Code: PE050905, Coordinates: -14.216, -73.845
+
+#### Morcolla
+
+Code: PE050906, Coordinates: -14.168, -73.783
+
+#### Paico
+
+Code: PE050907, Coordinates: -14.016, -73.662
+
+#### Querobamba
+
+Code: PE050901, Coordinates: -13.99, -73.823
+
+#### San Pedro de Larcay
+
+Code: PE050908, Coordinates: -14.28, -73.564
+
+#### San Salvador de Quije
+
+Code: PE050909, Coordinates: -13.991, -73.732
+
+#### Santiago de Paucaray
+
+Code: PE050910, Coordinates: -14.085, -73.663
+
+#### Soras
+
+Code: PE050911, Coordinates: -14.214, -73.675
+
+### Victor Fajardo
+
+Code: PE0510, Coordinates: -13.871, -74.029
+Districts: 12
+
+#### Alcamenca
+
+Code: PE051002, Coordinates: -13.672, -74.207
+
+#### Apongo
+
+Code: PE051003, Coordinates: -14.085, -74.036
+
+#### Asquipata
+
+Code: PE051004, Coordinates: -14.074, -73.948
+
+#### Canaria
+
+Code: PE051005, Coordinates: -13.961, -73.997
+
+#### Cayara
+
+Code: PE051006, Coordinates: -13.794, -73.988
+
+#### Colca
+
+Code: PE051007, Coordinates: -13.716, -74.032
+
+#### Huamanquiquia
+
+Code: PE051008, Coordinates: -13.698, -74.28
+
+#### Huancapi
+
+Code: PE051001, Coordinates: -13.778, -74.079
+
+#### Huancaraylla
+
+Code: PE051009, Coordinates: -13.749, -74.177
+
+#### Huaya
+
+Code: PE051010, Coordinates: -13.869, -73.987
+
+#### Sarhua
+
+Code: PE051011, Coordinates: -13.693, -74.426
+
+#### Vilcanchos
+
+Code: PE051012, Coordinates: -13.664, -74.638
+
+### Vilcas Huaman
+
+Code: PE0511, Coordinates: -13.674, -73.89
+Districts: 8
+
+#### Accomarca
+
+Code: PE051102, Coordinates: -13.807, -73.868
+
+#### Carhuanca
+
+Code: PE051103, Coordinates: -13.736, -73.782
+
+#### Concepcion
+
+Code: PE051104, Coordinates: -13.545, -73.879
+
+#### Huambalpa
+
+Code: PE051105, Coordinates: -13.74, -73.907
+
+#### Independencia
+
+Code: PE051106, Coordinates: -13.885, -73.857
+
+#### Saurama
+
+Code: PE051107, Coordinates: -13.703, -73.749
+
+#### Vilcas Huaman
+
+Code: PE051101, Coordinates: -13.648, -73.874
+
+#### Vischongo
+
+Code: PE051108, Coordinates: -13.551, -74.001
+

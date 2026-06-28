@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PE110101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ica",
+      "en": "Ica",
+      "slug": "ica-pe110101"
+    },
+    "code": {
+      "id": "PE110101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.263",
+      "lon": "-75.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Tinguiña",
+      "en": "La Tinguina",
+      "slug": "la-tinguina-pe110102"
+    },
+    "code": {
+      "id": "PE110102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.011",
+      "lon": "-75.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Los Aquijes",
+      "en": "Los Aquijes",
+      "slug": "los-aquijes-pe110103"
+    },
+    "code": {
+      "id": "PE110103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.076",
+      "lon": "-75.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ocucaje",
+      "en": "Ocucaje",
+      "slug": "ocucaje-pe110104"
+    },
+    "code": {
+      "id": "PE110104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.495",
+      "lon": "-75.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachacutec",
+      "en": "Pachacutec",
+      "slug": "pachacutec-pe110105"
+    },
+    "code": {
+      "id": "PE110105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.154",
+      "lon": "-75.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Parcona",
+      "en": "Parcona",
+      "slug": "parcona-pe110106"
+    },
+    "code": {
+      "id": "PE110106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.057",
+      "lon": "-75.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-pe110107"
+    },
+    "code": {
+      "id": "PE110107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.127",
+      "lon": "-75.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Salas",
+      "en": "Salas",
+      "slug": "salas-pe110108"
+    },
+    "code": {
+      "id": "PE110108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.921",
+      "lon": "-75.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Jose de los Molinos",
+      "en": "San Jose de los Molinos",
+      "slug": "san-jose-de-los-molinos-pe110109"
+    },
+    "code": {
+      "id": "PE110109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.869",
+      "lon": "-75.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110110",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Juan Bautista",
+      "en": "San Juan Bautista",
+      "slug": "san-juan-bautista-pe110110"
+    },
+    "code": {
+      "id": "PE110110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.987",
+      "lon": "-75.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110111",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago",
+      "en": "Santiago",
+      "slug": "santiago-pe110111"
+    },
+    "code": {
+      "id": "PE110111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.53",
+      "lon": "-75.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110112",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Subtanjalla",
+      "en": "Subtanjalla",
+      "slug": "subtanjalla-pe110112"
+    },
+    "code": {
+      "id": "PE110112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.061",
+      "lon": "-75.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110113",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tate",
+      "en": "Tate",
+      "slug": "tate-pe110113"
+    },
+    "code": {
+      "id": "PE110113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.152",
+      "lon": "-75.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE110114",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yauca del Rosario",
+      "en": "Yauca del Rosario",
+      "slug": "yauca-del-rosario-pe110114"
+    },
+    "code": {
+      "id": "PE110114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1101",
+      "level": 2,
+      "name": {
+        "local": "Ica",
+        "en": "Ica",
+        "slug": "ica-pe1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE11",
+        "level": 1,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe11"
+        }
+      },
+      {
+        "id": "PE1101",
+        "level": 2,
+        "name": {
+          "local": "Ica",
+          "en": "Ica",
+          "slug": "ica-pe1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.091",
+      "lon": "-75.421"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

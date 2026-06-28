@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE130302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bambamarca",
+      "en": "Bambamarca",
+      "slug": "bambamarca-pe130302"
+    },
+    "code": {
+      "id": "PE130302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1303",
+      "level": 2,
+      "name": {
+        "local": "Bolivar",
+        "en": "Bolivar",
+        "slug": "bolivar-pe1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1303",
+        "level": 2,
+        "name": {
+          "local": "Bolivar",
+          "en": "Bolivar",
+          "slug": "bolivar-pe1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.478",
+      "lon": "-77.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bolivar",
+      "en": "Bolivar",
+      "slug": "bolivar-pe130301"
+    },
+    "code": {
+      "id": "PE130301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1303",
+      "level": 2,
+      "name": {
+        "local": "Bolivar",
+        "en": "Bolivar",
+        "slug": "bolivar-pe1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1303",
+        "level": 2,
+        "name": {
+          "local": "Bolivar",
+          "en": "Bolivar",
+          "slug": "bolivar-pe1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.26",
+      "lon": "-77.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Condormarca",
+      "en": "Condormarca",
+      "slug": "condormarca-pe130303"
+    },
+    "code": {
+      "id": "PE130303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1303",
+      "level": 2,
+      "name": {
+        "local": "Bolivar",
+        "en": "Bolivar",
+        "slug": "bolivar-pe1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1303",
+        "level": 2,
+        "name": {
+          "local": "Bolivar",
+          "en": "Bolivar",
+          "slug": "bolivar-pe1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.559",
+      "lon": "-77.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Longotea",
+      "en": "Longotea",
+      "slug": "longotea-pe130304"
+    },
+    "code": {
+      "id": "PE130304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1303",
+      "level": 2,
+      "name": {
+        "local": "Bolivar",
+        "en": "Bolivar",
+        "slug": "bolivar-pe1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1303",
+        "level": 2,
+        "name": {
+          "local": "Bolivar",
+          "en": "Bolivar",
+          "slug": "bolivar-pe1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.063",
+      "lon": "-77.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uchumarca",
+      "en": "Uchumarca",
+      "slug": "uchumarca-pe130305"
+    },
+    "code": {
+      "id": "PE130305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1303",
+      "level": 2,
+      "name": {
+        "local": "Bolivar",
+        "en": "Bolivar",
+        "slug": "bolivar-pe1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1303",
+        "level": 2,
+        "name": {
+          "local": "Bolivar",
+          "en": "Bolivar",
+          "slug": "bolivar-pe1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.031",
+      "lon": "-77.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE130306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ucuncha",
+      "en": "Ucuncha",
+      "slug": "ucuncha-pe130306"
+    },
+    "code": {
+      "id": "PE130306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1303",
+      "level": 2,
+      "name": {
+        "local": "Bolivar",
+        "en": "Bolivar",
+        "slug": "bolivar-pe1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE13",
+        "level": 1,
+        "name": {
+          "local": "La Libertad",
+          "en": "La Libertad",
+          "slug": "la-libertad-pe13"
+        }
+      },
+      {
+        "id": "PE1303",
+        "level": 2,
+        "name": {
+          "local": "Bolivar",
+          "en": "Bolivar",
+          "slug": "bolivar-pe1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.153",
+      "lon": "-77.851"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

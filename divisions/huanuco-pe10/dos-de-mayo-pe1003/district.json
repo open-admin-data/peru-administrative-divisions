@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE100307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chuquis",
+      "en": "Chuquis",
+      "slug": "chuquis-pe100307"
+    },
+    "code": {
+      "id": "PE100307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.654",
+      "lon": "-76.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Union",
+      "en": "La Union",
+      "slug": "la-union-pe100301"
+    },
+    "code": {
+      "id": "PE100301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.907",
+      "lon": "-76.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Marias",
+      "en": "Marias",
+      "slug": "marias-pe100311"
+    },
+    "code": {
+      "id": "PE100311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.548",
+      "lon": "-76.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100313",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pachas",
+      "en": "Pachas",
+      "slug": "pachas-pe100313"
+    },
+    "code": {
+      "id": "PE100313",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.705",
+      "lon": "-76.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100316",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Quivilla",
+      "en": "Quivilla",
+      "slug": "quivilla-pe100316"
+    },
+    "code": {
+      "id": "PE100316",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.579",
+      "lon": "-76.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100317",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ripan",
+      "en": "Ripan",
+      "slug": "ripan-pe100317"
+    },
+    "code": {
+      "id": "PE100317",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.8",
+      "lon": "-76.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100321",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Shunqui",
+      "en": "Shunqui",
+      "slug": "shunqui-pe100321"
+    },
+    "code": {
+      "id": "PE100321",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.75",
+      "lon": "-76.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100322",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sillapata",
+      "en": "Sillapata",
+      "slug": "sillapata-pe100322"
+    },
+    "code": {
+      "id": "PE100322",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.799",
+      "lon": "-76.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE100323",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yanas",
+      "en": "Yanas",
+      "slug": "yanas-pe100323"
+    },
+    "code": {
+      "id": "PE100323",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1003",
+      "level": 2,
+      "name": {
+        "local": "Dos de Mayo",
+        "en": "Dos de Mayo",
+        "slug": "dos-de-mayo-pe1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE10",
+        "level": 1,
+        "name": {
+          "local": "Huanuco",
+          "en": "Huanuco",
+          "slug": "huanuco-pe10"
+        }
+      },
+      {
+        "id": "PE1003",
+        "level": 2,
+        "name": {
+          "local": "Dos de Mayo",
+          "en": "Dos de Mayo",
+          "slug": "dos-de-mayo-pe1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.704",
+      "lon": "-76.739"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

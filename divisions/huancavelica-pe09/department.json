@@ -1,0 +1,34 @@
+{
+  "id": "PE09",
+  "level": 1,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Huancavelica",
+    "en": "Huancavelica",
+    "slug": "huancavelica-pe09"
+  },
+  "code": {
+    "id": "PE09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "province": 7,
+    "district": 100
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-13.057",
+    "lon": "-75.015"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pe/departments/huancavelica-pe09/",
+    "api": "https://openadmindata.org/api/pe/"
+  }
+}

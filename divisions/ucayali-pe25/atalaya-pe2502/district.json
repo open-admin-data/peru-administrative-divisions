@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE250201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Raymondi",
+      "en": "Raymondi",
+      "slug": "raymondi-pe250201"
+    },
+    "code": {
+      "id": "PE250201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2502",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pe2502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2502",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pe2502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-10.646",
+      "lon": "-73.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sepahua",
+      "en": "Sepahua",
+      "slug": "sepahua-pe250202"
+    },
+    "code": {
+      "id": "PE250202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2502",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pe2502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2502",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pe2502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.075",
+      "lon": "-72.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tahuania",
+      "en": "Tahuania",
+      "slug": "tahuania-pe250203"
+    },
+    "code": {
+      "id": "PE250203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2502",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pe2502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2502",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pe2502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.953",
+      "lon": "-73.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yurua",
+      "en": "Yurua",
+      "slug": "yurua-pe250204"
+    },
+    "code": {
+      "id": "PE250204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2502",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pe2502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2502",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pe2502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.889",
+      "lon": "-72.622"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

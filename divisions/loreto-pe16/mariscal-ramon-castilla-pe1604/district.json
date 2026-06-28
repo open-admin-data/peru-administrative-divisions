@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE160402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pebas",
+      "en": "Pebas",
+      "slug": "pebas-pe160402"
+    },
+    "code": {
+      "id": "PE160402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1604",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Ramon Castilla",
+        "en": "Mariscal Ramon Castilla",
+        "slug": "mariscal-ramon-castilla-pe1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1604",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Ramon Castilla",
+          "en": "Mariscal Ramon Castilla",
+          "slug": "mariscal-ramon-castilla-pe1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.484",
+      "lon": "-71.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ramon Castilla",
+      "en": "Ramon Castilla",
+      "slug": "ramon-castilla-pe160401"
+    },
+    "code": {
+      "id": "PE160401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1604",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Ramon Castilla",
+        "en": "Mariscal Ramon Castilla",
+        "slug": "mariscal-ramon-castilla-pe1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1604",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Ramon Castilla",
+          "en": "Mariscal Ramon Castilla",
+          "slug": "mariscal-ramon-castilla-pe1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.667",
+      "lon": "-70.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-pe160404"
+    },
+    "code": {
+      "id": "PE160404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1604",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Ramon Castilla",
+        "en": "Mariscal Ramon Castilla",
+        "slug": "mariscal-ramon-castilla-pe1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1604",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Ramon Castilla",
+          "en": "Mariscal Ramon Castilla",
+          "slug": "mariscal-ramon-castilla-pe1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-3.716",
+      "lon": "-71.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE160403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yavari",
+      "en": "Yavari",
+      "slug": "yavari-pe160403"
+    },
+    "code": {
+      "id": "PE160403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1604",
+      "level": 2,
+      "name": {
+        "local": "Mariscal Ramon Castilla",
+        "en": "Mariscal Ramon Castilla",
+        "slug": "mariscal-ramon-castilla-pe1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE16",
+        "level": 1,
+        "name": {
+          "local": "Loreto",
+          "en": "Loreto",
+          "slug": "loreto-pe16"
+        }
+      },
+      {
+        "id": "PE1604",
+        "level": 2,
+        "name": {
+          "local": "Mariscal Ramon Castilla",
+          "en": "Mariscal Ramon Castilla",
+          "slug": "mariscal-ramon-castilla-pe1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-4.583",
+      "lon": "-72.493"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE150402",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arahuay",
+      "en": "Arahuay",
+      "slug": "arahuay-pe150402"
+    },
+    "code": {
+      "id": "PE150402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.65",
+      "lon": "-76.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150401",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Canta",
+      "en": "Canta",
+      "slug": "canta-pe150401"
+    },
+    "code": {
+      "id": "PE150401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.473",
+      "lon": "-76.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150403",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huamantanga",
+      "en": "Huamantanga",
+      "slug": "huamantanga-pe150403"
+    },
+    "code": {
+      "id": "PE150403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.553",
+      "lon": "-76.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150404",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huaros",
+      "en": "Huaros",
+      "slug": "huaros-pe150404"
+    },
+    "code": {
+      "id": "PE150404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.41",
+      "lon": "-76.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150405",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lachaqui",
+      "en": "Lachaqui",
+      "slug": "lachaqui-pe150405"
+    },
+    "code": {
+      "id": "PE150405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.559",
+      "lon": "-76.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150406",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Buenaventura",
+      "en": "San Buenaventura",
+      "slug": "san-buenaventura-pe150406"
+    },
+    "code": {
+      "id": "PE150406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.443",
+      "lon": "-76.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE150407",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Rosa de Quives",
+      "en": "Santa Rosa de Quives",
+      "slug": "santa-rosa-de-quives-pe150407"
+    },
+    "code": {
+      "id": "PE150407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1504",
+      "level": 2,
+      "name": {
+        "local": "Canta",
+        "en": "Canta",
+        "slug": "canta-pe1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE15",
+        "level": 1,
+        "name": {
+          "local": "Lima",
+          "en": "Lima",
+          "slug": "lima-pe15"
+        }
+      },
+      {
+        "id": "PE1504",
+        "level": 2,
+        "name": {
+          "local": "Canta",
+          "en": "Canta",
+          "slug": "canta-pe1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-11.649",
+      "lon": "-76.817"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

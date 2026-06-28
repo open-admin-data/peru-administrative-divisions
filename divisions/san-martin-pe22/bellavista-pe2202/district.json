@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PE220202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alto Biavo",
+      "en": "Alto Biavo",
+      "slug": "alto-biavo-pe220202"
+    },
+    "code": {
+      "id": "PE220202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2202",
+      "level": 2,
+      "name": {
+        "local": "Bellavista",
+        "en": "Bellavista",
+        "slug": "bellavista-pe2202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2202",
+        "level": 2,
+        "name": {
+          "local": "Bellavista",
+          "en": "Bellavista",
+          "slug": "bellavista-pe2202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.787",
+      "lon": "-76.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bajo Biavo",
+      "en": "Bajo Biavo",
+      "slug": "bajo-biavo-pe220203"
+    },
+    "code": {
+      "id": "PE220203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2202",
+      "level": 2,
+      "name": {
+        "local": "Bellavista",
+        "en": "Bellavista",
+        "slug": "bellavista-pe2202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2202",
+        "level": 2,
+        "name": {
+          "local": "Bellavista",
+          "en": "Bellavista",
+          "slug": "bellavista-pe2202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.218",
+      "lon": "-76.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bellavista",
+      "en": "Bellavista",
+      "slug": "bellavista-pe220201"
+    },
+    "code": {
+      "id": "PE220201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2202",
+      "level": 2,
+      "name": {
+        "local": "Bellavista",
+        "en": "Bellavista",
+        "slug": "bellavista-pe2202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2202",
+        "level": 2,
+        "name": {
+          "local": "Bellavista",
+          "en": "Bellavista",
+          "slug": "bellavista-pe2202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.983",
+      "lon": "-76.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huallaga",
+      "en": "Huallaga",
+      "slug": "huallaga-pe220204"
+    },
+    "code": {
+      "id": "PE220204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2202",
+      "level": 2,
+      "name": {
+        "local": "Bellavista",
+        "en": "Bellavista",
+        "slug": "bellavista-pe2202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2202",
+        "level": 2,
+        "name": {
+          "local": "Bellavista",
+          "en": "Bellavista",
+          "slug": "bellavista-pe2202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.319",
+      "lon": "-76.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220205",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-pe220205"
+    },
+    "code": {
+      "id": "PE220205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2202",
+      "level": 2,
+      "name": {
+        "local": "Bellavista",
+        "en": "Bellavista",
+        "slug": "bellavista-pe2202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2202",
+        "level": 2,
+        "name": {
+          "local": "Bellavista",
+          "en": "Bellavista",
+          "slug": "bellavista-pe2202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.832",
+      "lon": "-76.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE220206",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-pe220206"
+    },
+    "code": {
+      "id": "PE220206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2202",
+      "level": 2,
+      "name": {
+        "local": "Bellavista",
+        "en": "Bellavista",
+        "slug": "bellavista-pe2202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE22",
+        "level": 1,
+        "name": {
+          "local": "San Martin",
+          "en": "San Martin",
+          "slug": "san-martin-pe22"
+        }
+      },
+      {
+        "id": "PE2202",
+        "level": 2,
+        "name": {
+          "local": "Bellavista",
+          "en": "Bellavista",
+          "slug": "bellavista-pe2202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.021",
+      "lon": "-76.483"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

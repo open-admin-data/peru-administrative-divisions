@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PE250101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calleria",
+      "en": "Calleria",
+      "slug": "calleria-pe250101"
+    },
+    "code": {
+      "id": "PE250101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.896",
+      "lon": "-74.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Campoverde",
+      "en": "Campoverde",
+      "slug": "campoverde-pe250102"
+    },
+    "code": {
+      "id": "PE250102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.559",
+      "lon": "-74.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Iparia",
+      "en": "Iparia",
+      "slug": "iparia-pe250103"
+    },
+    "code": {
+      "id": "PE250103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.435",
+      "lon": "-74.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manantay",
+      "en": "Manantay",
+      "slug": "manantay-pe250107"
+    },
+    "code": {
+      "id": "PE250107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.567",
+      "lon": "-74.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Masisea",
+      "en": "Masisea",
+      "slug": "masisea-pe250104"
+    },
+    "code": {
+      "id": "PE250104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-9.011",
+      "lon": "-73.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nueva Requena",
+      "en": "Nueva Requena",
+      "slug": "nueva-requena-pe250106"
+    },
+    "code": {
+      "id": "PE250106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.171",
+      "lon": "-75.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE250105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yarinacocha",
+      "en": "Yarinacocha",
+      "slug": "yarinacocha-pe250105"
+    },
+    "code": {
+      "id": "PE250105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE2501",
+      "level": 2,
+      "name": {
+        "local": "Coronel Portillo",
+        "en": "Coronel Portillo",
+        "slug": "coronel-portillo-pe2501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE25",
+        "level": 1,
+        "name": {
+          "local": "Ucayali",
+          "en": "Ucayali",
+          "slug": "ucayali-pe25"
+        }
+      },
+      {
+        "id": "PE2501",
+        "level": 2,
+        "name": {
+          "local": "Coronel Portillo",
+          "en": "Coronel Portillo",
+          "slug": "coronel-portillo-pe2501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.236",
+      "lon": "-74.662"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

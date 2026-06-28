@@ -1,0 +1,309 @@
+# Piura — Peru Administrative Divisions
+
+> 8 provinces, 65 districts
+> Code: PE20
+> Coordinates: -5.227, -80.267
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Provinces
+
+### Ayabaca
+
+Code: PE2002, Coordinates: -4.698, -79.737
+Districts: 10
+
+#### Ayabaca
+
+Code: PE200201, Coordinates: -4.685, -79.645
+
+#### Frias
+
+Code: PE200202, Coordinates: -4.907, -79.966
+
+#### Jilili
+
+Code: PE200203, Coordinates: -4.531, -79.833
+
+#### Lagunas
+
+Code: PE200204, Coordinates: -4.783, -79.847
+
+#### Montero
+
+Code: PE200205, Coordinates: -4.647, -79.85
+
+#### Pacaipampa
+
+Code: PE200206, Coordinates: -4.931, -79.632
+
+#### Paimas
+
+Code: PE200207, Coordinates: -4.654, -80.018
+
+#### Sapillica
+
+Code: PE200208, Coordinates: -4.78, -79.991
+
+#### Sicchez
+
+Code: PE200209, Coordinates: -4.569, -79.778
+
+#### Suyo
+
+Code: PE200210, Coordinates: -4.448, -80.04
+
+### Huancabamba
+
+Code: PE2003, Coordinates: -5.401, -79.533
+Districts: 8
+
+#### Canchaque
+
+Code: PE200302, Coordinates: -5.301, -79.617
+
+#### El Carmen de la Frontera
+
+Code: PE200303, Coordinates: -5.008, -79.344
+
+#### Huancabamba
+
+Code: PE200301, Coordinates: -5.184, -79.485
+
+#### Huarmaca
+
+Code: PE200304, Coordinates: -5.698, -79.578
+
+#### Lalaquiz
+
+Code: PE200305, Coordinates: -5.178, -79.666
+
+#### San Miguel de el Faique
+
+Code: PE200306, Coordinates: -5.413, -79.579
+
+#### Sondor
+
+Code: PE200307, Coordinates: -5.394, -79.359
+
+#### Sondorillo
+
+Code: PE200308, Coordinates: -5.411, -79.442
+
+### Morropon
+
+Code: PE2004, Coordinates: -5.271, -80.014
+Districts: 10
+
+#### Buenos Aires
+
+Code: PE200402, Coordinates: -5.281, -79.949
+
+#### Chalaco
+
+Code: PE200403, Coordinates: -5.073, -79.772
+
+#### Chulucanas
+
+Code: PE200401, Coordinates: -5.121, -80.198
+
+#### La Matanza
+
+Code: PE200404, Coordinates: -5.372, -80.09
+
+#### Morropon
+
+Code: PE200405, Coordinates: -5.14, -79.995
+
+#### Salitral
+
+Code: PE200406, Coordinates: -5.446, -79.847
+
+#### San Juan de Bigote
+
+Code: PE200407, Coordinates: -5.295, -79.744
+
+#### Santa Catalina de Mossa
+
+Code: PE200408, Coordinates: -5.131, -79.878
+
+#### Santo Domingo
+
+Code: PE200409, Coordinates: -5.051, -79.925
+
+#### Yamango
+
+Code: PE200410, Coordinates: -5.148, -79.774
+
+### Paita
+
+Code: PE2005, Coordinates: -5.08, -80.968
+Districts: 7
+
+#### Amotape
+
+Code: PE200502, Coordinates: -4.841, -80.998
+
+#### Arenal
+
+Code: PE200503, Coordinates: -4.9, -81.032
+
+#### Colan
+
+Code: PE200504, Coordinates: -4.953, -81.065
+
+#### La Huaca
+
+Code: PE200505, Coordinates: -5.086, -80.908
+
+#### Paita
+
+Code: PE200501, Coordinates: -5.157, -81.065
+
+#### Tamarindo
+
+Code: PE200506, Coordinates: -4.838, -80.961
+
+#### Vichayal
+
+Code: PE200507, Coordinates: -4.845, -81.104
+
+### Piura
+
+Code: PE2001, Coordinates: -5.19, -80.572
+Districts: 10
+
+#### Castilla
+
+Code: PE200104, Coordinates: -5.112, -80.534
+
+#### Catacaos
+
+Code: PE200105, Coordinates: -5.473, -80.358
+
+#### Cura Mori
+
+Code: PE200107, Coordinates: -5.364, -80.591
+
+#### El Tallan
+
+Code: PE200108, Coordinates: -5.44, -80.593
+
+#### La Arena
+
+Code: PE200109, Coordinates: -5.313, -80.769
+
+#### La Union
+
+Code: PE200110, Coordinates: -5.328, -80.882
+
+#### Las Lomas
+
+Code: PE200111, Coordinates: -4.708, -80.312
+
+#### Piura
+
+Code: PE200101, Coordinates: -5.101, -80.682
+
+#### Tambo Grande
+
+Code: PE200114, Coordinates: -4.916, -80.358
+
+#### Veintiseis de Octubre
+
+Code: PE200115, Coordinates: -5.168, -80.686
+
+### Sechura
+
+Code: PE2008, Coordinates: -5.861, -80.615
+Districts: 6
+
+#### Bellavista de la Union
+
+Code: PE200802, Coordinates: -5.427, -80.746
+
+#### Bernal
+
+Code: PE200803, Coordinates: -5.457, -80.702
+
+#### Cristo Nos Valga
+
+Code: PE200804, Coordinates: -5.545, -80.644
+
+#### Rinconada Llicuar
+
+Code: PE200806, Coordinates: -5.481, -80.776
+
+#### Sechura
+
+Code: PE200801, Coordinates: -5.921, -80.713
+
+#### Vice
+
+Code: PE200805, Coordinates: -5.449, -80.856
+
+### Sullana
+
+Code: PE2006, Coordinates: -4.688, -80.635
+Districts: 8
+
+#### Bellavista
+
+Code: PE200602, Coordinates: -4.889, -80.676
+
+#### Ignacio Escudero
+
+Code: PE200603, Coordinates: -4.829, -80.886
+
+#### Lancones
+
+Code: PE200604, Coordinates: -4.404, -80.587
+
+#### Marcavelica
+
+Code: PE200605, Coordinates: -4.536, -80.792
+
+#### Miguel Checa
+
+Code: PE200606, Coordinates: -5.074, -80.785
+
+#### Querecotillo
+
+Code: PE200607, Coordinates: -4.743, -80.613
+
+#### Salitral
+
+Code: PE200608, Coordinates: -4.841, -80.685
+
+#### Sullana
+
+Code: PE200601, Coordinates: -4.845, -80.59
+
+### Talara
+
+Code: PE2007, Coordinates: -4.452, -81.066
+Districts: 6
+
+#### El Alto
+
+Code: PE200702, Coordinates: -4.305, -81.093
+
+#### La Brea
+
+Code: PE200703, Coordinates: -4.706, -81.086
+
+#### Lobitos
+
+Code: PE200704, Coordinates: -4.407, -81.203
+
+#### Los Organos
+
+Code: PE200705, Coordinates: -4.178, -81.069
+
+#### Mancora
+
+Code: PE200706, Coordinates: -4.157, -81.005
+
+#### Pariñas (Parinas)
+
+Code: PE200701, Coordinates: -4.488, -81.062
+

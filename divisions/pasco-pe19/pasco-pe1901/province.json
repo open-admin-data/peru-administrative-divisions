@@ -1,0 +1,47 @@
+{
+  "id": "PE1901",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Pasco",
+    "en": "Pasco",
+    "slug": "pasco-pe1901"
+  },
+  "code": {
+    "id": "PE1901",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE19",
+    "level": 1,
+    "name": {
+      "local": "Pasco",
+      "en": "Pasco",
+      "slug": "pasco-pe19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE19",
+      "level": 1,
+      "name": {
+        "local": "Pasco",
+        "en": "Pasco",
+        "slug": "pasco-pe19"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.729",
+    "lon": "-76.036"
+  },
+  "metadata": {},
+  "source": {}
+}

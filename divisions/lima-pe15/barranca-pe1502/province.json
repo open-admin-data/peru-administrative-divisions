@@ -1,0 +1,47 @@
+{
+  "id": "PE1502",
+  "level": 2,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Barranca",
+    "en": "Barranca",
+    "slug": "barranca-pe1502"
+  },
+  "code": {
+    "id": "PE1502",
+    "iso": null
+  },
+  "parent": {
+    "id": "PE15",
+    "level": 1,
+    "name": {
+      "local": "Lima",
+      "en": "Lima",
+      "slug": "lima-pe15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PE15",
+      "level": 1,
+      "name": {
+        "local": "Lima",
+        "en": "Lima",
+        "slug": "lima-pe15"
+      }
+    }
+  ],
+  "children_count": {
+    "district": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.626",
+    "lon": "-77.729"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1602,Alto Amazonas,Alto Amazonas,alto-amazonas-pe1602,PE1602,6,-4.914,-75.801
+PE1607,Datem del Marañon,Datem del Maranon,datem-del-maranon-pe1607,PE1607,6,-4.129,-76.931
+PE1603,Loreto,Loreto,loreto-pe1603,PE1603,5,-3.761,-75.298
+PE1604,Mariscal Ramon Castilla,Mariscal Ramon Castilla,mariscal-ramon-castilla-pe1604,PE1604,4,-3.972,-71.226
+PE1601,Maynas,Maynas,maynas-pe1601,PE1601,11,-2.675,-74.121
+PE1608,Putumayo,Putumayo,putumayo-pe1608,PE1608,4,-1.731,-73.657
+PE1605,Requena,Requena,requena-pe1605,PE1605,11,-5.99,-73.943
+PE1606,Ucayali,Ucayali,ucayali-pe1606,PE1606,6,-7.291,-75.515

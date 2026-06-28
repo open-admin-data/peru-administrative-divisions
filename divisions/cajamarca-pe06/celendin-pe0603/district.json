@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PE060301",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Celendin",
+      "en": "Celendin",
+      "slug": "celendin-pe060301"
+    },
+    "code": {
+      "id": "PE060301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.759",
+      "lon": "-78.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060302",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chumuch",
+      "en": "Chumuch",
+      "slug": "chumuch-pe060302"
+    },
+    "code": {
+      "id": "PE060302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.568",
+      "lon": "-78.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060303",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cortegana",
+      "en": "Cortegana",
+      "slug": "cortegana-pe060303"
+    },
+    "code": {
+      "id": "PE060303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.487",
+      "lon": "-78.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060304",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huasmin",
+      "en": "Huasmin",
+      "slug": "huasmin-pe060304"
+    },
+    "code": {
+      "id": "PE060304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.836",
+      "lon": "-78.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060305",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jorge Chavez",
+      "en": "Jorge Chavez",
+      "slug": "jorge-chavez-pe060305"
+    },
+    "code": {
+      "id": "PE060305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.942",
+      "lon": "-78.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060306",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Jose Galvez",
+      "en": "Jose Galvez",
+      "slug": "jose-galvez-pe060306"
+    },
+    "code": {
+      "id": "PE060306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.926",
+      "lon": "-78.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060312",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Libertad de Pallan",
+      "en": "La Libertad de Pallan",
+      "slug": "la-libertad-de-pallan-pe060312"
+    },
+    "code": {
+      "id": "PE060312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.708",
+      "lon": "-78.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060307",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Miguel Iglesias",
+      "en": "Miguel Iglesias",
+      "slug": "miguel-iglesias-pe060307"
+    },
+    "code": {
+      "id": "PE060307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.677",
+      "lon": "-78.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060308",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Oxamarca",
+      "en": "Oxamarca",
+      "slug": "oxamarca-pe060308"
+    },
+    "code": {
+      "id": "PE060308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.048",
+      "lon": "-78.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060309",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sorochuco",
+      "en": "Sorochuco",
+      "slug": "sorochuco-pe060309"
+    },
+    "code": {
+      "id": "PE060309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.945",
+      "lon": "-78.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060310",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-pe060310"
+    },
+    "code": {
+      "id": "PE060310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.022",
+      "lon": "-78.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE060311",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Utco",
+      "en": "Utco",
+      "slug": "utco-pe060311"
+    },
+    "code": {
+      "id": "PE060311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0603",
+      "level": 2,
+      "name": {
+        "local": "Celendin",
+        "en": "Celendin",
+        "slug": "celendin-pe0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE06",
+        "level": 1,
+        "name": {
+          "local": "Cajamarca",
+          "en": "Cajamarca",
+          "slug": "cajamarca-pe06"
+        }
+      },
+      {
+        "id": "PE0603",
+        "level": 2,
+        "name": {
+          "local": "Celendin",
+          "en": "Celendin",
+          "slug": "celendin-pe0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.88",
+      "lon": "-78.059"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PE030101",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Abancay",
+      "en": "Abancay",
+      "slug": "abancay-pe030101"
+    },
+    "code": {
+      "id": "PE030101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.633",
+      "lon": "-72.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030102",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chacoche",
+      "en": "Chacoche",
+      "slug": "chacoche-pe030102"
+    },
+    "code": {
+      "id": "PE030102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.997",
+      "lon": "-72.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030103",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Circa",
+      "en": "Circa",
+      "slug": "circa-pe030103"
+    },
+    "code": {
+      "id": "PE030103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.975",
+      "lon": "-72.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030104",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Curahuasi",
+      "en": "Curahuasi",
+      "slug": "curahuasi-pe030104"
+    },
+    "code": {
+      "id": "PE030104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.634",
+      "lon": "-72.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030105",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huanipaca",
+      "en": "Huanipaca",
+      "slug": "huanipaca-pe030105"
+    },
+    "code": {
+      "id": "PE030105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.479",
+      "lon": "-72.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030106",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Lambrama",
+      "en": "Lambrama",
+      "slug": "lambrama-pe030106"
+    },
+    "code": {
+      "id": "PE030106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.825",
+      "lon": "-72.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030107",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pichirhua",
+      "en": "Pichirhua",
+      "slug": "pichirhua-pe030107"
+    },
+    "code": {
+      "id": "PE030107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.776",
+      "lon": "-73.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030108",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Pedro de Cachora",
+      "en": "San Pedro de Cachora",
+      "slug": "san-pedro-de-cachora-pe030108"
+    },
+    "code": {
+      "id": "PE030108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.487",
+      "lon": "-72.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE030109",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tamburco",
+      "en": "Tamburco",
+      "slug": "tamburco-pe030109"
+    },
+    "code": {
+      "id": "PE030109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE0301",
+      "level": 2,
+      "name": {
+        "local": "Abancay",
+        "en": "Abancay",
+        "slug": "abancay-pe0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE03",
+        "level": 1,
+        "name": {
+          "local": "Apurimac",
+          "en": "Apurimac",
+          "slug": "apurimac-pe03"
+        }
+      },
+      {
+        "id": "PE0301",
+        "level": 2,
+        "name": {
+          "local": "Abancay",
+          "en": "Abancay",
+          "slug": "abancay-pe0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.588",
+      "lon": "-72.867"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1102,Chincha,Chincha,chincha-pe1102,PE1102,11,-13.298,-75.959
+PE1101,Ica,Ica,ica-pe1101,PE1101,14,-14.336,-75.612
+PE1103,Nasca,Nasca,nasca-pe1103,PE1103,5,-14.994,-75.058
+PE1104,Palpa,Palpa,palpa-pe1104,PE1104,5,-14.356,-75.162
+PE1105,Pisco,Pisco,pisco-pe1105,PE1105,8,-13.889,-76.222

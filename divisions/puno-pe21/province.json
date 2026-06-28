@@ -1,0 +1,613 @@
+[
+  {
+    "id": "PE2102",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Azangaro",
+      "en": "Azangaro",
+      "slug": "azangaro-pe2102"
+    },
+    "code": {
+      "id": "PE2102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.836",
+      "lon": "-70.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2103",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Carabaya",
+      "en": "Carabaya",
+      "slug": "carabaya-pe2103"
+    },
+    "code": {
+      "id": "PE2103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.816",
+      "lon": "-70.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2104",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chucuito",
+      "en": "Chucuito",
+      "slug": "chucuito-pe2104"
+    },
+    "code": {
+      "id": "PE2104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.675",
+      "lon": "-69.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2105",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "El Collao",
+      "en": "El Collao",
+      "slug": "el-collao-pe2105"
+    },
+    "code": {
+      "id": "PE2105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.626",
+      "lon": "-69.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2106",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Huancane",
+      "en": "Huancane",
+      "slug": "huancane-pe2106"
+    },
+    "code": {
+      "id": "PE2106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.15",
+      "lon": "-69.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2107",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Lampa",
+      "en": "Lampa",
+      "slug": "lampa-pe2107"
+    },
+    "code": {
+      "id": "PE2107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.382",
+      "lon": "-70.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2108",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Melgar",
+      "en": "Melgar",
+      "slug": "melgar-pe2108"
+    },
+    "code": {
+      "id": "PE2108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.635",
+      "lon": "-70.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2109",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Moho",
+      "en": "Moho",
+      "slug": "moho-pe2109"
+    },
+    "code": {
+      "id": "PE2109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.35",
+      "lon": "-69.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2101",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Puno",
+      "en": "Puno",
+      "slug": "puno-pe2101"
+    },
+    "code": {
+      "id": "PE2101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.067",
+      "lon": "-70.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2110",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Antonio de Putina",
+      "en": "San Antonio de Putina",
+      "slug": "san-antonio-de-putina-pe2110"
+    },
+    "code": {
+      "id": "PE2110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-14.708",
+      "lon": "-69.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2111",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Roman",
+      "en": "San Roman",
+      "slug": "san-roman-pe2111"
+    },
+    "code": {
+      "id": "PE2111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-15.674",
+      "lon": "-70.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2112",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Sandia",
+      "en": "Sandia",
+      "slug": "sandia-pe2112"
+    },
+    "code": {
+      "id": "PE2112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-13.833",
+      "lon": "-69.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE2113",
+    "level": 2,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Yunguyo",
+      "en": "Yunguyo",
+      "slug": "yunguyo-pe2113"
+    },
+    "code": {
+      "id": "PE2113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE21",
+      "level": 1,
+      "name": {
+        "local": "Puno",
+        "en": "Puno",
+        "slug": "puno-pe21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE21",
+        "level": 1,
+        "name": {
+          "local": "Puno",
+          "en": "Puno",
+          "slug": "puno-pe21"
+        }
+      }
+    ],
+    "children_count": {
+      "district": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-16.305",
+      "lon": "-69.118"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PE170202",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Fitzcarrald",
+      "en": "Fitzcarrald",
+      "slug": "fitzcarrald-pe170202"
+    },
+    "code": {
+      "id": "PE170202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1702",
+      "level": 2,
+      "name": {
+        "local": "Manu",
+        "en": "Manu",
+        "slug": "manu-pe1702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1702",
+        "level": 2,
+        "name": {
+          "local": "Manu",
+          "en": "Manu",
+          "slug": "manu-pe1702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.016",
+      "lon": "-70.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170204",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huepetuhe",
+      "en": "Huepetuhe",
+      "slug": "huepetuhe-pe170204"
+    },
+    "code": {
+      "id": "PE170204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1702",
+      "level": 2,
+      "name": {
+        "local": "Manu",
+        "en": "Manu",
+        "slug": "manu-pe1702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1702",
+        "level": 2,
+        "name": {
+          "local": "Manu",
+          "en": "Manu",
+          "slug": "manu-pe1702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.999",
+      "lon": "-70.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170203",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Madre de Dios",
+      "en": "Madre de Dios",
+      "slug": "madre-de-dios-pe170203"
+    },
+    "code": {
+      "id": "PE170203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1702",
+      "level": 2,
+      "name": {
+        "local": "Manu",
+        "en": "Manu",
+        "slug": "manu-pe1702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1702",
+        "level": 2,
+        "name": {
+          "local": "Manu",
+          "en": "Manu",
+          "slug": "manu-pe1702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.667",
+      "lon": "-70.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PE170201",
+    "level": 3,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Manu",
+      "en": "Manu",
+      "slug": "manu-pe170201"
+    },
+    "code": {
+      "id": "PE170201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PE1702",
+      "level": 2,
+      "name": {
+        "local": "Manu",
+        "en": "Manu",
+        "slug": "manu-pe1702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PE17",
+        "level": 1,
+        "name": {
+          "local": "Madre de Dios",
+          "en": "Madre de Dios",
+          "slug": "madre-de-dios-pe17"
+        }
+      },
+      {
+        "id": "PE1702",
+        "level": 2,
+        "name": {
+          "local": "Manu",
+          "en": "Manu",
+          "slug": "manu-pe1702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-12.387",
+      "lon": "-71.512"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

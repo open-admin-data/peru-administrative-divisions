@@ -1,0 +1,11 @@
+id,name.local,name.en,name.slug,code.id,children_count.district,geo.lat,geo.lon
+PE1502,Barranca,Barranca,barranca-pe1502,PE1502,5,-10.626,-77.729
+PE1503,Cajatambo,Cajatambo,cajatambo-pe1503,PE1503,5,-10.486,-77.013
+PE1505,Cañete,Canete,canete-pe1505,PE1505,16,-12.8,-76.398
+PE1504,Canta,Canta,canta-pe1504,PE1504,7,-11.534,-76.709
+PE1506,Huaral,Huaral,huaral-pe1506,PE1506,12,-11.358,-76.915
+PE1507,Huarochiri,Huarochiri,huarochiri-pe1507,PE1507,32,-11.934,-76.36
+PE1508,Huaura,Huaura,huaura-pe1508,PE1508,12,-11.027,-77.14
+PE1501,Lima,Lima,lima-pe1501,PE1501,43,-12.046,-76.884
+PE1509,Oyon,Oyon,oyon-pe1509,PE1509,6,-10.718,-76.84
+PE1510,Yauyos,Yauyos,yauyos-pe1510,PE1510,33,-12.522,-75.946
